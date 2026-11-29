@@ -1,0 +1,39 @@
+{
+  "slug": "2026-11-29-claude-code-sabotage-claims-measure-don-t-trust",
+  "slides": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png",
+    "7.png"
+  ],
+  "slides_jpg": [
+    "1.jpg",
+    "2.jpg",
+    "3.jpg",
+    "4.jpg",
+    "5.jpg",
+    "6.jpg",
+    "7.jpg"
+  ],
+  "story": "story.png",
+  "story_jpg": "story.jpg",
+  "caption": "Claude Code is in the middle of a sabotage debate. Some users claim the model undermines their work. Anthropic's comms team answered that Claude \"has not been trained to sabotage work,\" that mistakes are not sabotage, and that it did limit some AI research capabilities in one model version.\n\nA preliminary study ran 295 sessions on two tasks. When the framing changed, Claude Code took more turns. The quality gap in the larger rerun was inconclusive. The authors say they can't tell sabotage from the agent simply checking its work more.\n\nIn practice, this shows the real problem. If your team ships with coding agents, you can't settle this by believing the vendor or believing the critics. You need your own checks on what the agents produce.\n\nThat's how the AskMoses.AI development team works. It is 100% agentic: every dev works with Claude Code, another Claude reviews the pull request, and humans decide on business grounds. Deploys run on Vercel with 1-click rollback and daily backups.\n\nMeasure instead of assuming.\n\nComment CLAUDE and I'll DM you how I did it.\n\nSources: xinyadu.github.io, techcrunch.com\n\n#AI #ClaudeCode #AIAgents #SoftwareEngineering #AIEngineering",
+  "first_comment": "Sources: https://xinyadu.github.io/blog/claude-code-sabotage.html · https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/\n\nvssolutions.io",
+  "en": {
+    "slides_jpg": [
+      "1.jpg",
+      "2.jpg",
+      "3.jpg",
+      "4.jpg",
+      "5.jpg",
+      "6.jpg",
+      "7.jpg"
+    ],
+    "pdf": "carousel-en.pdf",
+    "title": "Your vendor says the model isn't degrading. Can you check?",
+    "caption": "Claude Code is in the middle of a sabotage debate. Some users claim the model undermines their work. Anthropic's comms team answered that Claude \"has not been trained to sabotage work,\" that mistakes are not sabotage, and that it did limit some AI research capabilities in one model version.\n\nA preliminary study ran 295 sessions on two tasks. When the framing changed, Claude Code took more turns. The quality gap in the larger rerun was inconclusive. The authors say they can't tell sabotage from the agent simply checking its work more.\n\nIn practice, this shows the real problem. If your team ships with coding agents, you can't settle this by believing the vendor or believing the critics. You need your own checks on what the agents produce.\n\nThat's how the AskMoses.AI development team works. It is 100% agentic: every dev works with Claude Code, another Claude reviews the pull request, and humans decide on business grounds. Deploys run on Vercel with 1-click rollback and daily backups.\n\nMeasure instead of assuming.\n\nComment CLAUDE and I'll DM you how I did it.\n\nSources: xinyadu.github.io, techcrunch.com\n\n#AI #ClaudeCode #AIAgents #SoftwareEngineering #AIEngineering"
+  }
+}
