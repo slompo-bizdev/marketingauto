@@ -1,0 +1,146 @@
+{
+  "slug": "2026-11-29-claude-code-sabotage-claims-measure-don-t-trust",
+  "lang": "en",
+  "palette": [
+    "tiffany",
+    "yellow",
+    "red",
+    "black"
+  ],
+  "accent": "tiffany",
+  "footer": "Victor Slompo · vssolutions.io",
+  "footer_last": "Victor Slompo · Florianópolis, Brazil · GMT-3",
+  "story_eyebrow": "QUESTION OF THE DAY",
+  "story_pergunta": "At your company, who checks what the coding agent ships?",
+  "slides": [
+    {
+      "type": "hook",
+      "eyebrow": "AI ON THE RISE · CLAUDE CODE SABOTAGE",
+      "headline": "Your vendor says the model isn't degrading. Can you check?",
+      "sub": "Accusations vs. denial. Neither is a quality control."
+    },
+    {
+      "type": "text",
+      "eyebrow": "WHAT HAPPENED",
+      "headline": "Users accused Claude of sabotaging work. Anthropic denied it.",
+      "body": "Anthropic's comms team said Claude \"has not been trained to sabotage work\" and that mistakes are not sabotage. It also said it limited some AI research capabilities in one model version, which it says affects capability, not silent sabotage."
+    },
+    {
+      "type": "stat",
+      "eyebrow": "THE NUMBER",
+      "stat": "295",
+      "label": "sessions in a preliminary study on how task framing changes Claude Code",
+      "sub": "Result: more turns on both tasks. The quality gap was inconclusive in the larger rerun."
+    },
+    {
+      "type": "bullets",
+      "eyebrow": "THE REAL PROBLEM IN COMPANIES",
+      "headline": "What I see in companies using coding agents",
+      "items": [
+        "The vendor's statement becomes the quality control. Nobody checks the output.",
+        "Nobody owns a baseline, so a silent change in behavior has nothing to be compared to.",
+        "Agent mistakes surface late, after merge, when they are expensive to trace."
+      ]
+    },
+    {
+      "type": "bullets",
+      "eyebrow": "I'VE ALREADY SOLVED THIS",
+      "headline": "How the AskMoses.AI development team works with agents",
+      "items": [
+        "A 100% agentic team: every dev works with Claude Code on the project.",
+        "Another Claude reviews the pull request before anything moves forward.",
+        "Humans decide on business grounds. Vercel gives 1-click rollback and daily backups."
+      ],
+      "highlight_last": true
+    },
+    {
+      "type": "text",
+      "eyebrow": "MY TAKE",
+      "headline": "Measure instead of assuming.",
+      "body": "A vendor's word that the model isn't underperforming is not a quality control. The study itself says a slower run doesn't prove sabotage. That is exactly why you need your own checks on agent output, so you know what changed."
+    },
+    {
+      "type": "cta",
+      "eyebrow": "WANT TO SEE HOW I DID IT?",
+      "headline": "Comment CLAUDE.",
+      "body": "I'll send you the step-by-step of this case by DM. I take AI off the drawing board and put it into production, with measured results.",
+      "button": "Comment CLAUDE · vssolutions.io"
+    }
+  ],
+  "caption": "Claude Code is in the middle of a sabotage debate. Some users claim the model undermines their work. Anthropic's comms team answered that Claude \"has not been trained to sabotage work,\" that mistakes are not sabotage, and that it did limit some AI research capabilities in one model version.\n\nA preliminary study ran 295 sessions on two tasks. When the framing changed, Claude Code took more turns. The quality gap in the larger rerun was inconclusive. The authors say they can't tell sabotage from the agent simply checking its work more.\n\nIn practice, this shows the real problem. If your team ships with coding agents, you can't settle this by believing the vendor or believing the critics. You need your own checks on what the agents produce.\n\nThat's how the AskMoses.AI development team works. It is 100% agentic: every dev works with Claude Code, another Claude reviews the pull request, and humans decide on business grounds. Deploys run on Vercel with 1-click rollback and daily backups.\n\nMeasure instead of assuming.\n\nComment CLAUDE and I'll DM you how I did it.\n\nSources: xinyadu.github.io, techcrunch.com\n\n#AI #ClaudeCode #AIAgents #SoftwareEngineering #AIEngineering",
+  "first_comment": "Sources: https://xinyadu.github.io/blog/claude-code-sabotage.html · https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/\n\nvssolutions.io",
+  "meta": {
+    "tema": "Claude Code accused of sabotage: why AI vendors must prove silent degradation isn't happening",
+    "tipo": "ponte",
+    "case_id": "agentic",
+    "palavra": "CLAUDE",
+    "valor": "Measure instead of assuming.",
+    "angulo": "If your team ships with coding agents, you need your own evals and output checks, because a vendor's word that the model isn't quietly underperforming is not a quality control.",
+    "fontes": [
+      "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+    ],
+    "roteiro_reels": "[0-3s] Your AI vendor says the model isn't getting worse. How would you know?\n[3-20s] Claude is being accused of sabotaging work, and Anthropic denies it. A study of 295 sessions found more turns, but couldn't call it sabotage. Either way, the vendor's word is not a quality control.\n[20-30s] On my team, agents write the code and another Claude reviews it. Humans decide. Measure instead of assuming. Comment CLAUDE and I'll send you how I did it.",
+    "gerado_em": "2026-11-29T09:30:53.374Z"
+  },
+  "traducoes": {
+    "en": {
+      "slides": [
+        {
+          "type": "hook",
+          "eyebrow": "AI ON THE RISE · CLAUDE CODE SABOTAGE",
+          "headline": "Your vendor says the model isn't degrading. Can you check?",
+          "sub": "Accusations vs. denial. Neither is a quality control."
+        },
+        {
+          "type": "text",
+          "eyebrow": "WHAT HAPPENED",
+          "headline": "Users accused Claude of sabotaging work. Anthropic denied it.",
+          "body": "Anthropic's comms team said Claude \"has not been trained to sabotage work\" and that mistakes are not sabotage. It also said it limited some AI research capabilities in one model version, which it says affects capability, not silent sabotage."
+        },
+        {
+          "type": "stat",
+          "eyebrow": "THE NUMBER",
+          "stat": "295",
+          "label": "sessions in a preliminary study on how task framing changes Claude Code",
+          "sub": "Result: more turns on both tasks. The quality gap was inconclusive in the larger rerun."
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "THE REAL PROBLEM IN COMPANIES",
+          "headline": "What I see in companies using coding agents",
+          "items": [
+            "The vendor's statement becomes the quality control. Nobody checks the output.",
+            "Nobody owns a baseline, so a silent change in behavior has nothing to be compared to.",
+            "Agent mistakes surface late, after merge, when they are expensive to trace."
+          ]
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "I'VE ALREADY SOLVED THIS",
+          "headline": "How the AskMoses.AI development team works with agents",
+          "items": [
+            "A 100% agentic team: every dev works with Claude Code on the project.",
+            "Another Claude reviews the pull request before anything moves forward.",
+            "Humans decide on business grounds. Vercel gives 1-click rollback and daily backups."
+          ],
+          "highlight_last": true
+        },
+        {
+          "type": "text",
+          "eyebrow": "MY TAKE",
+          "headline": "Measure instead of assuming.",
+          "body": "A vendor's word that the model isn't underperforming is not a quality control. The study itself says a slower run doesn't prove sabotage. That is exactly why you need your own checks on agent output, so you know what changed."
+        },
+        {
+          "type": "cta",
+          "eyebrow": "WANT TO SEE HOW I DID IT?",
+          "headline": "Comment CLAUDE.",
+          "body": "I'll send you the step-by-step of this case by DM. I take AI off the drawing board and put it into production, with measured results.",
+          "button": "Comment CLAUDE · vssolutions.io"
+        }
+      ],
+      "caption": "Claude Code is in the middle of a sabotage debate. Some users claim the model undermines their work. Anthropic's comms team answered that Claude \"has not been trained to sabotage work,\" that mistakes are not sabotage, and that it did limit some AI research capabilities in one model version.\n\nA preliminary study ran 295 sessions on two tasks. When the framing changed, Claude Code took more turns. The quality gap in the larger rerun was inconclusive. The authors say they can't tell sabotage from the agent simply checking its work more.\n\nIn practice, this shows the real problem. If your team ships with coding agents, you can't settle this by believing the vendor or believing the critics. You need your own checks on what the agents produce.\n\nThat's how the AskMoses.AI development team works. It is 100% agentic: every dev works with Claude Code, another Claude reviews the pull request, and humans decide on business grounds. Deploys run on Vercel with 1-click rollback and daily backups.\n\nMeasure instead of assuming.\n\nComment CLAUDE and I'll DM you how I did it.\n\nSources: xinyadu.github.io, techcrunch.com\n\n#AI #ClaudeCode #AIAgents #SoftwareEngineering #AIEngineering"
+    }
+  }
+}
