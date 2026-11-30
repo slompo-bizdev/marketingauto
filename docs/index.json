@@ -1,6 +1,210 @@
 {
-  "atualizado_em": "2026-11-29T09:32:22.765915Z",
+  "atualizado_em": "2026-11-30T09:32:04.490789Z",
   "posts": [
+    {
+      "slug": "2026-11-30-markdown-is-not-a-firewall",
+      "data": "2026-11-30",
+      "titulo": "Your CLAUDE.md is a suggestion, not a control",
+      "subtitulo": "One rules file. Four coding agents. Four different boundaries.",
+      "tema": "Markdown is not a firewall: rules files don't control coding agents",
+      "tipo": "ponte",
+      "case_id": "agentic",
+      "palavra": "CLAUDE",
+      "valor": "Measure instead of assuming.",
+      "fontes": [
+        "https://huggingface.co/papers/2611.27112",
+        "https://github.com/itsthecsguy/ratchet"
+      ],
+      "slides": [
+        {
+          "type": "hook",
+          "eyebrow": "AI ON THE RISE · CODING AGENT RULES",
+          "headline": "Your CLAUDE.md is a suggestion, not a control",
+          "sub": "One rules file. Four coding agents. Four different boundaries."
+        },
+        {
+          "type": "text",
+          "eyebrow": "WHAT HAPPENED",
+          "headline": "A paper tested one rules file across four coding agents",
+          "body": "The file had 278 words. The paper reports that one agent's hidden-test pass rate fell from 99.0 to 67.7 percent. A network gate blocked all 5 attempts to cross a boundary. The data and transcripts are open."
+        },
+        {
+          "type": "stat",
+          "eyebrow": "THE NUMBER",
+          "stat": "67.7%",
+          "label": "Hidden-test pass rate after one agent got the rules file",
+          "sub": "It was 99.0 percent before. The paper's source is a 278-word file."
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "THE REAL PROBLEM IN COMPANIES",
+          "headline": "What I see in companies shipping code with agents",
+          "items": [
+            "The rules file gets treated as the control. Nobody checks what the agent actually did.",
+            "A rule that clashes with the task is not ignored. It costs you somewhere you don't look.",
+            "Each agent reads the same file differently, and nobody tests that difference."
+          ]
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "I'VE ALREADY SOLVED THIS",
+          "headline": "How the AskMoses.AI development team keeps agents inside the lines",
+          "items": [
+            "Every dev works with Claude Code on the project.",
+            "Another Claude reviews the pull request. The human decides on business grounds, not technical ones.",
+            "Deploys on Vercel with 1-click rollback and daily backups."
+          ],
+          "highlight_last": true
+        },
+        {
+          "type": "text",
+          "eyebrow": "MY TAKE",
+          "headline": "Measure instead of assuming.",
+          "body": "A rules file tells an agent what you want. A gate decides what it gets. Tools like Ratchet, which is trending on GitHub, turn those rules into deterministic checks. In practice, I want the pipeline to enforce the boundary and a record of what the agents did."
+        },
+        {
+          "type": "cta",
+          "eyebrow": "WANT TO SEE HOW I DID IT?",
+          "headline": "Comment CLAUDE.",
+          "body": "I'll send you the step-by-step of this case by DM. I take AI off the drawing board and put it into production, with measured results.",
+          "button": "Comment CLAUDE · vssolutions.io"
+        }
+      ],
+      "legenda": "A new paper tested one 278-word rules file across four coding agents. The result: four different boundaries. One agent's hidden-test pass rate fell from 99.0 to 67.7 percent. A network gate blocked all 5 attempts to cross a boundary.\n\nWhat this suggests: a CLAUDE.md or AGENTS.md is a suggestion, not a control. In practice, I see companies write the file, trust it, and never check what the agent actually did.\n\nThat's the gap I care about. The AskMoses.AI development team is 100% agentic. Every dev works with Claude Code on the project. Another Claude reviews the pull request. The human decides on business grounds, not technical ones. Deploys run on Vercel with 1-click rollback and daily backups.\n\nThe point is simple. Write the rules, but enforce the boundaries in the pipeline: CI checks, permissions, tests. Then measure what the agents did. Tools like Ratchet, which is trending on GitHub, are moving in the same direction by turning guardrails into deterministic rules.\n\nComment CLAUDE and I'll DM you how I did it.\n\nSources: huggingface.co, github.com\n\n#AIAgents #ClaudeCode #SoftwareEngineering #DevOps #AIinProduction",
+      "imagens": [
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-11-30-markdown-is-not-a-firewall/1.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-11-30-markdown-is-not-a-firewall/2.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-11-30-markdown-is-not-a-firewall/3.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-11-30-markdown-is-not-a-firewall/4.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-11-30-markdown-is-not-a-firewall/5.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-11-30-markdown-is-not-a-firewall/6.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-11-30-markdown-is-not-a-firewall/7.jpg"
+      ],
+      "capa": "https://slompo-bizdev.github.io/marketingauto/posts/2026-11-30-markdown-is-not-a-firewall/1.jpg",
+      "gerado_em": "2026-11-30T09:31:04.223Z",
+      "traducoes": {
+        "en": {
+          "titulo": "Your CLAUDE.md is a suggestion, not a control",
+          "subtitulo": "One rules file. Four coding agents. Four different boundaries.",
+          "slides": [
+            {
+              "type": "hook",
+              "eyebrow": "AI ON THE RISE · CODING AGENT RULES",
+              "headline": "Your CLAUDE.md is a suggestion, not a control",
+              "sub": "One rules file. Four coding agents. Four different boundaries."
+            },
+            {
+              "type": "text",
+              "eyebrow": "WHAT HAPPENED",
+              "headline": "A paper tested one rules file across four coding agents",
+              "body": "The file had 278 words. The paper reports that one agent's hidden-test pass rate fell from 99.0 to 67.7 percent. A network gate blocked all 5 attempts to cross a boundary. The data and transcripts are open."
+            },
+            {
+              "type": "stat",
+              "eyebrow": "THE NUMBER",
+              "stat": "67.7%",
+              "label": "Hidden-test pass rate after one agent got the rules file",
+              "sub": "It was 99.0 percent before. The paper's source is a 278-word file."
+            },
+            {
+              "type": "bullets",
+              "eyebrow": "THE REAL PROBLEM IN COMPANIES",
+              "headline": "What I see in companies shipping code with agents",
+              "items": [
+                "The rules file gets treated as the control. Nobody checks what the agent actually did.",
+                "A rule that clashes with the task is not ignored. It costs you somewhere you don't look.",
+                "Each agent reads the same file differently, and nobody tests that difference."
+              ]
+            },
+            {
+              "type": "bullets",
+              "eyebrow": "I'VE ALREADY SOLVED THIS",
+              "headline": "How the AskMoses.AI development team keeps agents inside the lines",
+              "items": [
+                "Every dev works with Claude Code on the project.",
+                "Another Claude reviews the pull request. The human decides on business grounds, not technical ones.",
+                "Deploys on Vercel with 1-click rollback and daily backups."
+              ],
+              "highlight_last": true
+            },
+            {
+              "type": "text",
+              "eyebrow": "MY TAKE",
+              "headline": "Measure instead of assuming.",
+              "body": "A rules file tells an agent what you want. A gate decides what it gets. Tools like Ratchet, which is trending on GitHub, turn those rules into deterministic checks. In practice, I want the pipeline to enforce the boundary and a record of what the agents did."
+            },
+            {
+              "type": "cta",
+              "eyebrow": "WANT TO SEE HOW I DID IT?",
+              "headline": "Comment CLAUDE.",
+              "body": "I'll send you the step-by-step of this case by DM. I take AI off the drawing board and put it into production, with measured results.",
+              "button": "Comment CLAUDE · vssolutions.io"
+            }
+          ],
+          "legenda": "A new paper tested one 278-word rules file across four coding agents. The result: four different boundaries. One agent's hidden-test pass rate fell from 99.0 to 67.7 percent. A network gate blocked all 5 attempts to cross a boundary.\n\nWhat this suggests: a CLAUDE.md or AGENTS.md is a suggestion, not a control. In practice, I see companies write the file, trust it, and never check what the agent actually did.\n\nThat's the gap I care about. The AskMoses.AI development team is 100% agentic. Every dev works with Claude Code on the project. Another Claude reviews the pull request. The human decides on business grounds, not technical ones. Deploys run on Vercel with 1-click rollback and daily backups.\n\nThe point is simple. Write the rules, but enforce the boundaries in the pipeline: CI checks, permissions, tests. Then measure what the agents did. Tools like Ratchet, which is trending on GitHub, are moving in the same direction by turning guardrails into deterministic rules.\n\nComment CLAUDE and I'll DM you how I did it.\n\nSources: huggingface.co, github.com\n\n#AIAgents #ClaudeCode #SoftwareEngineering #DevOps #AIinProduction"
+        },
+        "ru": {
+          "titulo": "Ваш CLAUDE.md — это рекомендация, а не контроль",
+          "subtitulo": "Один файл с правилами. Четыре кодинг-агента. Четыре разные границы.",
+          "slides": [
+            {
+              "type": "hook",
+              "eyebrow": "ИИ НАБИРАЕТ ОБОРОТЫ · ПРАВИЛА ДЛЯ КОДИНГ-АГЕНТОВ",
+              "headline": "Ваш CLAUDE.md — это рекомендация, а не контроль",
+              "sub": "Один файл с правилами. Четыре кодинг-агента. Четыре разные границы."
+            },
+            {
+              "type": "text",
+              "eyebrow": "ЧТО ПРОИЗОШЛО",
+              "headline": "Исследование проверило один файл с правилами на четырёх кодинг-агентах",
+              "body": "Файл содержал 278 слов. По данным статьи, доля пройденных скрытых тестов у одного из агентов упала с 99,0 до 67,7 процента. Сетевой шлюз заблокировал все 5 попыток пересечь границу. Данные и транскрипты открыты."
+            },
+            {
+              "type": "stat",
+              "eyebrow": "ЦИФРА",
+              "stat": "67,7%",
+              "label": "Доля пройденных скрытых тестов после того, как агент получил файл с правилами",
+              "sub": "До этого было 99,0 процента. Источник — файл с правилами из 278 слов."
+            },
+            {
+              "type": "bullets",
+              "eyebrow": "НАСТОЯЩАЯ ПРОБЛЕМА В КОМПАНИЯХ",
+              "headline": "Что я вижу в компаниях, которые выпускают код с помощью агентов",
+              "items": [
+                "Файл с правилами считают контролем. Никто не проверяет, что агент реально сделал.",
+                "Правило, которое противоречит задаче, не игнорируется. Оно обходится вам там, где вы не смотрите.",
+                "Каждый агент читает один и тот же файл по-своему, и никто не тестирует эту разницу."
+              ]
+            },
+            {
+              "type": "bullets",
+              "eyebrow": "Я УЖЕ РЕШИЛ ЭТУ ЗАДАЧУ",
+              "headline": "Как команда разработки AskMoses.AI удерживает агентов в рамках",
+              "items": [
+                "Каждый разработчик работает с Claude Code над проектом.",
+                "Другой Claude проверяет pull request. Решение о бизнес-вопросах принимает человек, а не техническая часть.",
+                "Деплой на Vercel с откатом в один клик и ежедневными бэкапами."
+              ],
+              "highlight_last": true
+            },
+            {
+              "type": "text",
+              "eyebrow": "МОЁ МНЕНИЕ",
+              "headline": "Измеряйте, а не предполагайте.",
+              "body": "Файл с правилами говорит агенту, чего вы хотите. Шлюз решает, что он получит. Инструменты вроде Ratchet, который набирает популярность на GitHub, превращают правила в детерминированные проверки. На практике я хочу, чтобы конвейер обеспечивал соблюдение границ и вёл журнал того, что делали агенты."
+            },
+            {
+              "type": "cta",
+              "eyebrow": "ХОТИТЕ УВИДЕТЬ, КАК Я ЭТО СДЕЛАЛ?",
+              "headline": "Напишите CLAUDE в комментариях.",
+              "body": "Пришлю вам в личные сообщения пошаговый разбор этого кейса. Я переношу ИИ из чертёжной доски в продакшн и показываю измеренные результаты.",
+              "button": "Напишите CLAUDE · vssolutions.io"
+            }
+          ],
+          "legenda": "Новое исследование проверило один файл с правилами на 278 слов на четырёх кодинг-агентах. Результат: четыре разные границы. Доля пройденных скрытых тестов у одного агента упала с 99,0 до 67,7 процента. Сетевой шлюз заблокировал все 5 попыток пересечь границу.\n\nЧто это значит: CLAUDE.md или AGENTS.md — это рекомендация, а не контроль. На практике я вижу, как компании пишут такой файл, доверяют ему и никогда не проверяют, что агент реально сделал.\n\nИменно этот разрыв меня волнует. Команда разработки AskMoses.AI работает на 100% с агентами. Каждый разработчик работает с Claude Code над проектом. Другой Claude проверяет pull request. Решение о бизнес-вопросах принимает человек, а не техническая часть. Деплой идёт на Vercel с откатом в один клик и ежедневными бэкапами.\n\nМысль простая. Пишите правила, но обеспечивайте соблюдение границ в конвейере: проверки в CI, права доступа, тесты. Затем измеряйте, что делали агенты. Инструменты вроде Ratchet, который набирает популярность на GitHub, идут тем же путём, превращая ограничения в детерминированные правила.\n\nНапишите CLAUDE в комментариях, и я пришлю вам в личные сообщения, как я это сделал.\n\nИсточники: huggingface.co, github.com\n\n#AIAgents #ClaudeCode #SoftwareEngineering #DevOps #AIinProduction"
+        }
+      }
+    },
     {
       "slug": "2026-11-29-claude-code-sabotage-claims-measure-don-t-trust",
       "data": "2026-11-29",

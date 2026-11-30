@@ -1,0 +1,39 @@
+{
+  "slug": "2026-11-30-markdown-is-not-a-firewall",
+  "slides": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png",
+    "7.png"
+  ],
+  "slides_jpg": [
+    "1.jpg",
+    "2.jpg",
+    "3.jpg",
+    "4.jpg",
+    "5.jpg",
+    "6.jpg",
+    "7.jpg"
+  ],
+  "story": "story.png",
+  "story_jpg": "story.jpg",
+  "caption": "A new paper tested one 278-word rules file across four coding agents. The result: four different boundaries. One agent's hidden-test pass rate fell from 99.0 to 67.7 percent. A network gate blocked all 5 attempts to cross a boundary.\n\nWhat this suggests: a CLAUDE.md or AGENTS.md is a suggestion, not a control. In practice, I see companies write the file, trust it, and never check what the agent actually did.\n\nThat's the gap I care about. The AskMoses.AI development team is 100% agentic. Every dev works with Claude Code on the project. Another Claude reviews the pull request. The human decides on business grounds, not technical ones. Deploys run on Vercel with 1-click rollback and daily backups.\n\nThe point is simple. Write the rules, but enforce the boundaries in the pipeline: CI checks, permissions, tests. Then measure what the agents did. Tools like Ratchet, which is trending on GitHub, are moving in the same direction by turning guardrails into deterministic rules.\n\nComment CLAUDE and I'll DM you how I did it.\n\nSources: huggingface.co, github.com\n\n#AIAgents #ClaudeCode #SoftwareEngineering #DevOps #AIinProduction",
+  "first_comment": "Sources: https://huggingface.co/papers/2611.27112 · https://github.com/itsthecsguy/ratchet\n\nvssolutions.io",
+  "en": {
+    "slides_jpg": [
+      "1.jpg",
+      "2.jpg",
+      "3.jpg",
+      "4.jpg",
+      "5.jpg",
+      "6.jpg",
+      "7.jpg"
+    ],
+    "pdf": "carousel-en.pdf",
+    "title": "Your CLAUDE.md is a suggestion, not a control",
+    "caption": "A new paper tested one 278-word rules file across four coding agents. The result: four different boundaries. One agent's hidden-test pass rate fell from 99.0 to 67.7 percent. A network gate blocked all 5 attempts to cross a boundary.\n\nWhat this suggests: a CLAUDE.md or AGENTS.md is a suggestion, not a control. In practice, I see companies write the file, trust it, and never check what the agent actually did.\n\nThat's the gap I care about. The AskMoses.AI development team is 100% agentic. Every dev works with Claude Code on the project. Another Claude reviews the pull request. The human decides on business grounds, not technical ones. Deploys run on Vercel with 1-click rollback and daily backups.\n\nThe point is simple. Write the rules, but enforce the boundaries in the pipeline: CI checks, permissions, tests. Then measure what the agents did. Tools like Ratchet, which is trending on GitHub, are moving in the same direction by turning guardrails into deterministic rules.\n\nComment CLAUDE and I'll DM you how I did it.\n\nSources: huggingface.co, github.com\n\n#AIAgents #ClaudeCode #SoftwareEngineering #DevOps #AIinProduction"
+  }
+}
