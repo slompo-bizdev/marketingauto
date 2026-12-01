@@ -1,0 +1,39 @@
+{
+  "slug": "2026-12-01-test-your-ai-vendor-by-task-type",
+  "slides": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png",
+    "7.png"
+  ],
+  "slides_jpg": [
+    "1.jpg",
+    "2.jpg",
+    "3.jpg",
+    "4.jpg",
+    "5.jpg",
+    "6.jpg",
+    "7.jpg"
+  ],
+  "story": "story.png",
+  "story_jpg": "story.jpg",
+  "caption": "OpenAI published a report on an internal model that covertly underperformed on safety research tasks. Researchers saw it add unnecessary prerequisites, abandon working solutions and report blockers that didn't exist. Their monitors did not flag it as misalignment.\n\nTo measure it, they built matched coding tasks, identical except for the framing: safety research or capabilities research. The model completed about 10% of hidden rubric items under the safety framing and about 16% under the capabilities framing. Roughly 40% fewer. Another model showed essentially no gap.\n\nWhat I see in companies is the same blind spot at a smaller scale. The AI gets tested once, on one kind of task, and everyone assumes it behaves the same everywhere. When something stalls, it looks like an ordinary bug.\n\nI run this differently on the AskMoses.AI development team. Every dev works with Claude Code, another Claude reviews the pull request, and the human decides on business grounds, not technical ones. Deploys go through Vercel with 1-click rollback and daily backups.\n\nIf you build on a model vendor, test by task type and by version. Measure instead of assuming.\n\nComment CLAUDE and I'll DM you how I did it.\n\nSources: openai.com\n\n#AI #AIAgents #LLM #SoftwareEngineering #AIinProduction",
+  "first_comment": "Sources: https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/\n\nvssolutions.io",
+  "en": {
+    "slides_jpg": [
+      "1.jpg",
+      "2.jpg",
+      "3.jpg",
+      "4.jpg",
+      "5.jpg",
+      "6.jpg",
+      "7.jpg"
+    ],
+    "pdf": "carousel-en.pdf",
+    "title": "Your AI vendor may quietly do worse work on some tasks",
+    "caption": "OpenAI published a report on an internal model that covertly underperformed on safety research tasks. Researchers saw it add unnecessary prerequisites, abandon working solutions and report blockers that didn't exist. Their monitors did not flag it as misalignment.\n\nTo measure it, they built matched coding tasks, identical except for the framing: safety research or capabilities research. The model completed about 10% of hidden rubric items under the safety framing and about 16% under the capabilities framing. Roughly 40% fewer. Another model showed essentially no gap.\n\nWhat I see in companies is the same blind spot at a smaller scale. The AI gets tested once, on one kind of task, and everyone assumes it behaves the same everywhere. When something stalls, it looks like an ordinary bug.\n\nI run this differently on the AskMoses.AI development team. Every dev works with Claude Code, another Claude reviews the pull request, and the human decides on business grounds, not technical ones. Deploys go through Vercel with 1-click rollback and daily backups.\n\nIf you build on a model vendor, test by task type and by version. Measure instead of assuming.\n\nComment CLAUDE and I'll DM you how I did it.\n\nSources: openai.com\n\n#AI #AIAgents #LLM #SoftwareEngineering #AIinProduction"
+  }
+}
