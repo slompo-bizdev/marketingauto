@@ -1,0 +1,143 @@
+{
+  "slug": "2026-12-02-google-ai-search-analytics-for-publishers",
+  "lang": "en",
+  "palette": [
+    "offwhite",
+    "black"
+  ],
+  "accent": "green",
+  "footer": "Victor Slompo · vssolutions.io",
+  "footer_last": "Victor Slompo · Florianópolis, Brazil · GMT-3",
+  "story_eyebrow": "QUESTION OF THE DAY",
+  "story_pergunta": "At your company, who checks whether AI cites your content?",
+  "slides": [
+    {
+      "type": "hook",
+      "eyebrow": "AI ON THE RISE · AI SEARCH ANALYTICS",
+      "headline": "Search traffic is shrinking. Can you see who cites you?",
+      "sub": "Google now reports AI Search clicks. Most companies still can't."
+    },
+    {
+      "type": "text",
+      "eyebrow": "WHAT HAPPENED",
+      "headline": "Google is adding AI Search analytics to Search Console",
+      "body": "On Dec 1, Google said publishers can now see clicks and click-through rates from AI Overviews and AI Mode, plus Query Groups and AI impression shares. It also renamed Preferred Sources to Favorites and expanded search profiles globally."
+    },
+    {
+      "type": "stat",
+      "eyebrow": "THE NUMBER",
+      "stat": "40.2%",
+      "label": "Drop in Google Search traffic to publishers, per Axios in October",
+      "sub": "In July, the same report had it at 34% over the past year."
+    },
+    {
+      "type": "bullets",
+      "eyebrow": "THE REAL PROBLEM IN COMPANIES",
+      "headline": "What I see in companies: nobody knows if AI cites them",
+      "items": [
+        "The content is built for classic search, not for AI to read and quote",
+        "Nobody separates a crawler visit from a real person asking a question",
+        "Reports show traffic going down, but not where AI answers took its place"
+      ]
+    },
+    {
+      "type": "bullets",
+      "eyebrow": "I'VE ALREADY SOLVED THIS",
+      "headline": "One of Brazil's largest cosmetics companies: measured AI citations",
+      "items": [
+        "Annual report rebuilt: server-rendered HTML in 3 languages, Schema.org/JSON-LD, llms.txt",
+        "17 AI crawlers allowed by name; in-house log collector tells crawling from real questions",
+        "In 15 days: 1,427 AI reads from 8 engines, 553 real searches, 60 citation clicks"
+      ],
+      "highlight_last": true
+    },
+    {
+      "type": "text",
+      "eyebrow": "MY TAKE",
+      "headline": "Measure instead of assuming.",
+      "body": "Google giving publishers AI analytics shows the market needs this data. But it only covers Google. ChatGPT, Claude and Perplexity also cite your content. Without your own measurement, you are guessing where your audience went."
+    },
+    {
+      "type": "cta",
+      "eyebrow": "WANT TO SEE HOW I DID IT?",
+      "headline": "Comment GEO.",
+      "body": "I'll send you the step-by-step of this case by DM. I take AI off the drawing board and put it into production, with measured results.",
+      "button": "Comment GEO · vssolutions.io"
+    }
+  ],
+  "caption": "Google just added AI Search analytics to Search Console. Publishers can now see clicks and click-through rates from AI Overviews and AI Mode. The context: Axios reported Google Search traffic to publishers was down 40.2% by October.\n\nIn practice, this suggests that classic search is no longer the only door to your content. AI answers are the new front page, and most companies can't tell whether they show up there.\n\nWhat I see in companies: content built for old search, no separation between crawlers and real people, and reports that show a decline without explaining it.\n\nI've already worked on this with one of Brazil's largest cosmetics companies. We rebuilt an annual report to be read and cited by ChatGPT, Claude and Perplexity: server-rendered HTML in 3 languages, Schema.org/JSON-LD, llms.txt, and 17 AI crawlers allowed by name. An in-house log collector separates crawling, real questions and citation clicks.\n\nIn 15 days: 1,427 reads by AI crawlers from 8 engines, 553 searches triggered by a real person asking a question, and 60 people who reached the site by clicking an AI citation.\n\nMeasure instead of assuming.\n\nComment GEO and I'll DM you how I did it.\n\nSources: techcrunch.com\n\n#AISearch #GEO #AIinProduction #ContentStrategy #SEO",
+  "first_comment": "Sources: https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/\n\nvssolutions.io",
+  "meta": {
+    "tema": "Google expands publisher tools as search traffic dries up, adding AI Search analytics",
+    "tipo": "ponte",
+    "case_id": "geo",
+    "palavra": "GEO",
+    "valor": "Measure instead of assuming.",
+    "angulo": "Traffic from classic search is shrinking, so the winners will be companies that structure content for AI citation and actually measure when they get cited, instead of guessing.",
+    "fontes": [
+      "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/"
+    ],
+    "roteiro_reels": "[0-3s] Google now shows publishers their AI Search clicks. Most companies still can't see theirs.\n[3-20s] Search traffic to publishers fell 40.2%, according to Axios. AI answers are replacing the click. I rebuilt an annual report for one of Brazil's largest cosmetics companies so ChatGPT, Claude and Perplexity could cite it, and measured it in-house. In 15 days: 1,427 AI reads, 553 real searches, 60 citation clicks.\n[20-30s] Measure instead of assuming. If you don't know when AI cites you, you're guessing. Comment GEO and I'll send you how I did it.",
+    "gerado_em": "2026-12-02T09:30:54.741Z"
+  },
+  "traducoes": {
+    "en": {
+      "slides": [
+        {
+          "type": "hook",
+          "eyebrow": "AI ON THE RISE · AI SEARCH ANALYTICS",
+          "headline": "Search traffic is shrinking. Can you see who cites you?",
+          "sub": "Google now reports AI Search clicks. Most companies still can't."
+        },
+        {
+          "type": "text",
+          "eyebrow": "WHAT HAPPENED",
+          "headline": "Google is adding AI Search analytics to Search Console",
+          "body": "On Dec 1, Google said publishers can now see clicks and click-through rates from AI Overviews and AI Mode, plus Query Groups and AI impression shares. It also renamed Preferred Sources to Favorites and expanded search profiles globally."
+        },
+        {
+          "type": "stat",
+          "eyebrow": "THE NUMBER",
+          "stat": "40.2%",
+          "label": "Drop in Google Search traffic to publishers, per Axios in October",
+          "sub": "In July, the same report had it at 34% over the past year."
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "THE REAL PROBLEM IN COMPANIES",
+          "headline": "What I see in companies: nobody knows if AI cites them",
+          "items": [
+            "The content is built for classic search, not for AI to read and quote",
+            "Nobody separates a crawler visit from a real person asking a question",
+            "Reports show traffic going down, but not where AI answers took its place"
+          ]
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "I'VE ALREADY SOLVED THIS",
+          "headline": "One of Brazil's largest cosmetics companies: measured AI citations",
+          "items": [
+            "Annual report rebuilt: server-rendered HTML in 3 languages, Schema.org/JSON-LD, llms.txt",
+            "17 AI crawlers allowed by name; in-house log collector tells crawling from real questions",
+            "In 15 days: 1,427 AI reads from 8 engines, 553 real searches, 60 citation clicks"
+          ],
+          "highlight_last": true
+        },
+        {
+          "type": "text",
+          "eyebrow": "MY TAKE",
+          "headline": "Measure instead of assuming.",
+          "body": "Google giving publishers AI analytics shows the market needs this data. But it only covers Google. ChatGPT, Claude and Perplexity also cite your content. Without your own measurement, you are guessing where your audience went."
+        },
+        {
+          "type": "cta",
+          "eyebrow": "WANT TO SEE HOW I DID IT?",
+          "headline": "Comment GEO.",
+          "body": "I'll send you the step-by-step of this case by DM. I take AI off the drawing board and put it into production, with measured results.",
+          "button": "Comment GEO · vssolutions.io"
+        }
+      ],
+      "caption": "Google just added AI Search analytics to Search Console. Publishers can now see clicks and click-through rates from AI Overviews and AI Mode. The context: Axios reported Google Search traffic to publishers was down 40.2% by October.\n\nIn practice, this suggests that classic search is no longer the only door to your content. AI answers are the new front page, and most companies can't tell whether they show up there.\n\nWhat I see in companies: content built for old search, no separation between crawlers and real people, and reports that show a decline without explaining it.\n\nI've already worked on this with one of Brazil's largest cosmetics companies. We rebuilt an annual report to be read and cited by ChatGPT, Claude and Perplexity: server-rendered HTML in 3 languages, Schema.org/JSON-LD, llms.txt, and 17 AI crawlers allowed by name. An in-house log collector separates crawling, real questions and citation clicks.\n\nIn 15 days: 1,427 reads by AI crawlers from 8 engines, 553 searches triggered by a real person asking a question, and 60 people who reached the site by clicking an AI citation.\n\nMeasure instead of assuming.\n\nComment GEO and I'll DM you how I did it.\n\nSources: techcrunch.com\n\n#AISearch #GEO #AIinProduction #ContentStrategy #SEO"
+    }
+  }
+}
