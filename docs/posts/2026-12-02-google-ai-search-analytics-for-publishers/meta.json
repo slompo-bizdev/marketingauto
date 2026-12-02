@@ -1,0 +1,39 @@
+{
+  "slug": "2026-12-02-google-ai-search-analytics-for-publishers",
+  "slides": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png",
+    "7.png"
+  ],
+  "slides_jpg": [
+    "1.jpg",
+    "2.jpg",
+    "3.jpg",
+    "4.jpg",
+    "5.jpg",
+    "6.jpg",
+    "7.jpg"
+  ],
+  "story": "story.png",
+  "story_jpg": "story.jpg",
+  "caption": "Google just added AI Search analytics to Search Console. Publishers can now see clicks and click-through rates from AI Overviews and AI Mode. The context: Axios reported Google Search traffic to publishers was down 40.2% by October.\n\nIn practice, this suggests that classic search is no longer the only door to your content. AI answers are the new front page, and most companies can't tell whether they show up there.\n\nWhat I see in companies: content built for old search, no separation between crawlers and real people, and reports that show a decline without explaining it.\n\nI've already worked on this with one of Brazil's largest cosmetics companies. We rebuilt an annual report to be read and cited by ChatGPT, Claude and Perplexity: server-rendered HTML in 3 languages, Schema.org/JSON-LD, llms.txt, and 17 AI crawlers allowed by name. An in-house log collector separates crawling, real questions and citation clicks.\n\nIn 15 days: 1,427 reads by AI crawlers from 8 engines, 553 searches triggered by a real person asking a question, and 60 people who reached the site by clicking an AI citation.\n\nMeasure instead of assuming.\n\nComment GEO and I'll DM you how I did it.\n\nSources: techcrunch.com\n\n#AISearch #GEO #AIinProduction #ContentStrategy #SEO",
+  "first_comment": "Sources: https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/\n\nvssolutions.io",
+  "en": {
+    "slides_jpg": [
+      "1.jpg",
+      "2.jpg",
+      "3.jpg",
+      "4.jpg",
+      "5.jpg",
+      "6.jpg",
+      "7.jpg"
+    ],
+    "pdf": "carousel-en.pdf",
+    "title": "Search traffic is shrinking. Can you see who cites you?",
+    "caption": "Google just added AI Search analytics to Search Console. Publishers can now see clicks and click-through rates from AI Overviews and AI Mode. The context: Axios reported Google Search traffic to publishers was down 40.2% by October.\n\nIn practice, this suggests that classic search is no longer the only door to your content. AI answers are the new front page, and most companies can't tell whether they show up there.\n\nWhat I see in companies: content built for old search, no separation between crawlers and real people, and reports that show a decline without explaining it.\n\nI've already worked on this with one of Brazil's largest cosmetics companies. We rebuilt an annual report to be read and cited by ChatGPT, Claude and Perplexity: server-rendered HTML in 3 languages, Schema.org/JSON-LD, llms.txt, and 17 AI crawlers allowed by name. An in-house log collector separates crawling, real questions and citation clicks.\n\nIn 15 days: 1,427 reads by AI crawlers from 8 engines, 553 searches triggered by a real person asking a question, and 60 people who reached the site by clicking an AI citation.\n\nMeasure instead of assuming.\n\nComment GEO and I'll DM you how I did it.\n\nSources: techcrunch.com\n\n#AISearch #GEO #AIinProduction #ContentStrategy #SEO"
+  }
+}
