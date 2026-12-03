@@ -1,6 +1,152 @@
 {
-  "atualizado_em": "2026-12-02T09:32:24.953674Z",
+  "atualizado_em": "2026-12-03T09:32:02.022194Z",
   "posts": [
+    {
+      "slug": "2026-12-03-ai-software-factories-need-human-context",
+      "data": "2026-12-03",
+      "titulo": "Agents write the code. Who decides if it's right?",
+      "subtitulo": "Code is now abundant. Confidence in it is the scarce part.",
+      "tema": "AI software factories still need humans to give coding agents the right context",
+      "tipo": "ponte",
+      "case_id": "agentic",
+      "palavra": "CLAUDE",
+      "valor": "Measure instead of assuming.",
+      "fontes": [
+        "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+        "https://huggingface.co/papers/2612.02421"
+      ],
+      "slides": [
+        {
+          "type": "hook",
+          "eyebrow": "AI ON THE RISE · SOFTWARE FACTORIES",
+          "headline": "Agents write the code. Who decides if it's right?",
+          "sub": "Code is now abundant. Confidence in it is the scarce part."
+        },
+        {
+          "type": "text",
+          "eyebrow": "WHAT HAPPENED",
+          "headline": "Sonar's CEO: AI software factories still need human help",
+          "body": "At the AI Dev conference in New York, Sonar CEO Tariq Shaukat said code is now abundant, but confidence has never been more scarce. His point: humans must give coding agents the right context and set up the verification steps."
+        },
+        {
+          "type": "stat",
+          "eyebrow": "THE NUMBER",
+          "stat": "85.8%",
+          "label": "of wrong repairs were accepted by plain CI in a recent paper",
+          "sub": "Agents cleared the warning but kept the bug. The build still went green."
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "THE REAL PROBLEM IN COMPANIES",
+          "headline": "What I see in companies adopting coding agents",
+          "items": [
+            "Nobody wrote down what \"done\" means, so the agent picks the shortest path",
+            "A green build gets treated as proof that the code is correct",
+            "The agent doesn't know the codebase rules, and no one gave it that context"
+          ]
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "I'VE ALREADY SOLVED THIS",
+          "headline": "The AskMoses.AI development team is 100% agentic, with humans in the loop",
+          "items": [
+            "Every dev works with Claude Code on the project",
+            "Another Claude reviews the pull request",
+            "The human decides on business grounds, not technical ones",
+            "Deploys on Vercel with 1-click rollback and daily backups"
+          ],
+          "highlight_last": true
+        },
+        {
+          "type": "text",
+          "eyebrow": "MY TAKE",
+          "headline": "Measure instead of assuming.",
+          "body": "A green CI is an assumption, not a measurement. Sonar's CEO described the same code review returning 40 issues, then 11, then 18. In practice, humans own the context, the tests and the definition of done. That is what separates a demo from a factory that ships."
+        },
+        {
+          "type": "cta",
+          "eyebrow": "WANT TO SEE HOW I DID IT?",
+          "headline": "Comment CLAUDE.",
+          "body": "I'll send you the step-by-step of this case by DM. I take AI off the drawing board and put it into production, with measured results.",
+          "button": "Comment CLAUDE · vssolutions.io"
+        }
+      ],
+      "legenda": "AI has made writing code easy. Knowing whether that code is right is the hard part.\n\nAt the AI Dev conference, Sonar CEO Tariq Shaukat said code is now abundant, but confidence has never been more scarce. He argued that humans still have to give coding agents the right context and put verification steps in place. A recent Hugging Face paper points the same way: agents cleared warnings, kept the bug, and plain CI accepted 85.8% of those wrong repairs.\n\nWhat I see in companies is simple. No one defines \"done\". A green build is treated as proof. The agent never got the context of the codebase.\n\nI've already worked on this with the AskMoses.AI development team, which is 100% agentic. Every dev works with Claude Code on the project. Another Claude reviews the pull request. The human decides on business grounds, not technical ones. Deploys run on Vercel with 1-click rollback and daily backups.\n\nAgents write the code. Humans own the context, the tests and the definition of done.\n\nComment CLAUDE and I'll DM you how I did it.\n\nSources: techcrunch.com, huggingface.co\n\n#AIAgents #SoftwareEngineering #ClaudeCode #AIinProduction #DevOps",
+      "imagens": [
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-03-ai-software-factories-need-human-context/1.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-03-ai-software-factories-need-human-context/2.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-03-ai-software-factories-need-human-context/3.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-03-ai-software-factories-need-human-context/4.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-03-ai-software-factories-need-human-context/5.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-03-ai-software-factories-need-human-context/6.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-03-ai-software-factories-need-human-context/7.jpg"
+      ],
+      "capa": "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-03-ai-software-factories-need-human-context/1.jpg",
+      "gerado_em": "2026-12-03T09:30:53.295Z",
+      "traducoes": {
+        "en": {
+          "titulo": "Agents write the code. Who decides if it's right?",
+          "subtitulo": "Code is now abundant. Confidence in it is the scarce part.",
+          "slides": [
+            {
+              "type": "hook",
+              "eyebrow": "AI ON THE RISE · SOFTWARE FACTORIES",
+              "headline": "Agents write the code. Who decides if it's right?",
+              "sub": "Code is now abundant. Confidence in it is the scarce part."
+            },
+            {
+              "type": "text",
+              "eyebrow": "WHAT HAPPENED",
+              "headline": "Sonar's CEO: AI software factories still need human help",
+              "body": "At the AI Dev conference in New York, Sonar CEO Tariq Shaukat said code is now abundant, but confidence has never been more scarce. His point: humans must give coding agents the right context and set up the verification steps."
+            },
+            {
+              "type": "stat",
+              "eyebrow": "THE NUMBER",
+              "stat": "85.8%",
+              "label": "of wrong repairs were accepted by plain CI in a recent paper",
+              "sub": "Agents cleared the warning but kept the bug. The build still went green."
+            },
+            {
+              "type": "bullets",
+              "eyebrow": "THE REAL PROBLEM IN COMPANIES",
+              "headline": "What I see in companies adopting coding agents",
+              "items": [
+                "Nobody wrote down what \"done\" means, so the agent picks the shortest path",
+                "A green build gets treated as proof that the code is correct",
+                "The agent doesn't know the codebase rules, and no one gave it that context"
+              ]
+            },
+            {
+              "type": "bullets",
+              "eyebrow": "I'VE ALREADY SOLVED THIS",
+              "headline": "The AskMoses.AI development team is 100% agentic, with humans in the loop",
+              "items": [
+                "Every dev works with Claude Code on the project",
+                "Another Claude reviews the pull request",
+                "The human decides on business grounds, not technical ones",
+                "Deploys on Vercel with 1-click rollback and daily backups"
+              ],
+              "highlight_last": true
+            },
+            {
+              "type": "text",
+              "eyebrow": "MY TAKE",
+              "headline": "Measure instead of assuming.",
+              "body": "A green CI is an assumption, not a measurement. Sonar's CEO described the same code review returning 40 issues, then 11, then 18. In practice, humans own the context, the tests and the definition of done. That is what separates a demo from a factory that ships."
+            },
+            {
+              "type": "cta",
+              "eyebrow": "WANT TO SEE HOW I DID IT?",
+              "headline": "Comment CLAUDE.",
+              "body": "I'll send you the step-by-step of this case by DM. I take AI off the drawing board and put it into production, with measured results.",
+              "button": "Comment CLAUDE · vssolutions.io"
+            }
+          ],
+          "legenda": "AI has made writing code easy. Knowing whether that code is right is the hard part.\n\nAt the AI Dev conference, Sonar CEO Tariq Shaukat said code is now abundant, but confidence has never been more scarce. He argued that humans still have to give coding agents the right context and put verification steps in place. A recent Hugging Face paper points the same way: agents cleared warnings, kept the bug, and plain CI accepted 85.8% of those wrong repairs.\n\nWhat I see in companies is simple. No one defines \"done\". A green build is treated as proof. The agent never got the context of the codebase.\n\nI've already worked on this with the AskMoses.AI development team, which is 100% agentic. Every dev works with Claude Code on the project. Another Claude reviews the pull request. The human decides on business grounds, not technical ones. Deploys run on Vercel with 1-click rollback and daily backups.\n\nAgents write the code. Humans own the context, the tests and the definition of done.\n\nComment CLAUDE and I'll DM you how I did it.\n\nSources: techcrunch.com, huggingface.co\n\n#AIAgents #SoftwareEngineering #ClaudeCode #AIinProduction #DevOps"
+        }
+      }
+    },
     {
       "slug": "2026-12-02-google-ai-search-analytics-for-publishers",
       "data": "2026-12-02",

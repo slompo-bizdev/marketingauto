@@ -1,0 +1,39 @@
+{
+  "slug": "2026-12-03-ai-software-factories-need-human-context",
+  "slides": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png",
+    "7.png"
+  ],
+  "slides_jpg": [
+    "1.jpg",
+    "2.jpg",
+    "3.jpg",
+    "4.jpg",
+    "5.jpg",
+    "6.jpg",
+    "7.jpg"
+  ],
+  "story": "story.png",
+  "story_jpg": "story.jpg",
+  "caption": "AI has made writing code easy. Knowing whether that code is right is the hard part.\n\nAt the AI Dev conference, Sonar CEO Tariq Shaukat said code is now abundant, but confidence has never been more scarce. He argued that humans still have to give coding agents the right context and put verification steps in place. A recent Hugging Face paper points the same way: agents cleared warnings, kept the bug, and plain CI accepted 85.8% of those wrong repairs.\n\nWhat I see in companies is simple. No one defines \"done\". A green build is treated as proof. The agent never got the context of the codebase.\n\nI've already worked on this with the AskMoses.AI development team, which is 100% agentic. Every dev works with Claude Code on the project. Another Claude reviews the pull request. The human decides on business grounds, not technical ones. Deploys run on Vercel with 1-click rollback and daily backups.\n\nAgents write the code. Humans own the context, the tests and the definition of done.\n\nComment CLAUDE and I'll DM you how I did it.\n\nSources: techcrunch.com, huggingface.co\n\n#AIAgents #SoftwareEngineering #ClaudeCode #AIinProduction #DevOps",
+  "first_comment": "Sources: https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/ · https://huggingface.co/papers/2612.02421\n\nvssolutions.io",
+  "en": {
+    "slides_jpg": [
+      "1.jpg",
+      "2.jpg",
+      "3.jpg",
+      "4.jpg",
+      "5.jpg",
+      "6.jpg",
+      "7.jpg"
+    ],
+    "pdf": "carousel-en.pdf",
+    "title": "Agents write the code. Who decides if it's right?",
+    "caption": "AI has made writing code easy. Knowing whether that code is right is the hard part.\n\nAt the AI Dev conference, Sonar CEO Tariq Shaukat said code is now abundant, but confidence has never been more scarce. He argued that humans still have to give coding agents the right context and put verification steps in place. A recent Hugging Face paper points the same way: agents cleared warnings, kept the bug, and plain CI accepted 85.8% of those wrong repairs.\n\nWhat I see in companies is simple. No one defines \"done\". A green build is treated as proof. The agent never got the context of the codebase.\n\nI've already worked on this with the AskMoses.AI development team, which is 100% agentic. Every dev works with Claude Code on the project. Another Claude reviews the pull request. The human decides on business grounds, not technical ones. Deploys run on Vercel with 1-click rollback and daily backups.\n\nAgents write the code. Humans own the context, the tests and the definition of done.\n\nComment CLAUDE and I'll DM you how I did it.\n\nSources: techcrunch.com, huggingface.co\n\n#AIAgents #SoftwareEngineering #ClaudeCode #AIinProduction #DevOps"
+  }
+}
