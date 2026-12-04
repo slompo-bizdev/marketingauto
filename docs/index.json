@@ -1,6 +1,150 @@
 {
-  "atualizado_em": "2026-12-03T09:32:02.022194Z",
+  "atualizado_em": "2026-12-04T09:32:34.846019Z",
   "posts": [
+    {
+      "slug": "2026-12-04-open-weight-models-vs-your-ai-stack",
+      "data": "2026-12-04",
+      "titulo": "Open models are closing in. Is your model choice still current?",
+      "subtitulo": "The gap to the proprietary frontier is now counted in months.",
+      "tema": "Open-weight models are closing in on frontier AI: what it means for your stack",
+      "tipo": "ponte",
+      "case_id": "sdr",
+      "palavra": "SDR",
+      "valor": "Measure instead of assuming.",
+      "fontes": [
+        "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+        "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+      ],
+      "slides": [
+        {
+          "type": "hook",
+          "eyebrow": "AI ON THE RISE · OPEN-WEIGHT MODELS",
+          "headline": "Open models are closing in. Is your model choice still current?",
+          "sub": "The gap to the proprietary frontier is now counted in months."
+        },
+        {
+          "type": "text",
+          "eyebrow": "WHAT HAPPENED",
+          "headline": "A new analysis puts open-weight models months behind the frontier",
+          "body": "Sebastian Raschka plotted the open-weight lag from May 2024 to December 2026. Several flagship open releases were roughly 2 to 6 months behind at launch. Qwen4-35B-A3B also landed on Hugging Face under an Apache-2.0 license."
+        },
+        {
+          "type": "stat",
+          "eyebrow": "THE NUMBER",
+          "stat": "93 days",
+          "label": "Kimi K3.1 Pro's lag behind the proprietary frontier on December 3",
+          "sub": "Its score of 337 was reached by a proprietary model about 3 months earlier."
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "THE REAL PROBLEM IN COMPANIES",
+          "headline": "What I see in companies choosing a model",
+          "items": [
+            "The model gets picked by reputation, then nobody revisits the decision.",
+            "Nobody tests alternatives on the company's own task, with its own data.",
+            "The question stays 'which is best?' instead of 'which is good enough?'"
+          ]
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "I'VE ALREADY SOLVED THIS",
+          "headline": "A building materials store in southern Brazil: fit and cost first",
+          "items": [
+            "The AI never sees the catalog of 13,312 products: search hands it 8 results.",
+            "The whole flow has 9 nodes: one agent and three tools.",
+            "65 out of 65 real customer questions found the right product."
+          ],
+          "highlight_last": true
+        },
+        {
+          "type": "text",
+          "eyebrow": "MY TAKE",
+          "headline": "Measure instead of assuming.",
+          "body": "Don't ask which model is best. Build an eval from your own real questions and run each candidate through it. If a cheaper or open model passes, that is the right pick for production. The leaderboard doesn't know your task. Your eval does."
+        },
+        {
+          "type": "cta",
+          "eyebrow": "WANT TO SEE HOW I DID IT?",
+          "headline": "Comment SDR.",
+          "body": "I'll send you the step-by-step of this case by DM. I take AI off the drawing board and put it into production, with measured results.",
+          "button": "Comment SDR · vssolutions.io"
+        }
+      ],
+      "legenda": "Open-weight models are closing in on the proprietary frontier.\n\nSebastian Raschka plotted the lag from May 2024 to December 2026. Several flagship open releases were roughly 2 to 6 months behind at launch. On December 3, Kimi K3.1 Pro sat about 93 days behind the leading proprietary model on his index. Qwen4-35B-A3B also appeared on Hugging Face under Apache-2.0.\n\nIn practice, this reopens a decision many companies made once and never looked at again: which model runs in production.\n\nWhat I see is that the model gets picked by reputation. Nobody tests it against the company's own task. The question stays 'which is best?' when it should be 'which is good enough?'\n\nI built an AI sales rep on WhatsApp for a building materials store in southern Brazil. The AI never sees the catalog of 13,312 products. A simple search answers in milliseconds and hands 8 results to the model. The whole flow has 9 nodes. Result: 65 out of 65 real customer questions found the right product.\n\nThe model there was chosen for task fit and cost. That is the decision open-weight models are now reopening.\n\nMeasure instead of assuming.\n\nComment SDR and I'll DM you how I did it.\n\nSources: sebastianraschka.com, huggingface.co\n\n#AI #OpenSource #LLM #AIEngineering #AIinProduction",
+      "imagens": [
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-04-open-weight-models-vs-your-ai-stack/1.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-04-open-weight-models-vs-your-ai-stack/2.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-04-open-weight-models-vs-your-ai-stack/3.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-04-open-weight-models-vs-your-ai-stack/4.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-04-open-weight-models-vs-your-ai-stack/5.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-04-open-weight-models-vs-your-ai-stack/6.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-04-open-weight-models-vs-your-ai-stack/7.jpg"
+      ],
+      "capa": "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-04-open-weight-models-vs-your-ai-stack/1.jpg",
+      "gerado_em": "2026-12-04T09:30:54.497Z",
+      "traducoes": {
+        "en": {
+          "titulo": "Open models are closing in. Is your model choice still current?",
+          "subtitulo": "The gap to the proprietary frontier is now counted in months.",
+          "slides": [
+            {
+              "type": "hook",
+              "eyebrow": "AI ON THE RISE · OPEN-WEIGHT MODELS",
+              "headline": "Open models are closing in. Is your model choice still current?",
+              "sub": "The gap to the proprietary frontier is now counted in months."
+            },
+            {
+              "type": "text",
+              "eyebrow": "WHAT HAPPENED",
+              "headline": "A new analysis puts open-weight models months behind the frontier",
+              "body": "Sebastian Raschka plotted the open-weight lag from May 2024 to December 2026. Several flagship open releases were roughly 2 to 6 months behind at launch. Qwen4-35B-A3B also landed on Hugging Face under an Apache-2.0 license."
+            },
+            {
+              "type": "stat",
+              "eyebrow": "THE NUMBER",
+              "stat": "93 days",
+              "label": "Kimi K3.1 Pro's lag behind the proprietary frontier on December 3",
+              "sub": "Its score of 337 was reached by a proprietary model about 3 months earlier."
+            },
+            {
+              "type": "bullets",
+              "eyebrow": "THE REAL PROBLEM IN COMPANIES",
+              "headline": "What I see in companies choosing a model",
+              "items": [
+                "The model gets picked by reputation, then nobody revisits the decision.",
+                "Nobody tests alternatives on the company's own task, with its own data.",
+                "The question stays 'which is best?' instead of 'which is good enough?'"
+              ]
+            },
+            {
+              "type": "bullets",
+              "eyebrow": "I'VE ALREADY SOLVED THIS",
+              "headline": "A building materials store in southern Brazil: fit and cost first",
+              "items": [
+                "The AI never sees the catalog of 13,312 products: search hands it 8 results.",
+                "The whole flow has 9 nodes: one agent and three tools.",
+                "65 out of 65 real customer questions found the right product."
+              ],
+              "highlight_last": true
+            },
+            {
+              "type": "text",
+              "eyebrow": "MY TAKE",
+              "headline": "Measure instead of assuming.",
+              "body": "Don't ask which model is best. Build an eval from your own real questions and run each candidate through it. If a cheaper or open model passes, that is the right pick for production. The leaderboard doesn't know your task. Your eval does."
+            },
+            {
+              "type": "cta",
+              "eyebrow": "WANT TO SEE HOW I DID IT?",
+              "headline": "Comment SDR.",
+              "body": "I'll send you the step-by-step of this case by DM. I take AI off the drawing board and put it into production, with measured results.",
+              "button": "Comment SDR · vssolutions.io"
+            }
+          ],
+          "legenda": "Open-weight models are closing in on the proprietary frontier.\n\nSebastian Raschka plotted the lag from May 2024 to December 2026. Several flagship open releases were roughly 2 to 6 months behind at launch. On December 3, Kimi K3.1 Pro sat about 93 days behind the leading proprietary model on his index. Qwen4-35B-A3B also appeared on Hugging Face under Apache-2.0.\n\nIn practice, this reopens a decision many companies made once and never looked at again: which model runs in production.\n\nWhat I see is that the model gets picked by reputation. Nobody tests it against the company's own task. The question stays 'which is best?' when it should be 'which is good enough?'\n\nI built an AI sales rep on WhatsApp for a building materials store in southern Brazil. The AI never sees the catalog of 13,312 products. A simple search answers in milliseconds and hands 8 results to the model. The whole flow has 9 nodes. Result: 65 out of 65 real customer questions found the right product.\n\nThe model there was chosen for task fit and cost. That is the decision open-weight models are now reopening.\n\nMeasure instead of assuming.\n\nComment SDR and I'll DM you how I did it.\n\nSources: sebastianraschka.com, huggingface.co\n\n#AI #OpenSource #LLM #AIEngineering #AIinProduction"
+        }
+      }
+    },
     {
       "slug": "2026-12-03-ai-software-factories-need-human-context",
       "data": "2026-12-03",

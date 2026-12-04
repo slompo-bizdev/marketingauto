@@ -1,0 +1,39 @@
+{
+  "slug": "2026-12-04-open-weight-models-vs-your-ai-stack",
+  "slides": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png",
+    "7.png"
+  ],
+  "slides_jpg": [
+    "1.jpg",
+    "2.jpg",
+    "3.jpg",
+    "4.jpg",
+    "5.jpg",
+    "6.jpg",
+    "7.jpg"
+  ],
+  "story": "story.png",
+  "story_jpg": "story.jpg",
+  "caption": "Open-weight models are closing in on the proprietary frontier.\n\nSebastian Raschka plotted the lag from May 2024 to December 2026. Several flagship open releases were roughly 2 to 6 months behind at launch. On December 3, Kimi K3.1 Pro sat about 93 days behind the leading proprietary model on his index. Qwen4-35B-A3B also appeared on Hugging Face under Apache-2.0.\n\nIn practice, this reopens a decision many companies made once and never looked at again: which model runs in production.\n\nWhat I see is that the model gets picked by reputation. Nobody tests it against the company's own task. The question stays 'which is best?' when it should be 'which is good enough?'\n\nI built an AI sales rep on WhatsApp for a building materials store in southern Brazil. The AI never sees the catalog of 13,312 products. A simple search answers in milliseconds and hands 8 results to the model. The whole flow has 9 nodes. Result: 65 out of 65 real customer questions found the right product.\n\nThe model there was chosen for task fit and cost. That is the decision open-weight models are now reopening.\n\nMeasure instead of assuming.\n\nComment SDR and I'll DM you how I did it.\n\nSources: sebastianraschka.com, huggingface.co\n\n#AI #OpenSource #LLM #AIEngineering #AIinProduction",
+  "first_comment": "Sources: https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html · https://huggingface.co/Qwen/Qwen4-35B-A3B\n\nvssolutions.io",
+  "en": {
+    "slides_jpg": [
+      "1.jpg",
+      "2.jpg",
+      "3.jpg",
+      "4.jpg",
+      "5.jpg",
+      "6.jpg",
+      "7.jpg"
+    ],
+    "pdf": "carousel-en.pdf",
+    "title": "Open models are closing in. Is your model choice still current?",
+    "caption": "Open-weight models are closing in on the proprietary frontier.\n\nSebastian Raschka plotted the lag from May 2024 to December 2026. Several flagship open releases were roughly 2 to 6 months behind at launch. On December 3, Kimi K3.1 Pro sat about 93 days behind the leading proprietary model on his index. Qwen4-35B-A3B also appeared on Hugging Face under Apache-2.0.\n\nIn practice, this reopens a decision many companies made once and never looked at again: which model runs in production.\n\nWhat I see is that the model gets picked by reputation. Nobody tests it against the company's own task. The question stays 'which is best?' when it should be 'which is good enough?'\n\nI built an AI sales rep on WhatsApp for a building materials store in southern Brazil. The AI never sees the catalog of 13,312 products. A simple search answers in milliseconds and hands 8 results to the model. The whole flow has 9 nodes. Result: 65 out of 65 real customer questions found the right product.\n\nThe model there was chosen for task fit and cost. That is the decision open-weight models are now reopening.\n\nMeasure instead of assuming.\n\nComment SDR and I'll DM you how I did it.\n\nSources: sebastianraschka.com, huggingface.co\n\n#AI #OpenSource #LLM #AIEngineering #AIinProduction"
+  }
+}
