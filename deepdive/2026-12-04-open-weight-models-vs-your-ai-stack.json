@@ -1,0 +1,96 @@
+{
+  "slug": "2026-12-04-open-weight-models-vs-your-ai-stack",
+  "topic": "QWEN4 35B",
+  "keyword": "SDR",
+  "hook": {
+    "claim": "\"93 days.\"",
+    "line": "Now the numbers around it.",
+    "say": "This morning: open models trail the frontier by months, and Qwen4-35B-A3B landed under Apache 2.0. At noon I went back in to check the numbers around it."
+  },
+  "findings": [
+    {
+      "label": "SPEED",
+      "big": "14.3 min",
+      "headline": "Average time per Intelligence Index task",
+      "detail": "Artificial Analysis calls it notably slow and very verbose. The median for its class is 5.3 minutes.",
+      "bars": [
+        {
+          "label": "Minutes per task, Qwen4-35B-A3B",
+          "value": 14.3,
+          "display": "14.3",
+          "kind": "accent"
+        },
+        {
+          "label": "Minutes per task, class median",
+          "value": 5.3,
+          "display": "5.3",
+          "kind": "solid"
+        }
+      ],
+      "source": 1,
+      "evidence": "It needs an average of 14.3 minutes per index task, while the median for its class is 5.3 minutes.",
+      "say": "First, Artificial Analysis says it needs 14.3 minutes per task, against 5.3 for its class median. It is smart but slow.",
+      "status": "confirmed"
+    },
+    {
+      "label": "COST",
+      "big": "$0.55",
+      "headline": "Cost per task, versus $4.00 for GPT-6.2 Astra",
+      "detail": "But the index score is 25, against 43 for Qwen4 Max and 62 for GPT-6.2 Astra.",
+      "bars": [
+        {
+          "label": "Dollars per index task, Qwen4-35B-A3B",
+          "value": 0.55,
+          "display": "$0.55",
+          "kind": "accent"
+        },
+        {
+          "label": "Dollars per index task, Qwen4 Max",
+          "value": 3.27,
+          "display": "$3.27",
+          "kind": "solid"
+        },
+        {
+          "label": "Dollars per index task, GPT-6.2 Astra",
+          "value": 4,
+          "display": "$4.00",
+          "kind": "solid"
+        }
+      ],
+      "source": 2,
+      "evidence": "| Qwen4 35B A3B | 25 | $0.55 |",
+      "say": "Second, a task costs $0.55 on this model versus $4.00 on GPT-6.2 Astra. But its index score is 25 against 62.",
+      "status": "confirmed"
+    },
+    {
+      "label": "TOKENS",
+      "big": "175M",
+      "headline": "Output tokens generated to finish the full test",
+      "detail": "That is almost twice as many as usual, so cheap tokens still add up.",
+      "bars": [],
+      "source": 1,
+      "evidence": "For the full test, it generated 175 million output tokens, almost twice as many as usual.",
+      "say": "Third, it generated 175 million output tokens for the full test, almost twice the usual. Cheap tokens, many of them.",
+      "status": "confirmed"
+    }
+  ],
+  "take": {
+    "headline": "Cheap per task is not good enough.",
+    "say": "My take: cheap per task is not the same as good enough. Run it on your own questions and measure time and quality."
+  },
+  "sources": [
+    {
+      "n": 1,
+      "title": "Trending Topics – Qwen4-35B: Alibaba's Small Open Model Leads Its Class",
+      "url": "https://trendingtopics.eu/qwen4-35b-alibaba-open-weight-artificial-analysis-en"
+    },
+    {
+      "n": 2,
+      "title": "Kingy AI – Qwen4-35B-A3B benchmarks, pricing and specs",
+      "url": "https://kingy.ai/blog/qwen4-35b-a3b-benchmarks-pricing-specs/"
+    }
+  ],
+  "caption": "This morning: open-weight models are now months behind the proprietary frontier, and Qwen4-35B-A3B arrived under Apache 2.0.\n\nAt noon I checked the numbers around it. It needs 14.3 minutes per task versus a 5.3 median. A task costs $0.55 versus $4.00 on GPT-6.2 Astra, with an index score of 25 versus 62. The full test used 175M output tokens.\n\nMy take: cheap per task is not the same as good enough. Measure time and quality on your own questions.\n\nComment SDR and I will send you the details by DM.\n\nSources in the first comment.",
+  "first_comment": "Sources:\n[1] Trending Topics – Qwen4-35B: Alibaba's Small Open Model Leads Its Class — https://trendingtopics.eu/qwen4-35b-alibaba-open-weight-artificial-analysis-en\n[2] Kingy AI – Qwen4-35B-A3B benchmarks, pricing and specs — https://kingy.ai/blog/qwen4-35b-a3b-benchmarks-pricing-specs/\n\nvssolutions.io",
+  "gerado_em": "2026-12-04T13:00:28.767Z"
+}
