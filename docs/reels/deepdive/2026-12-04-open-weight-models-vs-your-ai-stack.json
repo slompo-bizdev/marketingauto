@@ -1,0 +1,18 @@
+{
+  "slug": "2026-12-04-open-weight-models-vs-your-ai-stack",
+  "video": "2026-12-04-open-weight-models-vs-your-ai-stack.mp4",
+  "duration": 48.18,
+  "voice": "am_liam",
+  "tts": "kokoro",
+  "caption": "This morning: open-weight models are now months behind the proprietary frontier, and Qwen4-35B-A3B arrived under Apache 2.0.\n\nAt noon I checked the numbers around it. It needs 14.3 minutes per task versus a 5.3 median. A task costs $0.55 versus $4.00 on GPT-6.2 Astra, with an index score of 25 versus 62. The full test used 175M output tokens.\n\nMy take: cheap per task is not the same as good enough. Measure time and quality on your own questions.\n\nComment SDR and I will send you the details by DM.\n\nSources in the first comment.",
+  "first_comment": "Sources:\n[1] Trending Topics – Qwen4-35B: Alibaba's Small Open Model Leads Its Class — https://trendingtopics.eu/qwen4-35b-alibaba-open-weight-artificial-analysis-en\n[2] Kingy AI – Qwen4-35B-A3B benchmarks, pricing and specs — https://kingy.ai/blog/qwen4-35b-a3b-benchmarks-pricing-specs/\n\nvssolutions.io",
+  "keyword": "SDR",
+  "check_dm": "",
+  "scenes": [
+    "This morning: open models trail the frontier by months, and Qwen4-35B-A3B landed under Apache 2.0. At noon I went back in to check the numbers around it.",
+    "First, Artificial Analysis says it needs 14.3 minutes per task, against 5.3 for its class median. It is smart but slow.",
+    "Second, a task costs $0.55 on this model versus $4.00 on GPT-6.2 Astra. But its index score is 25 against 62.",
+    "Third, it generated 175 million output tokens for the full test, almost twice the usual. Cheap tokens, many of them.",
+    "My take: cheap per task is not the same as good enough. Run it on your own questions and measure time and quality."
+  ]
+}
