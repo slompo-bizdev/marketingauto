@@ -1,0 +1,39 @@
+{
+  "slug": "2026-12-05-sierra-3-months-in-2-days-with-codex",
+  "slides": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png",
+    "7.png"
+  ],
+  "slides_jpg": [
+    "1.jpg",
+    "2.jpg",
+    "3.jpg",
+    "4.jpg",
+    "5.jpg",
+    "6.jpg",
+    "7.jpg"
+  ],
+  "story": "story.png",
+  "story_jpg": "story.jpg",
+  "caption": "OpenAI published a customer story today: Sierra says an engineer rebuilt role-based access control for its internal AI platform in 2 days with Codex. His estimate without it: at least a quarter. He describes over 100 pull requests and 50,000 lines of code, verified agentically with browser tools.\n\nThat is a strong claim. In practice, what it suggests is that code generation is no longer the bottleneck. Review, verification and decision-making are.\n\nWhat I see in companies is the same pattern. Agents produce more pull requests than anyone can read. Nobody owns approval. Speed gets celebrated, but nobody measures what shipped or what it cost to review.\n\nThis is how the AskMoses.AI development team works. Every dev uses Claude Code. Another Claude reviews the pull request. The human decides on business grounds, not technical ones. Deploys run on Vercel with 1-click rollback and daily backups.\n\nMeasure instead of assuming. Speed only counts when you can show what actually reached production.\n\nComment CLAUDE and I'll DM you how I did it.\n\nSources: openai.com, dmitryfrank.com\n\n#AIAgents #AICoding #SoftwareEngineering #Codex #ClaudeCode",
+  "first_comment": "Sources: https://openai.com/business/customer-stories/sierra-internal-ai-codex · https://dmitryfrank.com/articles/ai_for_coding_in_2026\n\nvssolutions.io",
+  "en": {
+    "slides_jpg": [
+      "1.jpg",
+      "2.jpg",
+      "3.jpg",
+      "4.jpg",
+      "5.jpg",
+      "6.jpg",
+      "7.jpg"
+    ],
+    "pdf": "carousel-en.pdf",
+    "title": "3 months of work in 2 days. Who checked what shipped?",
+    "caption": "OpenAI published a customer story today: Sierra says an engineer rebuilt role-based access control for its internal AI platform in 2 days with Codex. His estimate without it: at least a quarter. He describes over 100 pull requests and 50,000 lines of code, verified agentically with browser tools.\n\nThat is a strong claim. In practice, what it suggests is that code generation is no longer the bottleneck. Review, verification and decision-making are.\n\nWhat I see in companies is the same pattern. Agents produce more pull requests than anyone can read. Nobody owns approval. Speed gets celebrated, but nobody measures what shipped or what it cost to review.\n\nThis is how the AskMoses.AI development team works. Every dev uses Claude Code. Another Claude reviews the pull request. The human decides on business grounds, not technical ones. Deploys run on Vercel with 1-click rollback and daily backups.\n\nMeasure instead of assuming. Speed only counts when you can show what actually reached production.\n\nComment CLAUDE and I'll DM you how I did it.\n\nSources: openai.com, dmitryfrank.com\n\n#AIAgents #AICoding #SoftwareEngineering #Codex #ClaudeCode"
+  }
+}
