@@ -1,0 +1,205 @@
+{
+  "slug": "2026-12-05-sierra-3-months-in-2-days-with-codex",
+  "lang": "en",
+  "palette": [
+    "red",
+    "black"
+  ],
+  "accent": "red",
+  "footer": "Victor Slompo · vssolutions.io",
+  "footer_last": "Victor Slompo · Florianópolis, Brazil · GMT-3",
+  "story_eyebrow": "QUESTION OF THE DAY",
+  "story_pergunta": "At your company, who reviews the code your AI writes?",
+  "slides": [
+    {
+      "type": "hook",
+      "eyebrow": "AI ON THE RISE · CODING AGENTS",
+      "headline": "3 months of work in 2 days. Who checked what shipped?",
+      "sub": "Speed is easy to claim. Verified output is the hard part."
+    },
+    {
+      "type": "text",
+      "eyebrow": "WHAT HAPPENED",
+      "headline": "Sierra says Codex cut a 3-month project to 2 days",
+      "body": "OpenAI published a Sierra customer story. An engineer rebuilt role-based access control for Sierra's internal AI platform in two days. He estimates it would have taken at least a quarter without Codex."
+    },
+    {
+      "type": "stat",
+      "eyebrow": "THE NUMBER",
+      "stat": "50,000",
+      "label": "lines of code, over 100 pull requests, in 2 days",
+      "sub": "Per the engineer's own account, verified agentically with browser tools."
+    },
+    {
+      "type": "bullets",
+      "eyebrow": "THE REAL PROBLEM IN COMPANIES",
+      "headline": "What I see in companies: output grows faster than review",
+      "items": [
+        "Agents produce pull requests faster than anyone can read them",
+        "Nobody defines who approves what, so review becomes a rubber stamp",
+        "Speed gets celebrated, but cost of review and rework never gets tracked"
+      ]
+    },
+    {
+      "type": "bullets",
+      "eyebrow": "I'VE ALREADY SOLVED THIS",
+      "headline": "How the AskMoses.AI development team runs agentic work",
+      "items": [
+        "Every dev works with Claude Code on the project",
+        "Another Claude reviews the pull request",
+        "The human decides on business grounds, not technical ones",
+        "Deploys on Vercel with 1-click rollback and daily backups"
+      ],
+      "highlight_last": true
+    },
+    {
+      "type": "text",
+      "eyebrow": "MY TAKE",
+      "headline": "Measure instead of assuming.",
+      "body": "A claim like '3 months in 2 days' only means something if you track what shipped, what broke, and what review cost. In an agentic team, the process around the agent matters more than the agent. That is where speed turns into results."
+    },
+    {
+      "type": "cta",
+      "eyebrow": "WANT TO SEE HOW I DID IT?",
+      "headline": "Comment CLAUDE.",
+      "body": "I'll send you the step-by-step of this case by DM. I take AI off the drawing board and put it into production, with measured results.",
+      "button": "Comment CLAUDE · vssolutions.io"
+    }
+  ],
+  "caption": "OpenAI published a customer story today: Sierra says an engineer rebuilt role-based access control for its internal AI platform in 2 days with Codex. His estimate without it: at least a quarter. He describes over 100 pull requests and 50,000 lines of code, verified agentically with browser tools.\n\nThat is a strong claim. In practice, what it suggests is that code generation is no longer the bottleneck. Review, verification and decision-making are.\n\nWhat I see in companies is the same pattern. Agents produce more pull requests than anyone can read. Nobody owns approval. Speed gets celebrated, but nobody measures what shipped or what it cost to review.\n\nThis is how the AskMoses.AI development team works. Every dev uses Claude Code. Another Claude reviews the pull request. The human decides on business grounds, not technical ones. Deploys run on Vercel with 1-click rollback and daily backups.\n\nMeasure instead of assuming. Speed only counts when you can show what actually reached production.\n\nComment CLAUDE and I'll DM you how I did it.\n\nSources: openai.com, dmitryfrank.com\n\n#AIAgents #AICoding #SoftwareEngineering #Codex #ClaudeCode",
+  "first_comment": "Sources: https://openai.com/business/customer-stories/sierra-internal-ai-codex · https://dmitryfrank.com/articles/ai_for_coding_in_2026\n\nvssolutions.io",
+  "meta": {
+    "tema": "Sierra did 3 months of work in 2 days with Codex: AI coding agents in production",
+    "tipo": "ponte",
+    "case_id": "agentic",
+    "palavra": "CLAUDE",
+    "valor": "Measure instead of assuming.",
+    "angulo": "Speed claims like '3 months in 2 days' only matter if you measure what shipped and what it cost to review, which is exactly how an agentic team has to be run.",
+    "fontes": [
+      "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "https://dmitryfrank.com/articles/ai_for_coding_in_2026"
+    ],
+    "roteiro_reels": "[0-3s] Three months of work in two days. Cool claim. But who checked it?\n[3-20s] Sierra says Codex helped an engineer ship over 100 pull requests in two days. Speed is not the hard part anymore. Review and verification are. If you don't measure what shipped and what review cost, you don't know if you're faster.\n[20-30s] On my team, one Claude writes, another Claude reviews, and a human decides on business grounds. Comment CLAUDE and I'll send you how I did it.",
+    "gerado_em": "2026-12-05T09:30:53.469Z"
+  },
+  "traducoes": {
+    "en": {
+      "slides": [
+        {
+          "type": "hook",
+          "eyebrow": "AI ON THE RISE · CODING AGENTS",
+          "headline": "3 months of work in 2 days. Who checked what shipped?",
+          "sub": "Speed is easy to claim. Verified output is the hard part."
+        },
+        {
+          "type": "text",
+          "eyebrow": "WHAT HAPPENED",
+          "headline": "Sierra says Codex cut a 3-month project to 2 days",
+          "body": "OpenAI published a Sierra customer story. An engineer rebuilt role-based access control for Sierra's internal AI platform in two days. He estimates it would have taken at least a quarter without Codex."
+        },
+        {
+          "type": "stat",
+          "eyebrow": "THE NUMBER",
+          "stat": "50,000",
+          "label": "lines of code, over 100 pull requests, in 2 days",
+          "sub": "Per the engineer's own account, verified agentically with browser tools."
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "THE REAL PROBLEM IN COMPANIES",
+          "headline": "What I see in companies: output grows faster than review",
+          "items": [
+            "Agents produce pull requests faster than anyone can read them",
+            "Nobody defines who approves what, so review becomes a rubber stamp",
+            "Speed gets celebrated, but cost of review and rework never gets tracked"
+          ]
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "I'VE ALREADY SOLVED THIS",
+          "headline": "How the AskMoses.AI development team runs agentic work",
+          "items": [
+            "Every dev works with Claude Code on the project",
+            "Another Claude reviews the pull request",
+            "The human decides on business grounds, not technical ones",
+            "Deploys on Vercel with 1-click rollback and daily backups"
+          ],
+          "highlight_last": true
+        },
+        {
+          "type": "text",
+          "eyebrow": "MY TAKE",
+          "headline": "Measure instead of assuming.",
+          "body": "A claim like '3 months in 2 days' only means something if you track what shipped, what broke, and what review cost. In an agentic team, the process around the agent matters more than the agent. That is where speed turns into results."
+        },
+        {
+          "type": "cta",
+          "eyebrow": "WANT TO SEE HOW I DID IT?",
+          "headline": "Comment CLAUDE.",
+          "body": "I'll send you the step-by-step of this case by DM. I take AI off the drawing board and put it into production, with measured results.",
+          "button": "Comment CLAUDE · vssolutions.io"
+        }
+      ],
+      "caption": "OpenAI published a customer story today: Sierra says an engineer rebuilt role-based access control for its internal AI platform in 2 days with Codex. His estimate without it: at least a quarter. He describes over 100 pull requests and 50,000 lines of code, verified agentically with browser tools.\n\nThat is a strong claim. In practice, what it suggests is that code generation is no longer the bottleneck. Review, verification and decision-making are.\n\nWhat I see in companies is the same pattern. Agents produce more pull requests than anyone can read. Nobody owns approval. Speed gets celebrated, but nobody measures what shipped or what it cost to review.\n\nThis is how the AskMoses.AI development team works. Every dev uses Claude Code. Another Claude reviews the pull request. The human decides on business grounds, not technical ones. Deploys run on Vercel with 1-click rollback and daily backups.\n\nMeasure instead of assuming. Speed only counts when you can show what actually reached production.\n\nComment CLAUDE and I'll DM you how I did it.\n\nSources: openai.com, dmitryfrank.com\n\n#AIAgents #AICoding #SoftwareEngineering #Codex #ClaudeCode"
+    },
+    "ru": {
+      "slides": [
+        {
+          "type": "hook",
+          "eyebrow": "ИИ НАБИРАЕТ ОБОРОТЫ · КОДИНГ-АГЕНТЫ",
+          "headline": "3 месяца работы за 2 дня. Кто проверил, что выкатилось?",
+          "sub": "Заявить о скорости легко. Подтвердить результат — вот что трудно."
+        },
+        {
+          "type": "text",
+          "eyebrow": "ЧТО ПРОИЗОШЛО",
+          "headline": "Sierra говорит, что Codex сократил трёхмесячный проект до 2 дней",
+          "body": "OpenAI опубликовала историю клиента Sierra. Инженер перестроил контроль доступа на основе ролей для внутренней ИИ-платформы Sierra за два дня. По его оценке, без Codex это заняло бы минимум квартал."
+        },
+        {
+          "type": "stat",
+          "eyebrow": "ЦИФРА",
+          "stat": "50 000",
+          "label": "строк кода, более 100 pull request за 2 дня",
+          "sub": "По словам самого инженера, проверено агентно, с помощью браузерных инструментов."
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "НАСТОЯЩАЯ ПРОБЛЕМА В КОМПАНИЯХ",
+          "headline": "Что я вижу в компаниях: выход растёт быстрее, чем ревью",
+          "items": [
+            "Агенты создают pull request быстрее, чем кто-либо успевает их прочитать",
+            "Никто не определяет, кто что утверждает, поэтому ревью превращается в формальность",
+            "Скорость празднуют, а стоимость ревью и переделок никто не считает"
+          ]
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "Я УЖЕ РЕШИЛ ЭТУ ЗАДАЧУ",
+          "headline": "Как команда разработки AskMoses.AI ведёт агентную работу",
+          "items": [
+            "Каждый разработчик работает с Claude Code над проектом",
+            "Другой Claude проверяет pull request",
+            "Решение за человеком, и принимается оно по бизнес-причинам, а не техническим",
+            "Деплой на Vercel с откатом в один клик и ежедневными бэкапами"
+          ],
+          "highlight_last": true
+        },
+        {
+          "type": "text",
+          "eyebrow": "МОЁ МНЕНИЕ",
+          "headline": "Измеряйте, а не предполагайте.",
+          "body": "Утверждение «3 месяца за 2 дня» что-то значит, только если вы отслеживаете, что выкатилось, что сломалось и во что обошлось ревью. В команде с агентами процесс вокруг агента важнее самого агента. Именно здесь скорость превращается в результат."
+        },
+        {
+          "type": "cta",
+          "eyebrow": "ХОТИТЕ УЗНАТЬ, КАК Я ЭТО ДЕЛАЮ?",
+          "headline": "Напишите CLAUDE в комментариях.",
+          "body": "Пришлю пошаговый разбор этого кейса в личные сообщения. Я перевожу ИИ из стадии идей в продакшен, с измеримыми результатами.",
+          "button": "Напишите CLAUDE · vssolutions.io"
+        }
+      ],
+      "caption": "OpenAI сегодня опубликовала историю клиента: Sierra утверждает, что инженер перестроил контроль доступа на основе ролей для своей внутренней ИИ-платформы за 2 дня с Codex. Его оценка без этого инструмента: минимум квартал. Он описывает более 100 pull request и 50 000 строк кода, проверенных агентно с помощью браузерных инструментов.\n\nЭто сильное заявление. На практике это говорит о том, что генерация кода перестала быть узким местом. Узкие места теперь — ревью, проверка и принятие решений.\n\nТо же самое я вижу и в компаниях. Агенты создают больше pull request, чем кто-либо успевает прочитать. Никто не отвечает за утверждение. Скорость празднуют, но никто не измеряет, что выкатилось и во что обошлось ревью.\n\nТак работает команда разработки AskMoses.AI. Каждый разработчик использует Claude Code. Другой Claude проверяет pull request. Решение принимает человек, исходя из бизнес-причин, а не технических. Деплой идёт на Vercel с откатом в один клик и ежедневными бэкапами.\n\nИзмеряйте, а не предполагайте. Скорость имеет значение только тогда, когда вы можете показать, что реально дошло до продакшена.\n\nНапишите CLAUDE в комментариях, и я пришлю вам в личные сообщения, как я это делаю.\n\nИсточники: openai.com, dmitryfrank.com\n\n#AIAgents #AICoding #SoftwareEngineering #Codex #ClaudeCode"
+    }
+  }
+}
