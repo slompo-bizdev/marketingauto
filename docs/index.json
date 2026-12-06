@@ -1,6 +1,218 @@
 {
-  "atualizado_em": "2026-12-05T09:31:59.971697Z",
+  "atualizado_em": "2026-12-06T09:32:16.841773Z",
   "posts": [
+    {
+      "slug": "2026-12-06-agent-memory-simple-beats-clever",
+      "data": "2026-12-06",
+      "titulo": "Your agent's fancy memory layer may lose to a plain log",
+      "subtitulo": "A new write-up tests simple search against specialised memory systems.",
+      "tema": "Agent memory: the bitter lesson says simple beats clever architectures",
+      "tipo": "ponte",
+      "case_id": "sdr",
+      "palavra": "SDR",
+      "valor": "Simple that works beats complex that impresses.",
+      "fontes": [
+        "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
+      ],
+      "slides": [
+        {
+          "type": "hook",
+          "eyebrow": "AI ON THE RISE · AGENT MEMORY",
+          "headline": "Your agent's fancy memory layer may lose to a plain log",
+          "sub": "A new write-up tests simple search against specialised memory systems."
+        },
+        {
+          "type": "text",
+          "eyebrow": "WHAT HAPPENED",
+          "headline": "Hatchery: let the agent query its own event log",
+          "body": "The Hatchery team gave an agent SQL and full-text search over its own raw event log, with no encoding or consolidation step. They report it beats or matches specialised memory systems on all major memory benchmarks. The post hit 315 points on Hacker News today."
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "WHAT CHANGES",
+          "headline": "What this suggests about agent memory",
+          "items": [
+            "Compression at write time can throw away details the task needs later",
+            "Deferring compression until query time keeps the raw information",
+            "They report it scales with model intelligence, so the simple setup improves as models do"
+          ]
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "THE REAL PROBLEM IN COMPANIES",
+          "headline": "What I see in companies: memory gets bought before it is tested",
+          "items": [
+            "Teams pick a memory architecture before looking at real conversations",
+            "Nobody compares the complex option against a plain-files baseline",
+            "Success is judged by how clever it looks, not by sales closed"
+          ]
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "I'VE ALREADY SOLVED THIS",
+          "headline": "Same retrieval problem: a building materials store in southern Brazil",
+          "items": [
+            "13,312 products and 136 ways of writing the unit. 245 slang synonyms mapped.",
+            "The AI never sees the catalog: a simple search hands 8 results to the model in milliseconds.",
+            "9 nodes, one agent, three tools. 65 out of 65 real customer questions found the right product."
+          ],
+          "highlight_last": true
+        },
+        {
+          "type": "text",
+          "eyebrow": "MY TAKE",
+          "headline": "Simple that works beats complex that impresses.",
+          "body": "Before you buy a memory layer, test plain files and retrieval against it on your real conversations. Then measure which one closes more sales. A simple setup you can verify is worth more than an elegant one you have to trust."
+        },
+        {
+          "type": "cta",
+          "eyebrow": "WANT TO SEE HOW I DID IT?",
+          "headline": "Comment SDR.",
+          "body": "I'll send you the step-by-step of this case by DM. I take AI off the drawing board and put it into production, with measured results.",
+          "button": "Comment SDR · vssolutions.io"
+        }
+      ],
+      "legenda": "A write-up from Hatchery made the rounds on Hacker News today (315 points, 108 comments). Their finding: an agent that runs SQL and full-text search over its own raw event log beats or matches specialised memory systems on all major memory benchmarks, and they report it scales with model intelligence. Their argument is that compressing memory at write time loses information the task may need later.\n\nIn practice, I see companies pick a memory architecture before they have tested anything on real conversations. Nobody builds the plain baseline, so nobody knows if the complex layer earns its cost.\n\nI faced a version of this with a WhatsApp sales agent for a building materials store in southern Brazil. 13,312 products, 136 ways of writing the unit of measure, 245 slang synonyms mapped. The AI never sees the catalog. A simple search hands 8 results to the model. The whole flow has 9 nodes. 65 out of 65 real customer questions found the right product.\n\nMy advice: test simple against fancy on your real data, and measure which one closes more sales.\n\nComment SDR and I'll DM you how I did it.\n\nSources: hatchery.build\n\n#AIagents #AgentMemory #LLM #AIinProduction #WhatsAppAutomation",
+      "imagens": [
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-06-agent-memory-simple-beats-clever/1.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-06-agent-memory-simple-beats-clever/2.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-06-agent-memory-simple-beats-clever/3.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-06-agent-memory-simple-beats-clever/4.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-06-agent-memory-simple-beats-clever/5.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-06-agent-memory-simple-beats-clever/6.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-06-agent-memory-simple-beats-clever/7.jpg"
+      ],
+      "capa": "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-06-agent-memory-simple-beats-clever/1.jpg",
+      "gerado_em": "2026-12-06T09:30:59.236Z",
+      "traducoes": {
+        "en": {
+          "titulo": "Your agent's fancy memory layer may lose to a plain log",
+          "subtitulo": "A new write-up tests simple search against specialised memory systems.",
+          "slides": [
+            {
+              "type": "hook",
+              "eyebrow": "AI ON THE RISE · AGENT MEMORY",
+              "headline": "Your agent's fancy memory layer may lose to a plain log",
+              "sub": "A new write-up tests simple search against specialised memory systems."
+            },
+            {
+              "type": "text",
+              "eyebrow": "WHAT HAPPENED",
+              "headline": "Hatchery: let the agent query its own event log",
+              "body": "The Hatchery team gave an agent SQL and full-text search over its own raw event log, with no encoding or consolidation step. They report it beats or matches specialised memory systems on all major memory benchmarks. The post hit 315 points on Hacker News today."
+            },
+            {
+              "type": "bullets",
+              "eyebrow": "WHAT CHANGES",
+              "headline": "What this suggests about agent memory",
+              "items": [
+                "Compression at write time can throw away details the task needs later",
+                "Deferring compression until query time keeps the raw information",
+                "They report it scales with model intelligence, so the simple setup improves as models do"
+              ]
+            },
+            {
+              "type": "bullets",
+              "eyebrow": "THE REAL PROBLEM IN COMPANIES",
+              "headline": "What I see in companies: memory gets bought before it is tested",
+              "items": [
+                "Teams pick a memory architecture before looking at real conversations",
+                "Nobody compares the complex option against a plain-files baseline",
+                "Success is judged by how clever it looks, not by sales closed"
+              ]
+            },
+            {
+              "type": "bullets",
+              "eyebrow": "I'VE ALREADY SOLVED THIS",
+              "headline": "Same retrieval problem: a building materials store in southern Brazil",
+              "items": [
+                "13,312 products and 136 ways of writing the unit. 245 slang synonyms mapped.",
+                "The AI never sees the catalog: a simple search hands 8 results to the model in milliseconds.",
+                "9 nodes, one agent, three tools. 65 out of 65 real customer questions found the right product."
+              ],
+              "highlight_last": true
+            },
+            {
+              "type": "text",
+              "eyebrow": "MY TAKE",
+              "headline": "Simple that works beats complex that impresses.",
+              "body": "Before you buy a memory layer, test plain files and retrieval against it on your real conversations. Then measure which one closes more sales. A simple setup you can verify is worth more than an elegant one you have to trust."
+            },
+            {
+              "type": "cta",
+              "eyebrow": "WANT TO SEE HOW I DID IT?",
+              "headline": "Comment SDR.",
+              "body": "I'll send you the step-by-step of this case by DM. I take AI off the drawing board and put it into production, with measured results.",
+              "button": "Comment SDR · vssolutions.io"
+            }
+          ],
+          "legenda": "A write-up from Hatchery made the rounds on Hacker News today (315 points, 108 comments). Their finding: an agent that runs SQL and full-text search over its own raw event log beats or matches specialised memory systems on all major memory benchmarks, and they report it scales with model intelligence. Their argument is that compressing memory at write time loses information the task may need later.\n\nIn practice, I see companies pick a memory architecture before they have tested anything on real conversations. Nobody builds the plain baseline, so nobody knows if the complex layer earns its cost.\n\nI faced a version of this with a WhatsApp sales agent for a building materials store in southern Brazil. 13,312 products, 136 ways of writing the unit of measure, 245 slang synonyms mapped. The AI never sees the catalog. A simple search hands 8 results to the model. The whole flow has 9 nodes. 65 out of 65 real customer questions found the right product.\n\nMy advice: test simple against fancy on your real data, and measure which one closes more sales.\n\nComment SDR and I'll DM you how I did it.\n\nSources: hatchery.build\n\n#AIagents #AgentMemory #LLM #AIinProduction #WhatsAppAutomation"
+        },
+        "ru": {
+          "titulo": "Ваш навороченный слой памяти для агента может проиграть обычному логу",
+          "subtitulo": "Новый разбор сравнивает простой поиск со специализированными системами памяти.",
+          "slides": [
+            {
+              "type": "hook",
+              "eyebrow": "AI НА ПОДЪЁМЕ · ПАМЯТЬ АГЕНТОВ",
+              "headline": "Ваш навороченный слой памяти для агента может проиграть обычному логу",
+              "sub": "Новый разбор сравнивает простой поиск со специализированными системами памяти."
+            },
+            {
+              "type": "text",
+              "eyebrow": "ЧТО ПРОИЗОШЛО",
+              "headline": "Hatchery: пусть агент запрашивает собственный журнал событий",
+              "body": "Команда Hatchery дала агенту SQL и полнотекстовый поиск по его собственному сырому журналу событий, без этапа кодирования и консолидации. По их данным, на всех основных бенчмарках памяти это не хуже специализированных систем или на том же уровне. Пост сегодня набрал 315 баллов на Hacker News."
+            },
+            {
+              "type": "bullets",
+              "eyebrow": "ЧТО МЕНЯЕТСЯ",
+              "headline": "Что это говорит о памяти агентов",
+              "items": [
+                "Сжатие на этапе записи может выбросить детали, которые задача понадобится позже",
+                "Отложенное сжатие до момента запроса сохраняет исходную информацию",
+                "По их данным, результат растёт вместе с интеллектом модели, так что простая схема улучшается вместе с моделями"
+              ]
+            },
+            {
+              "type": "bullets",
+              "eyebrow": "НАСТОЯЩАЯ ПРОБЛЕМА В КОМПАНИЯХ",
+              "headline": "Что я вижу в компаниях: память покупают до того, как её проверили",
+              "items": [
+                "Команды выбирают архитектуру памяти, не посмотрев на реальные диалоги",
+                "Никто не сравнивает сложный вариант с базовым вариантом на простых файлах",
+                "Успех оценивают по тому, насколько умно это выглядит, а не по закрытым продажам"
+              ]
+            },
+            {
+              "type": "bullets",
+              "eyebrow": "Я УЖЕ РЕШАЛ ЭТУ ЗАДАЧУ",
+              "headline": "Та же проблема поиска: магазин стройматериалов на юге Бразилии",
+              "items": [
+                "13 312 товаров и 136 способов написать единицу измерения. Сопоставлено 245 жаргонных синонимов.",
+                "ИИ никогда не видит каталог: простой поиск передаёт модели 8 результатов за миллисекунды.",
+                "9 узлов, один агент, три инструмента. 65 из 65 реальных вопросов клиентов нашли нужный товар."
+              ],
+              "highlight_last": true
+            },
+            {
+              "type": "text",
+              "eyebrow": "МОЁ МНЕНИЕ",
+              "headline": "Простое, которое работает, важнее сложного, которое впечатляет.",
+              "body": "Прежде чем покупать слой памяти, проверьте на ваших реальных диалогах простые файлы и поиск по ним. Затем измерьте, какой вариант закрывает больше продаж. Простая схема, которую можно проверить, стоит дороже элегантной, которой приходится доверять на слово."
+            },
+            {
+              "type": "cta",
+              "eyebrow": "ХОТИТЕ УВИДЕТЬ, КАК Я ЭТО СДЕЛАЛ?",
+              "headline": "Напишите SDR в комментариях.",
+              "body": "Пришлю пошаговый разбор этого кейса в личные сообщения. Я перевожу ИИ из чертежей в продакшн, с измеримыми результатами.",
+              "button": "Напишите SDR · vssolutions.io"
+            }
+          ],
+          "legenda": "Сегодня разбор от Hatchery разошёлся по Hacker News (315 баллов, 108 комментариев). Их вывод: агент, который запускает SQL и полнотекстовый поиск по собственному сырому журналу событий, не хуже или на уровне специализированных систем памяти на всех основных бенчмарках, и, по их словам, результат растёт вместе с интеллектом модели. Их аргумент в том, что сжатие памяти на этапе записи теряет информацию, которая может понадобиться задаче позже.\n\nНа практике я вижу, что компании выбирают архитектуру памяти до того, как что-либо проверили на реальных диалогах. Никто не строит простой базовый вариант, поэтому никто не знает, оправдывает ли сложный слой свою стоимость.\n\nЯ сталкивался с похожей задачей при работе с WhatsApp-агентом для магазина стройматериалов на юге Бразилии. 13 312 товаров, 136 способов написать единицу измерения, 245 жаргонных синонимов в сопоставлении. ИИ никогда не видит каталог. Простой поиск передаёт модели 8 результатов. Весь процесс состоит из 9 узлов. 65 из 65 реальных вопросов клиентов нашли нужный товар.\n\nМой совет: проверьте простое против сложного на ваших реальных данных и измерьте, какой вариант закрывает больше продаж.\n\nНапишите SDR в комментариях, и я пришлю в личные сообщения, как я это сделал.\n\nИсточник: hatchery.build\n\n#AIagents #AgentMemory #LLM #AIinProduction #WhatsAppAutomation"
+        }
+      }
+    },
     {
       "slug": "2026-12-05-sierra-3-months-in-2-days-with-codex",
       "data": "2026-12-05",

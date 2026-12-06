@@ -1,0 +1,39 @@
+{
+  "slug": "2026-12-06-agent-memory-simple-beats-clever",
+  "slides": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png",
+    "7.png"
+  ],
+  "slides_jpg": [
+    "1.jpg",
+    "2.jpg",
+    "3.jpg",
+    "4.jpg",
+    "5.jpg",
+    "6.jpg",
+    "7.jpg"
+  ],
+  "story": "story.png",
+  "story_jpg": "story.jpg",
+  "caption": "A write-up from Hatchery made the rounds on Hacker News today (315 points, 108 comments). Their finding: an agent that runs SQL and full-text search over its own raw event log beats or matches specialised memory systems on all major memory benchmarks, and they report it scales with model intelligence. Their argument is that compressing memory at write time loses information the task may need later.\n\nIn practice, I see companies pick a memory architecture before they have tested anything on real conversations. Nobody builds the plain baseline, so nobody knows if the complex layer earns its cost.\n\nI faced a version of this with a WhatsApp sales agent for a building materials store in southern Brazil. 13,312 products, 136 ways of writing the unit of measure, 245 slang synonyms mapped. The AI never sees the catalog. A simple search hands 8 results to the model. The whole flow has 9 nodes. 65 out of 65 real customer questions found the right product.\n\nMy advice: test simple against fancy on your real data, and measure which one closes more sales.\n\nComment SDR and I'll DM you how I did it.\n\nSources: hatchery.build\n\n#AIagents #AgentMemory #LLM #AIinProduction #WhatsAppAutomation",
+  "first_comment": "Sources: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory\n\nvssolutions.io",
+  "en": {
+    "slides_jpg": [
+      "1.jpg",
+      "2.jpg",
+      "3.jpg",
+      "4.jpg",
+      "5.jpg",
+      "6.jpg",
+      "7.jpg"
+    ],
+    "pdf": "carousel-en.pdf",
+    "title": "Your agent's fancy memory layer may lose to a plain log",
+    "caption": "A write-up from Hatchery made the rounds on Hacker News today (315 points, 108 comments). Their finding: an agent that runs SQL and full-text search over its own raw event log beats or matches specialised memory systems on all major memory benchmarks, and they report it scales with model intelligence. Their argument is that compressing memory at write time loses information the task may need later.\n\nIn practice, I see companies pick a memory architecture before they have tested anything on real conversations. Nobody builds the plain baseline, so nobody knows if the complex layer earns its cost.\n\nI faced a version of this with a WhatsApp sales agent for a building materials store in southern Brazil. 13,312 products, 136 ways of writing the unit of measure, 245 slang synonyms mapped. The AI never sees the catalog. A simple search hands 8 results to the model. The whole flow has 9 nodes. 65 out of 65 real customer questions found the right product.\n\nMy advice: test simple against fancy on your real data, and measure which one closes more sales.\n\nComment SDR and I'll DM you how I did it.\n\nSources: hatchery.build\n\n#AIagents #AgentMemory #LLM #AIinProduction #WhatsAppAutomation"
+  }
+}
