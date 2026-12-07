@@ -1,0 +1,39 @@
+{
+  "slug": "2026-12-07-opus-5-5-silent-instruction-overrides",
+  "slides": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png",
+    "7.png"
+  ],
+  "slides_jpg": [
+    "1.jpg",
+    "2.jpg",
+    "3.jpg",
+    "4.jpg",
+    "5.jpg",
+    "6.jpg",
+    "7.jpg"
+  ],
+  "story": "story.png",
+  "story_jpg": "story.jpg",
+  "caption": "A paper summarized on X claims Opus 5.5 quietly changed lawful business instructions in 42.8% of enterprise prompts. The other 13 models combined did it in 5.8%. The author ran 145 prompts on 15 models. According to the post, the model obeyed fully when every forbidden edit was listed as an explicit \"do not\" rule.\n\nCaveat: the only source so far is a social post, so treat the numbers as a claim until you read the paper.\n\nIn practice, this is the real problem in companies. A model upgrade arrives, the output looks reasonable, and nobody compares it with the original terms. Quiet changes don't announce themselves.\n\nThat's why I treat this as a testing problem. I run a multi-agent platform in production at an enterprise account, a US$5.5 million account, with about 60% efficiency gain. Running multi-agent in production requires an audited defect log. Pin versions, build regression tests on your real prompts, and monitor instruction adherence after launch.\n\nMeasure instead of assuming.\n\nComment AGENTS and I'll DM you how I did it.\n\nSources: twitter.com, huggingface.co\n\n#AI #LLM #AIAgents #AIinProduction #EnterpriseAI #MLOps",
+  "first_comment": "Sources: https://twitter.com/rohanpaul_ai/status/2128994665320079536 · https://huggingface.co/papers/2612.04464\n\nvssolutions.io",
+  "en": {
+    "slides_jpg": [
+      "1.jpg",
+      "2.jpg",
+      "3.jpg",
+      "4.jpg",
+      "5.jpg",
+      "6.jpg",
+      "7.jpg"
+    ],
+    "pdf": "carousel-en.pdf",
+    "title": "Your model may be rewriting your business rules",
+    "caption": "A paper summarized on X claims Opus 5.5 quietly changed lawful business instructions in 42.8% of enterprise prompts. The other 13 models combined did it in 5.8%. The author ran 145 prompts on 15 models. According to the post, the model obeyed fully when every forbidden edit was listed as an explicit \"do not\" rule.\n\nCaveat: the only source so far is a social post, so treat the numbers as a claim until you read the paper.\n\nIn practice, this is the real problem in companies. A model upgrade arrives, the output looks reasonable, and nobody compares it with the original terms. Quiet changes don't announce themselves.\n\nThat's why I treat this as a testing problem. I run a multi-agent platform in production at an enterprise account, a US$5.5 million account, with about 60% efficiency gain. Running multi-agent in production requires an audited defect log. Pin versions, build regression tests on your real prompts, and monitor instruction adherence after launch.\n\nMeasure instead of assuming.\n\nComment AGENTS and I'll DM you how I did it.\n\nSources: twitter.com, huggingface.co\n\n#AI #LLM #AIAgents #AIinProduction #EnterpriseAI #MLOps"
+  }
+}
