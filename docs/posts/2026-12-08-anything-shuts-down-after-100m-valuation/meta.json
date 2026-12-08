@@ -1,0 +1,39 @@
+{
+  "slug": "2026-12-08-anything-shuts-down-after-100m-valuation",
+  "slides": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png",
+    "7.png"
+  ],
+  "slides_jpg": [
+    "1.jpg",
+    "2.jpg",
+    "3.jpg",
+    "4.jpg",
+    "5.jpg",
+    "6.jpg",
+    "7.jpg"
+  ],
+  "story": "story.png",
+  "story_jpg": "story.jpg",
+  "caption": "Anything, a San Francisco vibe-coding startup, is shutting down its AI app builder just over a year after raising funding at a $100 million valuation. TechCrunch reports the editor goes offline on December 11 and hosting ends on January 4, 2027. The company says it is taking Anything in a new direction. It is unclear what prompted the decision.\n\nI can't tell you why they shut down. The source doesn't say. But in practice, what I see in companies is the same pattern: building and launching an AI product is the fast part. The hard part is getting people to use it and proving it delivers value.\n\nI lived this with AskMoses.AI, the SaaS I built end to end and run as a contractor. 17 organizations in the US signed up and 6 actually use it. 11 of 17 never activated, because onboarding required a CRM and a rubric before delivering any value. The margin is 88%, but margin doesn't matter if nobody activates.\n\nLaunching is not the same as being used. Measure it.\n\nComment ADOPTION and I'll DM you how I did it.\n\nSources: techcrunch.com, matduggan.com\n\n#AI #VibeCoding #SaaS #AIProduct #Startups #ProductStrategy",
+  "first_comment": "Sources: https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/ · https://matduggan.com/so-all-software-is-free-as-in-money-now/\n\nvssolutions.io",
+  "en": {
+    "slides_jpg": [
+      "1.jpg",
+      "2.jpg",
+      "3.jpg",
+      "4.jpg",
+      "5.jpg",
+      "6.jpg",
+      "7.jpg"
+    ],
+    "pdf": "carousel-en.pdf",
+    "title": "A $100M valuation did not keep this AI app builder alive",
+    "caption": "Anything, a San Francisco vibe-coding startup, is shutting down its AI app builder just over a year after raising funding at a $100 million valuation. TechCrunch reports the editor goes offline on December 11 and hosting ends on January 4, 2027. The company says it is taking Anything in a new direction. It is unclear what prompted the decision.\n\nI can't tell you why they shut down. The source doesn't say. But in practice, what I see in companies is the same pattern: building and launching an AI product is the fast part. The hard part is getting people to use it and proving it delivers value.\n\nI lived this with AskMoses.AI, the SaaS I built end to end and run as a contractor. 17 organizations in the US signed up and 6 actually use it. 11 of 17 never activated, because onboarding required a CRM and a rubric before delivering any value. The margin is 88%, but margin doesn't matter if nobody activates.\n\nLaunching is not the same as being used. Measure it.\n\nComment ADOPTION and I'll DM you how I did it.\n\nSources: techcrunch.com, matduggan.com\n\n#AI #VibeCoding #SaaS #AIProduct #Startups #ProductStrategy"
+  }
+}
