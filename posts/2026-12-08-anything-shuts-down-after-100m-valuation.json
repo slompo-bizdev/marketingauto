@@ -1,0 +1,144 @@
+{
+  "slug": "2026-12-08-anything-shuts-down-after-100m-valuation",
+  "lang": "en",
+  "palette": [
+    "black",
+    "offwhite"
+  ],
+  "accent": "green",
+  "footer": "Victor Slompo · vssolutions.io",
+  "footer_last": "Victor Slompo · Florianópolis, Brazil · GMT-3",
+  "story_eyebrow": "QUESTION OF THE DAY",
+  "story_pergunta": "At your company, who checks whether the AI tool is actually used?",
+  "slides": [
+    {
+      "type": "hook",
+      "eyebrow": "AI ON THE RISE · VIBE CODING",
+      "headline": "A $100M valuation did not keep this AI app builder alive",
+      "sub": "Anything is shutting down its app builder a year after it raised."
+    },
+    {
+      "type": "text",
+      "eyebrow": "WHAT HAPPENED",
+      "headline": "Anything is shutting down its AI app builder",
+      "body": "TechCrunch reports Anything will disable its app editor on December 11 and stop hosting on January 4, 2027. It had raised $11 million at a $100 million valuation and touts 1.5 million builders. The reason for the shutdown is unclear."
+    },
+    {
+      "type": "stat",
+      "eyebrow": "THE NUMBER",
+      "stat": "$100M",
+      "label": "Valuation a year before Anything shut down its app builder",
+      "sub": "It raised $11 million at that valuation, per TechCrunch."
+    },
+    {
+      "type": "bullets",
+      "eyebrow": "THE REAL PROBLEM IN COMPANIES",
+      "headline": "What I see in companies: launch gets the credit, usage doesn't",
+      "items": [
+        "The demo ships fast, and the celebration ends the day it goes live.",
+        "Nobody owns the question of who actually uses it after week one.",
+        "Signups get reported as success while real usage stays unmeasured."
+      ]
+    },
+    {
+      "type": "bullets",
+      "eyebrow": "I'VE ALREADY SOLVED THIS",
+      "headline": "AskMoses.AI, the SaaS I built end to end and run as a contractor",
+      "items": [
+        "17 organizations in the US signed up and 6 actually use it.",
+        "11 of 17 never activated: onboarding required a CRM and a rubric before any value.",
+        "Script Intelligence mines winning CRM calls into a weekly script, minimum 3 calls per organization."
+      ],
+      "highlight_last": true
+    },
+    {
+      "type": "text",
+      "eyebrow": "MY TAKE",
+      "headline": "Launching is not the same as being used.",
+      "body": "Shipping an AI product fast is the easy part. What I see is that the businesses that last measure real usage and results. In my own product, 11 of 17 organizations never activated. A hype valuation can't cover that gap."
+    },
+    {
+      "type": "cta",
+      "eyebrow": "WANT TO SEE HOW I DID IT?",
+      "headline": "Comment ADOPTION.",
+      "body": "I'll send you the step-by-step of this case by DM. I take AI off the drawing board and put it into production, with measured results.",
+      "button": "Comment ADOPTION · vssolutions.io"
+    }
+  ],
+  "caption": "Anything, a San Francisco vibe-coding startup, is shutting down its AI app builder just over a year after raising funding at a $100 million valuation. TechCrunch reports the editor goes offline on December 11 and hosting ends on January 4, 2027. The company says it is taking Anything in a new direction. It is unclear what prompted the decision.\n\nI can't tell you why they shut down. The source doesn't say. But in practice, what I see in companies is the same pattern: building and launching an AI product is the fast part. The hard part is getting people to use it and proving it delivers value.\n\nI lived this with AskMoses.AI, the SaaS I built end to end and run as a contractor. 17 organizations in the US signed up and 6 actually use it. 11 of 17 never activated, because onboarding required a CRM and a rubric before delivering any value. The margin is 88%, but margin doesn't matter if nobody activates.\n\nLaunching is not the same as being used. Measure it.\n\nComment ADOPTION and I'll DM you how I did it.\n\nSources: techcrunch.com, matduggan.com\n\n#AI #VibeCoding #SaaS #AIProduct #Startups #ProductStrategy",
+  "first_comment": "Sources: https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/ · https://matduggan.com/so-all-software-is-free-as-in-money-now/\n\nvssolutions.io",
+  "meta": {
+    "tema": "The vibe-coding app builder Anything shuts down a year after its $100M valuation",
+    "tipo": "ponte",
+    "case_id": "adocao",
+    "palavra": "ADOPTION",
+    "valor": "Launching is not the same as being used.",
+    "angulo": "Shipping an AI product fast is the easy part; the businesses that survive measure real usage and results, and they don't count on a hype valuation to cover the gap.",
+    "fontes": [
+      "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "https://matduggan.com/so-all-software-is-free-as-in-money-now/"
+    ],
+    "roteiro_reels": "[0-3s] A $100M valuation, and the AI app builder still shut down. [3-20s] Anything raised $11 million at that valuation and is closing its app builder a year later. I don't know why, but I know this pattern: shipping is the easy part. In my own SaaS, 17 organizations signed up, 6 use it, and 11 never activated. [20-30s] Launching is not the same as being used. Measure usage, not signups. Comment ADOPTION and I'll send you how I did it.",
+    "gerado_em": "2026-12-08T09:30:59.913Z"
+  },
+  "traducoes": {
+    "en": {
+      "slides": [
+        {
+          "type": "hook",
+          "eyebrow": "AI ON THE RISE · VIBE CODING",
+          "headline": "A $100M valuation did not keep this AI app builder alive",
+          "sub": "Anything is shutting down its app builder a year after it raised."
+        },
+        {
+          "type": "text",
+          "eyebrow": "WHAT HAPPENED",
+          "headline": "Anything is shutting down its AI app builder",
+          "body": "TechCrunch reports Anything will disable its app editor on December 11 and stop hosting on January 4, 2027. It had raised $11 million at a $100 million valuation and touts 1.5 million builders. The reason for the shutdown is unclear."
+        },
+        {
+          "type": "stat",
+          "eyebrow": "THE NUMBER",
+          "stat": "$100M",
+          "label": "Valuation a year before Anything shut down its app builder",
+          "sub": "It raised $11 million at that valuation, per TechCrunch."
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "THE REAL PROBLEM IN COMPANIES",
+          "headline": "What I see in companies: launch gets the credit, usage doesn't",
+          "items": [
+            "The demo ships fast, and the celebration ends the day it goes live.",
+            "Nobody owns the question of who actually uses it after week one.",
+            "Signups get reported as success while real usage stays unmeasured."
+          ]
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "I'VE ALREADY SOLVED THIS",
+          "headline": "AskMoses.AI, the SaaS I built end to end and run as a contractor",
+          "items": [
+            "17 organizations in the US signed up and 6 actually use it.",
+            "11 of 17 never activated: onboarding required a CRM and a rubric before any value.",
+            "Script Intelligence mines winning CRM calls into a weekly script, minimum 3 calls per organization."
+          ],
+          "highlight_last": true
+        },
+        {
+          "type": "text",
+          "eyebrow": "MY TAKE",
+          "headline": "Launching is not the same as being used.",
+          "body": "Shipping an AI product fast is the easy part. What I see is that the businesses that last measure real usage and results. In my own product, 11 of 17 organizations never activated. A hype valuation can't cover that gap."
+        },
+        {
+          "type": "cta",
+          "eyebrow": "WANT TO SEE HOW I DID IT?",
+          "headline": "Comment ADOPTION.",
+          "body": "I'll send you the step-by-step of this case by DM. I take AI off the drawing board and put it into production, with measured results.",
+          "button": "Comment ADOPTION · vssolutions.io"
+        }
+      ],
+      "caption": "Anything, a San Francisco vibe-coding startup, is shutting down its AI app builder just over a year after raising funding at a $100 million valuation. TechCrunch reports the editor goes offline on December 11 and hosting ends on January 4, 2027. The company says it is taking Anything in a new direction. It is unclear what prompted the decision.\n\nI can't tell you why they shut down. The source doesn't say. But in practice, what I see in companies is the same pattern: building and launching an AI product is the fast part. The hard part is getting people to use it and proving it delivers value.\n\nI lived this with AskMoses.AI, the SaaS I built end to end and run as a contractor. 17 organizations in the US signed up and 6 actually use it. 11 of 17 never activated, because onboarding required a CRM and a rubric before delivering any value. The margin is 88%, but margin doesn't matter if nobody activates.\n\nLaunching is not the same as being used. Measure it.\n\nComment ADOPTION and I'll DM you how I did it.\n\nSources: techcrunch.com, matduggan.com\n\n#AI #VibeCoding #SaaS #AIProduct #Startups #ProductStrategy"
+    }
+  }
+}
