@@ -1,6 +1,152 @@
 {
-  "atualizado_em": "2026-12-08T09:32:00.828374Z",
+  "atualizado_em": "2026-12-09T09:31:53.619549Z",
   "posts": [
+    {
+      "slug": "2026-12-09-coding-agents-harness-vs-model",
+      "data": "2026-12-09",
+      "titulo": "Same model. Same success rate. Up to 5x the cost.",
+      "subtitulo": "The scaffolding around the model drives the bill.",
+      "tema": "Coding agents: the harness around the model matters as much as the model itself",
+      "tipo": "ponte",
+      "case_id": "agentic",
+      "palavra": "CLAUDE",
+      "valor": "Measure instead of assuming.",
+      "fontes": [
+        "https://huggingface.co/papers/2612.05657",
+        "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+      ],
+      "slides": [
+        {
+          "type": "hook",
+          "eyebrow": "AI ON THE RISE · CODING AGENT HARNESS",
+          "headline": "Same model. Same success rate. Up to 5x the cost.",
+          "sub": "The scaffolding around the model drives the bill."
+        },
+        {
+          "type": "text",
+          "eyebrow": "WHAT HAPPENED",
+          "headline": "A new study measures what the harness adds to coding agents",
+          "body": "The HarnessTax paper tested eight models in three production harnesses (Claude Code, Codex, Pi) on four benchmarks. For a fixed model, the harness barely moved success rate. It moved cost a lot."
+        },
+        {
+          "type": "stat",
+          "eyebrow": "THE NUMBER",
+          "stat": "2.1x",
+          "label": "Claude Code vs Pi, same model, Terminal-Bench 4.0",
+          "sub": "No statistically detectable gap in success rate, per the paper."
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "THE REAL PROBLEM IN COMPANIES",
+          "headline": "What I see in companies: the model gets blamed, the harness gets ignored",
+          "items": [
+            "Teams pay for a bigger model before looking at what gets sent on every call",
+            "Nobody owns context, tools and review loops as one designed system",
+            "Cost per task is not tracked, so waste in the scaffolding stays invisible"
+          ]
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "I'VE ALREADY SOLVED THIS",
+          "headline": "The AskMoses.AI development team runs on a designed harness",
+          "items": [
+            "A 100% agentic team: every dev works with Claude Code on the project",
+            "Another Claude reviews the pull request before anything moves forward",
+            "The human decides on business grounds, not technical ones",
+            "Deploys on Vercel with 1-click rollback and daily backups"
+          ],
+          "highlight_last": true
+        },
+        {
+          "type": "text",
+          "eyebrow": "MY TAKE",
+          "headline": "Measure instead of assuming.",
+          "body": "The paper found that extra cost comes from the system prompt, tool definitions and context re-sent on every call, including tools the model never uses. In practice, you only find that by measuring your own setup before upgrading the model."
+        },
+        {
+          "type": "cta",
+          "eyebrow": "WANT TO SEE HOW I DID IT?",
+          "headline": "Comment CLAUDE.",
+          "body": "I'll send you the step-by-step of this case by DM. I take AI off the drawing board and put it into production, with measured results.",
+          "button": "Comment CLAUDE · vssolutions.io"
+        }
+      ],
+      "legenda": "A new paper called HarnessTax tested how much the harness around a coding agent matters. Eight models, three production harnesses (Claude Code, Codex, Pi), four benchmarks.\n\nThe finding: for a fixed model, the harness has little effect on success rate but a much larger effect on cost. With one model on Terminal-Bench 4.0, Claude Code cost 2.1x as much as Pi, with no statistically detectable gap in success. Much of the extra cost comes from the system prompt, tool definitions and context re-sent on every call, including tools the model never calls.\n\nWhat I see in companies is the same pattern. The model gets blamed or upgraded, while the context, tools and review loops around it are never measured.\n\nI already work this way. On the AskMoses.AI development team, every dev works with Claude Code on the project, and another Claude reviews the pull request. The human decides on business grounds, not technical ones. Deploys run on Vercel with 1-click rollback and daily backups.\n\nBefore paying for a bigger model, measure your harness.\n\nComment CLAUDE and I'll DM you how I did it.\n\nSources: huggingface.co, blog.github.com\n\n#AIAgents #CodingAgents #ClaudeCode #AIEngineering #LLMOps",
+      "imagens": [
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-09-coding-agents-harness-vs-model/1.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-09-coding-agents-harness-vs-model/2.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-09-coding-agents-harness-vs-model/3.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-09-coding-agents-harness-vs-model/4.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-09-coding-agents-harness-vs-model/5.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-09-coding-agents-harness-vs-model/6.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-09-coding-agents-harness-vs-model/7.jpg"
+      ],
+      "capa": "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-09-coding-agents-harness-vs-model/1.jpg",
+      "gerado_em": "2026-12-09T09:30:55.828Z",
+      "traducoes": {
+        "en": {
+          "titulo": "Same model. Same success rate. Up to 5x the cost.",
+          "subtitulo": "The scaffolding around the model drives the bill.",
+          "slides": [
+            {
+              "type": "hook",
+              "eyebrow": "AI ON THE RISE · CODING AGENT HARNESS",
+              "headline": "Same model. Same success rate. Up to 5x the cost.",
+              "sub": "The scaffolding around the model drives the bill."
+            },
+            {
+              "type": "text",
+              "eyebrow": "WHAT HAPPENED",
+              "headline": "A new study measures what the harness adds to coding agents",
+              "body": "The HarnessTax paper tested eight models in three production harnesses (Claude Code, Codex, Pi) on four benchmarks. For a fixed model, the harness barely moved success rate. It moved cost a lot."
+            },
+            {
+              "type": "stat",
+              "eyebrow": "THE NUMBER",
+              "stat": "2.1x",
+              "label": "Claude Code vs Pi, same model, Terminal-Bench 4.0",
+              "sub": "No statistically detectable gap in success rate, per the paper."
+            },
+            {
+              "type": "bullets",
+              "eyebrow": "THE REAL PROBLEM IN COMPANIES",
+              "headline": "What I see in companies: the model gets blamed, the harness gets ignored",
+              "items": [
+                "Teams pay for a bigger model before looking at what gets sent on every call",
+                "Nobody owns context, tools and review loops as one designed system",
+                "Cost per task is not tracked, so waste in the scaffolding stays invisible"
+              ]
+            },
+            {
+              "type": "bullets",
+              "eyebrow": "I'VE ALREADY SOLVED THIS",
+              "headline": "The AskMoses.AI development team runs on a designed harness",
+              "items": [
+                "A 100% agentic team: every dev works with Claude Code on the project",
+                "Another Claude reviews the pull request before anything moves forward",
+                "The human decides on business grounds, not technical ones",
+                "Deploys on Vercel with 1-click rollback and daily backups"
+              ],
+              "highlight_last": true
+            },
+            {
+              "type": "text",
+              "eyebrow": "MY TAKE",
+              "headline": "Measure instead of assuming.",
+              "body": "The paper found that extra cost comes from the system prompt, tool definitions and context re-sent on every call, including tools the model never uses. In practice, you only find that by measuring your own setup before upgrading the model."
+            },
+            {
+              "type": "cta",
+              "eyebrow": "WANT TO SEE HOW I DID IT?",
+              "headline": "Comment CLAUDE.",
+              "body": "I'll send you the step-by-step of this case by DM. I take AI off the drawing board and put it into production, with measured results.",
+              "button": "Comment CLAUDE · vssolutions.io"
+            }
+          ],
+          "legenda": "A new paper called HarnessTax tested how much the harness around a coding agent matters. Eight models, three production harnesses (Claude Code, Codex, Pi), four benchmarks.\n\nThe finding: for a fixed model, the harness has little effect on success rate but a much larger effect on cost. With one model on Terminal-Bench 4.0, Claude Code cost 2.1x as much as Pi, with no statistically detectable gap in success. Much of the extra cost comes from the system prompt, tool definitions and context re-sent on every call, including tools the model never calls.\n\nWhat I see in companies is the same pattern. The model gets blamed or upgraded, while the context, tools and review loops around it are never measured.\n\nI already work this way. On the AskMoses.AI development team, every dev works with Claude Code on the project, and another Claude reviews the pull request. The human decides on business grounds, not technical ones. Deploys run on Vercel with 1-click rollback and daily backups.\n\nBefore paying for a bigger model, measure your harness.\n\nComment CLAUDE and I'll DM you how I did it.\n\nSources: huggingface.co, blog.github.com\n\n#AIAgents #CodingAgents #ClaudeCode #AIEngineering #LLMOps"
+        }
+      }
+    },
     {
       "slug": "2026-12-08-anything-shuts-down-after-100m-valuation",
       "data": "2026-12-08",
