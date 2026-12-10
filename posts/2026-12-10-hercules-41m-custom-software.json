@@ -1,0 +1,201 @@
+{
+  "slug": "2026-12-10-hercules-41m-custom-software",
+  "lang": "en",
+  "palette": [
+    "red",
+    "black"
+  ],
+  "accent": "red",
+  "footer": "Victor Slompo · vssolutions.io",
+  "footer_last": "Victor Slompo · Florianópolis, Brazil · GMT-3",
+  "story_eyebrow": "QUESTION OF THE DAY",
+  "story_pergunta": "At your company, which spreadsheet still runs a core process?",
+  "slides": [
+    {
+      "type": "hook",
+      "eyebrow": "AI ON THE RISE · CUSTOM SOFTWARE",
+      "headline": "$41M says your business shouldn't adapt to its software",
+      "sub": "Hercules is betting on custom apps over off-the-shelf tools."
+    },
+    {
+      "type": "text",
+      "eyebrow": "WHAT HAPPENED",
+      "headline": "Hercules raised a $41M Series A led by General Catalyst",
+      "body": "Hercules, founded in 2025, uses AI to build the software businesses run on: CRM, ERP, supply chain. It targets manufacturing, construction, logistics and wholesale. Andreessen Horowitz also participates. Total raised: $46M."
+    },
+    {
+      "type": "stat",
+      "eyebrow": "THE NUMBER",
+      "stat": "$230,000",
+      "label": "The agency quote for an ERP system, eight months of work",
+      "sub": "A freight company built it with Hercules instead and went live in two months."
+    },
+    {
+      "type": "bullets",
+      "eyebrow": "THE REAL PROBLEM IN COMPANIES",
+      "headline": "What I see in companies: the tool decides how you sell",
+      "items": [
+        "Teams bend their process to fit the generic software they bought",
+        "The real rules live in a spreadsheet or in one person's head",
+        "A new app gets built, but nobody checks if the team uses it"
+      ]
+    },
+    {
+      "type": "bullets",
+      "eyebrow": "I'VE ALREADY SOLVED THIS",
+      "headline": "Freedom Marine, a yacht dealer in Canada, replaced its quoting spreadsheet",
+      "items": [
+        "A CPQ configurator with 8 boat models, quotes from CAD 334,000 to CAD 1.87 million",
+        "Compatibility rules between options, exchange rates updated every hour",
+        "The quote goes straight into HubSpot, and the sales team maintains the system on its own"
+      ],
+      "highlight_last": true
+    },
+    {
+      "type": "text",
+      "eyebrow": "MY TAKE",
+      "headline": "Measure instead of assuming.",
+      "body": "Generating a custom app is the easy part. What replaces the spreadsheet is modeling the real rules: pricing, approvals, edge cases. Then you check whether the team actually uses it. Without that, it's just another tool nobody opens."
+    },
+    {
+      "type": "cta",
+      "eyebrow": "WANT TO SEE HOW I DID IT?",
+      "headline": "Comment CPQ.",
+      "body": "I'll send you the step-by-step of this case by DM. I take AI off the drawing board and put it into production, with measured results.",
+      "button": "Comment CPQ · vssolutions.io"
+    }
+  ],
+  "caption": "Hercules just raised $41M, led by General Catalyst with Andreessen Horowitz participating, to build custom business software with AI. CRM, ERP, supply chain. Its pitch: off-the-shelf tools force companies to adapt their process to the product, and custom apps do the opposite.\n\nThe article describes a freight company that got a $230,000 quote from an agency for an ERP system over eight months. The founder built it himself with Hercules and went live in two months.\n\nWhat I see in companies is the same pattern. The real pricing rules sit in a spreadsheet, or in someone's head. Generating an app is the easy part. The hard part is modeling those rules and checking that the team actually uses the result.\n\nThat's what I did for Freedom Marine, a yacht dealer in Canada. I replaced the sales team's spreadsheet with a CPQ quoting system: 8 boat models, quotes from CAD 334,000 to CAD 1.87 million, compatibility rules between options, exchange rates updated every hour, and quotes going straight into HubSpot. The sales team now maintains it on its own.\n\nMeasure instead of assuming.\n\nComment CPQ and I'll DM you how I did it.\n\nSources: techcrunch.com\n\n#AI #CustomSoftware #CPQ #VibeCoding #HubSpot",
+  "first_comment": "Sources: https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/\n\nvssolutions.io",
+  "meta": {
+    "tema": "Hercules raises $41M to replace off-the-shelf software with AI-built custom apps",
+    "tipo": "ponte",
+    "case_id": "cpq",
+    "palavra": "CPQ",
+    "valor": "Measure instead of assuming.",
+    "angulo": "Generating a custom app is the easy part; what makes it replace the spreadsheet is modeling the real business rules (pricing, approvals, edge cases) and measuring whether the team actually uses it.",
+    "fontes": [
+      "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"
+    ],
+    "roteiro_reels": "[0-3s] A startup just raised $41M to replace off-the-shelf software with custom apps.\n[3-20s] Generating the app is the easy part. What matters is modeling your real rules: pricing, approvals, edge cases. I did this for a yacht dealer in Canada, replacing a sales spreadsheet with a quoting system their team maintains on its own.\n[20-30s] Then you measure if the team actually uses it. Comment CPQ and I'll send you how I did it.",
+    "gerado_em": "2026-12-10T09:30:53.455Z"
+  },
+  "traducoes": {
+    "en": {
+      "slides": [
+        {
+          "type": "hook",
+          "eyebrow": "AI ON THE RISE · CUSTOM SOFTWARE",
+          "headline": "$41M says your business shouldn't adapt to its software",
+          "sub": "Hercules is betting on custom apps over off-the-shelf tools."
+        },
+        {
+          "type": "text",
+          "eyebrow": "WHAT HAPPENED",
+          "headline": "Hercules raised a $41M Series A led by General Catalyst",
+          "body": "Hercules, founded in 2025, uses AI to build the software businesses run on: CRM, ERP, supply chain. It targets manufacturing, construction, logistics and wholesale. Andreessen Horowitz also participates. Total raised: $46M."
+        },
+        {
+          "type": "stat",
+          "eyebrow": "THE NUMBER",
+          "stat": "$230,000",
+          "label": "The agency quote for an ERP system, eight months of work",
+          "sub": "A freight company built it with Hercules instead and went live in two months."
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "THE REAL PROBLEM IN COMPANIES",
+          "headline": "What I see in companies: the tool decides how you sell",
+          "items": [
+            "Teams bend their process to fit the generic software they bought",
+            "The real rules live in a spreadsheet or in one person's head",
+            "A new app gets built, but nobody checks if the team uses it"
+          ]
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "I'VE ALREADY SOLVED THIS",
+          "headline": "Freedom Marine, a yacht dealer in Canada, replaced its quoting spreadsheet",
+          "items": [
+            "A CPQ configurator with 8 boat models, quotes from CAD 334,000 to CAD 1.87 million",
+            "Compatibility rules between options, exchange rates updated every hour",
+            "The quote goes straight into HubSpot, and the sales team maintains the system on its own"
+          ],
+          "highlight_last": true
+        },
+        {
+          "type": "text",
+          "eyebrow": "MY TAKE",
+          "headline": "Measure instead of assuming.",
+          "body": "Generating a custom app is the easy part. What replaces the spreadsheet is modeling the real rules: pricing, approvals, edge cases. Then you check whether the team actually uses it. Without that, it's just another tool nobody opens."
+        },
+        {
+          "type": "cta",
+          "eyebrow": "WANT TO SEE HOW I DID IT?",
+          "headline": "Comment CPQ.",
+          "body": "I'll send you the step-by-step of this case by DM. I take AI off the drawing board and put it into production, with measured results.",
+          "button": "Comment CPQ · vssolutions.io"
+        }
+      ],
+      "caption": "Hercules just raised $41M, led by General Catalyst with Andreessen Horowitz participating, to build custom business software with AI. CRM, ERP, supply chain. Its pitch: off-the-shelf tools force companies to adapt their process to the product, and custom apps do the opposite.\n\nThe article describes a freight company that got a $230,000 quote from an agency for an ERP system over eight months. The founder built it himself with Hercules and went live in two months.\n\nWhat I see in companies is the same pattern. The real pricing rules sit in a spreadsheet, or in someone's head. Generating an app is the easy part. The hard part is modeling those rules and checking that the team actually uses the result.\n\nThat's what I did for Freedom Marine, a yacht dealer in Canada. I replaced the sales team's spreadsheet with a CPQ quoting system: 8 boat models, quotes from CAD 334,000 to CAD 1.87 million, compatibility rules between options, exchange rates updated every hour, and quotes going straight into HubSpot. The sales team now maintains it on its own.\n\nMeasure instead of assuming.\n\nComment CPQ and I'll DM you how I did it.\n\nSources: techcrunch.com\n\n#AI #CustomSoftware #CPQ #VibeCoding #HubSpot"
+    },
+    "ru": {
+      "slides": [
+        {
+          "type": "hook",
+          "eyebrow": "ИИ НА ПОДЪЕМЕ · ИНДИВИДУАЛЬНОЕ ПО",
+          "headline": "$41 млн говорят: бизнес не должен подстраиваться под свой софт",
+          "sub": "Hercules делает ставку на индивидуальные приложения вместо готовых коробочных инструментов."
+        },
+        {
+          "type": "text",
+          "eyebrow": "ЧТО ПРОИЗОШЛО",
+          "headline": "Hercules привлек Series A на $41 млн, лидер раунда — General Catalyst",
+          "body": "Hercules, основанная в 2025 году, использует ИИ, чтобы создавать программы, на которых работают бизнесы: CRM, ERP, цепочки поставок. Целевые отрасли: производство, строительство, логистика и оптовая торговля. В раунде также участвует Andreessen Horowitz. Всего привлечено: $46 млн."
+        },
+        {
+          "type": "stat",
+          "eyebrow": "ЦИФРА",
+          "stat": "$230 000",
+          "label": "Предложение агентства за ERP-систему, восемь месяцев работы",
+          "sub": "Грузовая компания построила ее с Hercules и запустила за два месяца."
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "НАСТОЯЩАЯ ПРОБЛЕМА КОМПАНИЙ",
+          "headline": "Что я вижу в компаниях: инструмент решает, как вы продаете",
+          "items": [
+            "Команды перестраивают свои процессы под универсальный софт, который купили",
+            "Реальные правила живут в таблице или в голове одного человека",
+            "Новое приложение создано, но никто не проверяет, пользуется ли им команда"
+          ]
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "Я УЖЕ РЕШАЛ ЭТУ ЗАДАЧУ",
+          "headline": "Freedom Marine, дилер яхт в Канаде, заменил таблицу для расчета КП",
+          "items": [
+            "CPQ-конфигуратор для 8 моделей лодок, КП от CAD 334 000 до CAD 1,87 млн",
+            "Правила совместимости опций, курсы валют обновляются каждый час",
+            "КП уходит прямо в HubSpot, а отдел продаж сам поддерживает систему"
+          ],
+          "highlight_last": true
+        },
+        {
+          "type": "text",
+          "eyebrow": "МОЕ МНЕНИЕ",
+          "headline": "Сначала измеряйте, потом предполагайте.",
+          "body": "Сгенерировать индивидуальное приложение — самая простая часть. Таблицу заменяет моделирование реальных правил: ценообразование, согласования, нестандартные случаи. Затем проверяете, действительно ли команда ими пользуется. Без этого получится еще один инструмент, который никто не открывает."
+        },
+        {
+          "type": "cta",
+          "eyebrow": "ХОТИТЕ УВИДЕТЬ, КАК Я ЭТО СДЕЛАЛ?",
+          "headline": "Напишите CPQ в комментариях.",
+          "body": "Пришлю пошаговый разбор этого кейса в личные сообщения. Я перевожу ИИ из чертежей в продакшн и показываю измеримые результаты.",
+          "button": "Напишите CPQ · vssolutions.io"
+        }
+      ],
+      "caption": "Hercules только что привлекла $41 млн в раунде под руководством General Catalyst с участием Andreessen Horowitz, чтобы создавать с помощью ИИ индивидуальный софт для бизнеса. CRM, ERP, цепочки поставок. Ее аргумент: готовые инструменты заставляют компании подстраивать процесс под продукт, а индивидуальные приложения делают наоборот.\n\nВ статье описана грузовая компания, которая получила от агентства предложение за ERP-систему на $230 000 с восемью месяцами работы. Основатель построил ее сам вместе с Hercules и запустил за два месяца.\n\nТо же самое я вижу и в компаниях. Реальные правила ценообразования лежат в таблице или в голове у кого-то. Сгенерировать приложение — простая часть. Сложная часть — смоделировать эти правила и проверить, что команда действительно ею пользуется.\n\nИменно это я сделал для Freedom Marine, дилера яхт в Канаде. Я заменил таблицу отдела продаж системой CPQ для расчета КП: 8 моделей лодок, КП от CAD 334 000 до CAD 1,87 млн, правила совместимости опций, курсы валют, которые обновляются каждый час, и КП, которые уходят прямо в HubSpot. Теперь отдел продаж поддерживает систему сам.\n\nСначала измеряйте, потом предполагайте.\n\nНапишите CPQ в комментариях, и я пришлю в личные сообщения, как я это сделал.\n\nИсточник: techcrunch.com\n\n#AI #CustomSoftware #CPQ #VibeCoding #HubSpot"
+    }
+  }
+}
