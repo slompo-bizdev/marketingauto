@@ -1,0 +1,39 @@
+{
+  "slug": "2026-12-10-hercules-41m-custom-software",
+  "slides": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png",
+    "7.png"
+  ],
+  "slides_jpg": [
+    "1.jpg",
+    "2.jpg",
+    "3.jpg",
+    "4.jpg",
+    "5.jpg",
+    "6.jpg",
+    "7.jpg"
+  ],
+  "story": "story.png",
+  "story_jpg": "story.jpg",
+  "caption": "Hercules just raised $41M, led by General Catalyst with Andreessen Horowitz participating, to build custom business software with AI. CRM, ERP, supply chain. Its pitch: off-the-shelf tools force companies to adapt their process to the product, and custom apps do the opposite.\n\nThe article describes a freight company that got a $230,000 quote from an agency for an ERP system over eight months. The founder built it himself with Hercules and went live in two months.\n\nWhat I see in companies is the same pattern. The real pricing rules sit in a spreadsheet, or in someone's head. Generating an app is the easy part. The hard part is modeling those rules and checking that the team actually uses the result.\n\nThat's what I did for Freedom Marine, a yacht dealer in Canada. I replaced the sales team's spreadsheet with a CPQ quoting system: 8 boat models, quotes from CAD 334,000 to CAD 1.87 million, compatibility rules between options, exchange rates updated every hour, and quotes going straight into HubSpot. The sales team now maintains it on its own.\n\nMeasure instead of assuming.\n\nComment CPQ and I'll DM you how I did it.\n\nSources: techcrunch.com\n\n#AI #CustomSoftware #CPQ #VibeCoding #HubSpot",
+  "first_comment": "Sources: https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/\n\nvssolutions.io",
+  "en": {
+    "slides_jpg": [
+      "1.jpg",
+      "2.jpg",
+      "3.jpg",
+      "4.jpg",
+      "5.jpg",
+      "6.jpg",
+      "7.jpg"
+    ],
+    "pdf": "carousel-en.pdf",
+    "title": "$41M says your business shouldn't adapt to its software",
+    "caption": "Hercules just raised $41M, led by General Catalyst with Andreessen Horowitz participating, to build custom business software with AI. CRM, ERP, supply chain. Its pitch: off-the-shelf tools force companies to adapt their process to the product, and custom apps do the opposite.\n\nThe article describes a freight company that got a $230,000 quote from an agency for an ERP system over eight months. The founder built it himself with Hercules and went live in two months.\n\nWhat I see in companies is the same pattern. The real pricing rules sit in a spreadsheet, or in someone's head. Generating an app is the easy part. The hard part is modeling those rules and checking that the team actually uses the result.\n\nThat's what I did for Freedom Marine, a yacht dealer in Canada. I replaced the sales team's spreadsheet with a CPQ quoting system: 8 boat models, quotes from CAD 334,000 to CAD 1.87 million, compatibility rules between options, exchange rates updated every hour, and quotes going straight into HubSpot. The sales team now maintains it on its own.\n\nMeasure instead of assuming.\n\nComment CPQ and I'll DM you how I did it.\n\nSources: techcrunch.com\n\n#AI #CustomSoftware #CPQ #VibeCoding #HubSpot"
+  }
+}
