@@ -1,0 +1,69 @@
+{
+  "slug": "2026-12-10-hercules-41m-custom-software",
+  "topic": "HERCULES NUMBERS",
+  "keyword": "CPQ",
+  "hook": {
+    "claim": "\"Went live in two months.\"",
+    "line": "Now the numbers around it.",
+    "say": "This morning: Hercules raised $41M, and a freight firm skipped a $230,000 ERP quote and went live in two months. I went back to check the numbers."
+  },
+  "findings": [
+    {
+      "label": "USERS",
+      "big": "150k",
+      "headline": "Users Hercules reports on its platform",
+      "detail": "Reported with revenue in the tens of millions. Users are not the same as paying companies.",
+      "bars": [],
+      "source": 1,
+      "evidence": "Hercules has reported more than 150,000 users on the platform and revenue in the tens of millions.",
+      "say": "First, Crypto Briefing reports more than 150,000 users on the platform. That counts sign-ups, not companies running their business on it.",
+      "status": "confirmed"
+    },
+    {
+      "label": "REVENUE",
+      "big": "$3M",
+      "headline": "Annualized revenue per employee, per the founder",
+      "detail": "Run rate went from about $1M in January to tens of millions in November. Not independently verified.",
+      "bars": [],
+      "source": 3,
+      "evidence": "annualized revenue per employee stood at about $3 million",
+      "say": "Second, the founder says revenue runs about $3 million per employee. TechCrunch notes these figures were not independently verified.",
+      "status": "confirmed"
+    },
+    {
+      "label": "PRICING",
+      "big": "$50/mo",
+      "headline": "Lowest monthly customer spend, up to tens of thousands",
+      "detail": "A spread of at least 200x. Some customers pay more than they did for their previous software.",
+      "bars": [],
+      "source": 2,
+      "evidence": "Customer spend, per Falk, runs \"from $50 to tens of thousands of dollars a month\"",
+      "say": "Third, customers spend from $50 to tens of thousands of dollars a month. Some pay more than they did before.",
+      "status": "confirmed"
+    }
+  ],
+  "take": {
+    "headline": "Sign-ups are not usage.",
+    "say": "My take: users and revenue show people try it. Shipping is not the same as being used, so measure usage after go-live."
+  },
+  "sources": [
+    {
+      "n": 1,
+      "title": "Crypto Briefing: Fig founder's Hercules raises $41M",
+      "url": "https://cryptobriefing.com/hercules-raises-41m-vibe-coding-business/"
+    },
+    {
+      "n": 2,
+      "title": "Unite.AI: Hercules Raises $41M Series A",
+      "url": "https://www.unite.ai/ai-app-builder-hercules-raises-41m-series-a-led-by-general-catalyst/"
+    },
+    {
+      "n": 3,
+      "title": "DEV Community: $3M per employee, Hercules skips prototypes for ERP",
+      "url": "https://dev.to/frankchu/3m-per-employee-hercules-skips-prototypes-for-erp-1apb"
+    }
+  ],
+  "caption": "This morning I covered Hercules raising $41M to replace off-the-shelf software with AI-built custom apps, including a freight firm that went live in two months.\n\nI went back and found three more data points. 150,000 users reported on the platform. About $3M in annualized revenue per employee, per the founder. Customer spend from $50 to tens of thousands of dollars a month.\n\nMy take: these numbers show people try it. Shipping is not the same as being used, so measure usage after go-live.\n\nComment CPQ and I will send you the details by DM.\n\nSources in the first comment.",
+  "first_comment": "Sources:\n[1] Crypto Briefing: Fig founder's Hercules raises $41M — https://cryptobriefing.com/hercules-raises-41m-vibe-coding-business/\n[2] Unite.AI: Hercules Raises $41M Series A — https://www.unite.ai/ai-app-builder-hercules-raises-41m-series-a-led-by-general-catalyst/\n[3] DEV Community: $3M per employee, Hercules skips prototypes for ERP — https://dev.to/frankchu/3m-per-employee-hercules-skips-prototypes-for-erp-1apb\n\nvssolutions.io",
+  "gerado_em": "2026-12-10T13:00:33.651Z"
+}
