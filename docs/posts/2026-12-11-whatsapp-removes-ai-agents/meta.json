@@ -1,0 +1,39 @@
+{
+  "slug": "2026-12-11-whatsapp-removes-ai-agents",
+  "slides": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png",
+    "7.png"
+  ],
+  "slides_jpg": [
+    "1.jpg",
+    "2.jpg",
+    "3.jpg",
+    "4.jpg",
+    "5.jpg",
+    "6.jpg",
+    "7.jpg"
+  ],
+  "story": "story.png",
+  "story_jpg": "story.jpg",
+  "caption": "WhatsApp is pushing AI agents off its platform. TechCrunch reports that Instinct's agent will be removed on December 14, except in Europe, Brazil and Turkey, where regulators have acted. Twin was also told to remove its agent. Instinct is already moving to its own app and to RCS in Google Messages.\n\nWhat I see in companies: the agent and the channel get built as one thing. The logic lives inside the channel. If the platform changes its rules, the whole thing stops.\n\nI built an AI sales rep on WhatsApp for a building materials store in southern Brazil. The flow has 9 nodes: one agent and three tools (search, size a heater, call a human salesperson). The AI never sees the catalog. A simple search hands 8 results to the model. 65 out of 65 real customer questions found the right product.\n\nMy take: simple that works beats complex that impresses. Keep the agent logic separate from the channel, and use official business APIs.\n\nComment SDR and I'll DM you how I did it.\n\nSources: techcrunch.com\n\n#AIagents #WhatsApp #BusinessAutomation #AIinProduction #Automation",
+  "first_comment": "Sources: https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/ · https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/\n\nvssolutions.io",
+  "en": {
+    "slides_jpg": [
+      "1.jpg",
+      "2.jpg",
+      "3.jpg",
+      "4.jpg",
+      "5.jpg",
+      "6.jpg",
+      "7.jpg"
+    ],
+    "pdf": "carousel-en.pdf",
+    "title": "Your AI agent lives on a channel you don't own",
+    "caption": "WhatsApp is pushing AI agents off its platform. TechCrunch reports that Instinct's agent will be removed on December 14, except in Europe, Brazil and Turkey, where regulators have acted. Twin was also told to remove its agent. Instinct is already moving to its own app and to RCS in Google Messages.\n\nWhat I see in companies: the agent and the channel get built as one thing. The logic lives inside the channel. If the platform changes its rules, the whole thing stops.\n\nI built an AI sales rep on WhatsApp for a building materials store in southern Brazil. The flow has 9 nodes: one agent and three tools (search, size a heater, call a human salesperson). The AI never sees the catalog. A simple search hands 8 results to the model. 65 out of 65 real customer questions found the right product.\n\nMy take: simple that works beats complex that impresses. Keep the agent logic separate from the channel, and use official business APIs.\n\nComment SDR and I'll DM you how I did it.\n\nSources: techcrunch.com\n\n#AIagents #WhatsApp #BusinessAutomation #AIinProduction #Automation"
+  }
+}
