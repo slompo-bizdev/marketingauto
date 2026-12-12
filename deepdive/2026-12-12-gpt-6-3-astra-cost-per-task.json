@@ -1,0 +1,114 @@
+{
+  "slug": "2026-12-12-gpt-6-3-astra-cost-per-task",
+  "topic": "ASTRA COSTS",
+  "keyword": "SDR",
+  "hook": {
+    "claim": "\"1 point behind.\"",
+    "line": "Now the numbers around it.",
+    "say": "The morning post said Astra sits one point behind Claude Fable 5.2 at about four times lower cost per task. I went back to check."
+  },
+  "findings": [
+    {
+      "label": "BENCHMARK",
+      "big": "71.74%",
+      "headline": "Astra tops the Vals Index at max effort",
+      "detail": "Vals AI ran its own test. Claude Fable 5.2 at High scored 70.35%, so Astra leads by 1.39 points.",
+      "bars": [
+        {
+          "label": "Vals Index score (%)",
+          "value": 71.74,
+          "display": "71.74%",
+          "kind": "accent"
+        },
+        {
+          "label": "Fable 5.2 Vals Index score (%)",
+          "value": 70.35,
+          "display": "70.35%",
+          "kind": "solid"
+        }
+      ],
+      "source": 1,
+      "evidence": "At Max, GPT-6.3 Astra leads the Vals Index at 71.74%, 1.39 points ahead of Claude Fable 5.2 at High.",
+      "say": "First, Vals AI's own index has Astra at 71.74% at max effort, 1.39 points ahead of Claude Fable 5.2 at high effort.",
+      "status": "confirmed"
+    },
+    {
+      "label": "PRICE",
+      "big": "$40",
+      "headline": "Output price per million tokens, same as Fable 5.2",
+      "detail": "Claude Opus 5.5 costs about half as much per token. So Astra's savings come from fewer tokens per task.",
+      "bars": [
+        {
+          "label": "Astra output $ per 1M tokens",
+          "value": 40,
+          "display": "$40",
+          "kind": "accent"
+        },
+        {
+          "label": "Fable 5.2 output $ per 1M tokens",
+          "value": 40,
+          "display": "$40",
+          "kind": "solid"
+        },
+        {
+          "label": "Opus 5.5 output $ per 1M tokens",
+          "value": 20,
+          "display": "$20",
+          "kind": "solid"
+        }
+      ],
+      "source": 2,
+      "evidence": "$8 per million input tokens and $40 per million output tokens, unchanged from GPT-6.2 Astra, matching Claude Fable 5.2",
+      "say": "Second, per-token price matches Fable: $8 in, $40 out per million. So the savings must come from fewer tokens used.",
+      "status": "confirmed"
+    },
+    {
+      "label": "LIMIT",
+      "big": "$4.48",
+      "headline": "A 280k-token prompt costs double a 270k one",
+      "detail": "Above 272,000 input tokens, the higher rate applies to the whole request, not just the extra tokens.",
+      "bars": [
+        {
+          "label": "Cost of 270,000 input tokens ($)",
+          "value": 2.16,
+          "display": "$2.16",
+          "kind": "solid"
+        },
+        {
+          "label": "Cost of 280,000 input tokens ($)",
+          "value": 4.48,
+          "display": "$4.48",
+          "kind": "accent"
+        }
+      ],
+      "source": 3,
+      "evidence": "270,000 input tokens cost $2.16, and 280,000 cost $4.48.",
+      "say": "Third, there is a cliff. Past 272,000 input tokens the whole request moves to a higher rate: 270,000 tokens cost $2.16, 280,000 cost $4.48.",
+      "status": "confirmed"
+    }
+  ],
+  "take": {
+    "headline": "Read your bill, not the price list.",
+    "say": "My take: cost per task depends on how many tokens your workflow burns, not the price list. Run your own cases and measure."
+  },
+  "sources": [
+    {
+      "n": 1,
+      "title": "Vals AI: GPT-6.3 Astra: what it is good at and which reasoning effort to use",
+      "url": "https://www.vals.ai/blogs/gpt-6-3-astra-evaluation"
+    },
+    {
+      "n": 2,
+      "title": "MindStudio: GPT-6.3 Astra Pricing, Access, and Usage Limits Explained",
+      "url": "https://www.mindstudio.ai/blog/gpt-6-3-astra-pricing-usage-limits"
+    },
+    {
+      "n": 3,
+      "title": "AlphaCorp: GPT-6.3 Astra Launch: Release Date, Benchmarks, Pricing",
+      "url": "https://alphacorp.ai/blog/gpt-6-3-astra-launch-benchmarks-pricing-and-everything-you-need-to-know"
+    }
+  ],
+  "caption": "This morning: GPT-6.3 Astra ranks one point behind Claude Fable 5.2 on the Artificial Analysis index, at roughly 4x lower cost per task. At noon I went back in to check.\n\nVals AI has Astra at 71.74%, 1.39 points ahead of Fable 5.2. The per-token price is $40 per million output tokens, the same as Fable. Past 272k input tokens the whole request costs more: $2.16 at 270k, $4.48 at 280k.\n\nMy take: cost per task depends on the tokens your workflow burns, not the price list. Measure it on your own cases.\n\nComment SDR and I will send you the details by DM.\n\nSources in the first comment.",
+  "first_comment": "Sources:\n[1] Vals AI: GPT-6.3 Astra: what it is good at and which reasoning effort to use — https://www.vals.ai/blogs/gpt-6-3-astra-evaluation\n[2] MindStudio: GPT-6.3 Astra Pricing, Access, and Usage Limits Explained — https://www.mindstudio.ai/blog/gpt-6-3-astra-pricing-usage-limits\n[3] AlphaCorp: GPT-6.3 Astra Launch: Release Date, Benchmarks, Pricing — https://alphacorp.ai/blog/gpt-6-3-astra-launch-benchmarks-pricing-and-everything-you-need-to-know\n\nvssolutions.io",
+  "gerado_em": "2026-12-12T13:00:26.508Z"
+}
