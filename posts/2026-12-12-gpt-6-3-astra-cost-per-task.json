@@ -1,0 +1,202 @@
+{
+  "slug": "2026-12-12-gpt-6-3-astra-cost-per-task",
+  "lang": "en",
+  "palette": [
+    "offwhite",
+    "black"
+  ],
+  "accent": "green",
+  "footer": "Victor Slompo · vssolutions.io",
+  "footer_last": "Victor Slompo · Florianópolis, Brazil · GMT-3",
+  "story_eyebrow": "QUESTION OF THE DAY",
+  "story_pergunta": "At your company, who tests a new model before you switch?",
+  "slides": [
+    {
+      "type": "hook",
+      "eyebrow": "AI ON THE RISE · GPT-6.3 ASTRA",
+      "headline": "A near-top model at a quarter of the cost. Now what?",
+      "sub": "Cheaper only matters if you can prove it works on your tasks."
+    },
+    {
+      "type": "text",
+      "eyebrow": "WHAT HAPPENED",
+      "headline": "OpenAI launched GPT-6.3 Astra, and it ranks #2 on one index",
+      "body": "Artificial Analysis puts GPT-6.3 Astra 1 point behind Claude Fable 5.2 on its Intelligence Index, at roughly 4x lower cost per task. It also lists weaker spots: its hallucination rate rose 5 points, to 64%."
+    },
+    {
+      "type": "stat",
+      "eyebrow": "THE NUMBER",
+      "stat": "$6.13",
+      "label": "cost per Intelligence Index task for GPT-6.3 Astra at max effort",
+      "sub": "Claude Fable 5.2 costs $26.54 for the same task, per Artificial Analysis."
+    },
+    {
+      "type": "bullets",
+      "eyebrow": "THE REAL PROBLEM IN COMPANIES",
+      "headline": "What I see in companies when a cheaper model drops",
+      "items": [
+        "Someone asks to switch models, and nobody can say if answers get better or worse",
+        "The benchmark is public, but the company's own tasks were never tested",
+        "The model gets picked by hype, and the bill and the quality are only checked later"
+      ]
+    },
+    {
+      "type": "bullets",
+      "eyebrow": "I'VE ALREADY SOLVED THIS",
+      "headline": "A building materials store in southern Brazil: an agent built to swap models",
+      "items": [
+        "AI sales rep on WhatsApp: 65 out of 65 real customer questions found the right product",
+        "The AI never sees the catalog: a simple search hands it 8 results in milliseconds",
+        "Whole flow: 9 nodes, one agent and three tools. Easy to test, easy to swap the model"
+      ],
+      "highlight_last": true
+    },
+    {
+      "type": "text",
+      "eyebrow": "MY TAKE",
+      "headline": "Measure instead of assuming.",
+      "body": "A public benchmark says how a model does on someone else's tasks. Your agent has its own questions and its own rules. Run the new model on your real cases, compare cost and quality, then decide. That is how switching stops being a bet."
+    },
+    {
+      "type": "cta",
+      "eyebrow": "WANT TO SEE HOW I DID IT?",
+      "headline": "Comment SDR.",
+      "body": "I'll send you the step-by-step of this case by DM. I take AI off the drawing board and put it into production, with measured results.",
+      "button": "Comment SDR · vssolutions.io"
+    }
+  ],
+  "caption": "OpenAI launched GPT-6.3 Astra today. Artificial Analysis ranks it  on its Intelligence Index, 1 point behind Claude Fable 5.2, at roughly 4x lower cost per task: $6.13 against $26.54 at max effort. The same analysis flags weaker spots, including a hallucination rate that rose 5 points to 64%.\n\nIn practice, this is the kind of news that makes a team ask: should we switch? What I see in companies is that nobody can answer with data. The benchmark is public. Their own tasks were never measured.\n\nThat is why I built the WhatsApp sales agent for a building materials store in southern Brazil around measurement. The AI never sees the catalog: a simple search answers in milliseconds and hands 8 results to the model. The whole flow has 9 nodes, one agent and three tools. 65 out of 65 real customer questions found the right product.\n\nWith a setup like that, a cheaper model is a test you can run, not a leap of faith. Measure instead of assuming.\n\nComment SDR and I'll DM you how I did it.\n\nSources: openai.com, artificialanalysis.ai\n\n#2 #AI #AIAgents #LLM #AIinProduction #Automation",
+  "first_comment": "Sources: https://openai.com/index/introducing-gpt-6-3-astra/ · https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence\n\nvssolutions.io",
+  "meta": {
+    "tema": "GPT-6.3 Astra is 1 point behind the top model at ~4x lower cost per task",
+    "tipo": "ponte",
+    "case_id": "sdr",
+    "palavra": "SDR",
+    "valor": "Measure instead of assuming.",
+    "angulo": "A near-frontier model at a quarter of the cost changes the math on production agents, but only teams that measure results on their own tasks can safely switch.",
+    "fontes": [
+      "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
+    ],
+    "roteiro_reels": "[0-3s] A model 1 point behind the top one, at about a quarter of the cost. Should you switch?\n[3-20s] That is GPT-6.3 Astra, per Artificial Analysis. The same analysis says its hallucination rate went up. A public benchmark does not know your tasks. So I build agents where swapping the model is a test on real cases, not a bet.\n[20-30s] Cheaper only counts if quality holds on your own questions. Measure instead of assuming. Comment SDR and I'll send you how I did it.",
+    "gerado_em": "2026-12-12T09:30:55.184Z"
+  },
+  "traducoes": {
+    "en": {
+      "slides": [
+        {
+          "type": "hook",
+          "eyebrow": "AI ON THE RISE · GPT-6.3 ASTRA",
+          "headline": "A near-top model at a quarter of the cost. Now what?",
+          "sub": "Cheaper only matters if you can prove it works on your tasks."
+        },
+        {
+          "type": "text",
+          "eyebrow": "WHAT HAPPENED",
+          "headline": "OpenAI launched GPT-6.3 Astra, and it ranks #2 on one index",
+          "body": "Artificial Analysis puts GPT-6.3 Astra 1 point behind Claude Fable 5.2 on its Intelligence Index, at roughly 4x lower cost per task. It also lists weaker spots: its hallucination rate rose 5 points, to 64%."
+        },
+        {
+          "type": "stat",
+          "eyebrow": "THE NUMBER",
+          "stat": "$6.13",
+          "label": "cost per Intelligence Index task for GPT-6.3 Astra at max effort",
+          "sub": "Claude Fable 5.2 costs $26.54 for the same task, per Artificial Analysis."
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "THE REAL PROBLEM IN COMPANIES",
+          "headline": "What I see in companies when a cheaper model drops",
+          "items": [
+            "Someone asks to switch models, and nobody can say if answers get better or worse",
+            "The benchmark is public, but the company's own tasks were never tested",
+            "The model gets picked by hype, and the bill and the quality are only checked later"
+          ]
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "I'VE ALREADY SOLVED THIS",
+          "headline": "A building materials store in southern Brazil: an agent built to swap models",
+          "items": [
+            "AI sales rep on WhatsApp: 65 out of 65 real customer questions found the right product",
+            "The AI never sees the catalog: a simple search hands it 8 results in milliseconds",
+            "Whole flow: 9 nodes, one agent and three tools. Easy to test, easy to swap the model"
+          ],
+          "highlight_last": true
+        },
+        {
+          "type": "text",
+          "eyebrow": "MY TAKE",
+          "headline": "Measure instead of assuming.",
+          "body": "A public benchmark says how a model does on someone else's tasks. Your agent has its own questions and its own rules. Run the new model on your real cases, compare cost and quality, then decide. That is how switching stops being a bet."
+        },
+        {
+          "type": "cta",
+          "eyebrow": "WANT TO SEE HOW I DID IT?",
+          "headline": "Comment SDR.",
+          "body": "I'll send you the step-by-step of this case by DM. I take AI off the drawing board and put it into production, with measured results.",
+          "button": "Comment SDR · vssolutions.io"
+        }
+      ],
+      "caption": "OpenAI launched GPT-6.3 Astra today. Artificial Analysis ranks it  on its Intelligence Index, 1 point behind Claude Fable 5.2, at roughly 4x lower cost per task: $6.13 against $26.54 at max effort. The same analysis flags weaker spots, including a hallucination rate that rose 5 points to 64%.\n\nIn practice, this is the kind of news that makes a team ask: should we switch? What I see in companies is that nobody can answer with data. The benchmark is public. Their own tasks were never measured.\n\nThat is why I built the WhatsApp sales agent for a building materials store in southern Brazil around measurement. The AI never sees the catalog: a simple search answers in milliseconds and hands 8 results to the model. The whole flow has 9 nodes, one agent and three tools. 65 out of 65 real customer questions found the right product.\n\nWith a setup like that, a cheaper model is a test you can run, not a leap of faith. Measure instead of assuming.\n\nComment SDR and I'll DM you how I did it.\n\nSources: openai.com, artificialanalysis.ai\n\n#2 #AI #AIAgents #LLM #AIinProduction #Automation"
+    },
+    "ru": {
+      "slides": [
+        {
+          "type": "hook",
+          "eyebrow": "ИИ НА ПОДЪЁМЕ · GPT-6.3 ASTRA",
+          "headline": "Почти топовая модель за четверть стоимости. Что дальше?",
+          "sub": "Дешевизна важна только тогда, когда вы можете доказать, что модель работает на ваших задачах."
+        },
+        {
+          "type": "text",
+          "eyebrow": "ЧТО ПРОИЗОШЛО",
+          "headline": "OpenAI выпустила GPT-6.3 Astra, и она занимает 2-е место по одному индексу",
+          "body": "Artificial Analysis ставит GPT-6.3 Astra на 1 балл ниже Claude Fable 5.2 в их Intelligence Index, при этом стоимость задачи примерно в 4 раза ниже. Там же отмечены слабые места: частота галлюцинаций выросла на 5 пунктов, до 64%."
+        },
+        {
+          "type": "stat",
+          "eyebrow": "ГЛАВНАЯ ЦИФРА",
+          "stat": "$6,13",
+          "label": "стоимость задачи Intelligence Index для GPT-6.3 Astra на максимальных усилиях",
+          "sub": "Claude Fable 5.2 стоит $26,54 за ту же задачу, по данным Artificial Analysis."
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "НАСТОЯЩАЯ ПРОБЛЕМА В КОМПАНИЯХ",
+          "headline": "Что я вижу в компаниях, когда выходит модель дешевле",
+          "items": [
+            "Кто-то предлагает сменить модель, и никто не может сказать, стали ответы лучше или хуже",
+            "Бенчмарк публичный, но собственные задачи компании никогда не тестировали",
+            "Модель выбирают под влиянием хайпа, а счёт и качество проверяют уже потом"
+          ]
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "Я УЖЕ РЕШИЛ ЭТУ ЗАДАЧУ",
+          "headline": "Магазин стройматериалов на юге Бразилии: агент, который легко менять",
+          "items": [
+            "ИИ-продавец в WhatsApp: 65 из 65 реальных вопросов клиентов нашли нужный товар",
+            "ИИ никогда не видит каталог: простой поиск отдаёт ему 8 результатов за миллисекунды",
+            "Весь процесс: 9 узлов, один агент и три инструмента. Легко тестировать, легко менять модель"
+          ],
+          "highlight_last": true
+        },
+        {
+          "type": "text",
+          "eyebrow": "МОЁ МНЕНИЕ",
+          "headline": "Измеряйте, а не предполагайте.",
+          "body": "Публичный бенчмарк показывает, как модель справляется с чужими задачами. У вашего агента свои вопросы и свои правила. Запустите новую модель на своих реальных кейсах, сравните стоимость и качество, и только потом решайте. Так смена модели перестаёт быть ставкой."
+        },
+        {
+          "type": "cta",
+          "eyebrow": "ХОТИТЕ УВИДЕТЬ, КАК Я ЭТО СДЕЛАЛ?",
+          "headline": "Напишите SDR.",
+          "body": "Я пришлю пошаговый разбор этого кейса в личные сообщения. Я перевожу ИИ из чертежей в работающую систему с измеренными результатами.",
+          "button": "Напишите SDR · vssolutions.io"
+        }
+      ],
+      "caption": "OpenAI сегодня выпустила GPT-6.3 Astra. Artificial Analysis ставит её на  место в своём Intelligence Index, на 1 балл ниже Claude Fable 5.2, при этом стоимость задачи примерно в 4 раза ниже: $6,13 против $26,54 на максимальных усилиях. В том же анализе отмечены слабые места, включая частоту галлюцинаций, которая выросла на 5 пунктов, до 64%.\n\nНа практике такие новости заставляют команду спросить: а не пора ли переходить? В компаниях, которые я вижу, никто не может ответить это с опорой на данные. Бенчмарк публичный. Собственные задачи никто не измерял.\n\nПоэтому я построил WhatsApp-агента для продаж в магазине стройматериалов на юге Бразилии с опорой на измерения. ИИ никогда не видит каталог: простой поиск отвечает за миллисекунды и передаёт модели 8 результатов. Весь процесс состоит из 9 узлов, одного агента и трёх инструментов. 65 из 65 реальных вопросов клиентов нашли нужный товар.\n\nПри такой архитектуре более дешёвая модель становится тестом, который можно провести, а не прыжком в неизвестность. Измеряйте, а не предполагайте.\n\nНапишите SDR, и я пришлю в личные сообщения, как я это сделал.\n\nИсточники: openai.com, artificialanalysis.ai\n\n#2 #ИИ #ИИагенты #LLM #ИИвпродакшене #автоматизация"
+    }
+  }
+}
