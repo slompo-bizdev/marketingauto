@@ -1,0 +1,39 @@
+{
+  "slug": "2026-12-12-gpt-6-3-astra-cost-per-task",
+  "slides": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png",
+    "7.png"
+  ],
+  "slides_jpg": [
+    "1.jpg",
+    "2.jpg",
+    "3.jpg",
+    "4.jpg",
+    "5.jpg",
+    "6.jpg",
+    "7.jpg"
+  ],
+  "story": "story.png",
+  "story_jpg": "story.jpg",
+  "caption": "OpenAI launched GPT-6.3 Astra today. Artificial Analysis ranks it  on its Intelligence Index, 1 point behind Claude Fable 5.2, at roughly 4x lower cost per task: $6.13 against $26.54 at max effort. The same analysis flags weaker spots, including a hallucination rate that rose 5 points to 64%.\n\nIn practice, this is the kind of news that makes a team ask: should we switch? What I see in companies is that nobody can answer with data. The benchmark is public. Their own tasks were never measured.\n\nThat is why I built the WhatsApp sales agent for a building materials store in southern Brazil around measurement. The AI never sees the catalog: a simple search answers in milliseconds and hands 8 results to the model. The whole flow has 9 nodes, one agent and three tools. 65 out of 65 real customer questions found the right product.\n\nWith a setup like that, a cheaper model is a test you can run, not a leap of faith. Measure instead of assuming.\n\nComment SDR and I'll DM you how I did it.\n\nSources: openai.com, artificialanalysis.ai\n\n#2 #AI #AIAgents #LLM #AIinProduction #Automation",
+  "first_comment": "Sources: https://openai.com/index/introducing-gpt-6-3-astra/ · https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence\n\nvssolutions.io",
+  "en": {
+    "slides_jpg": [
+      "1.jpg",
+      "2.jpg",
+      "3.jpg",
+      "4.jpg",
+      "5.jpg",
+      "6.jpg",
+      "7.jpg"
+    ],
+    "pdf": "carousel-en.pdf",
+    "title": "A near-top model at a quarter of the cost. Now what?",
+    "caption": "OpenAI launched GPT-6.3 Astra today. Artificial Analysis ranks it  on its Intelligence Index, 1 point behind Claude Fable 5.2, at roughly 4x lower cost per task: $6.13 against $26.54 at max effort. The same analysis flags weaker spots, including a hallucination rate that rose 5 points to 64%.\n\nIn practice, this is the kind of news that makes a team ask: should we switch? What I see in companies is that nobody can answer with data. The benchmark is public. Their own tasks were never measured.\n\nThat is why I built the WhatsApp sales agent for a building materials store in southern Brazil around measurement. The AI never sees the catalog: a simple search answers in milliseconds and hands 8 results to the model. The whole flow has 9 nodes, one agent and three tools. 65 out of 65 real customer questions found the right product.\n\nWith a setup like that, a cheaper model is a test you can run, not a leap of faith. Measure instead of assuming.\n\nComment SDR and I'll DM you how I did it.\n\nSources: openai.com, artificialanalysis.ai\n\n#2 #AI #AIAgents #LLM #AIinProduction #Automation"
+  }
+}
