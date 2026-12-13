@@ -1,0 +1,88 @@
+{
+  "slug": "2026-12-13-openai-revenue-slowdown-and-your-ai-plans",
+  "topic": "OPENAI SLOWDOWN",
+  "keyword": "ADOPTION",
+  "hook": {
+    "claim": "\"Missed by 42%.\"",
+    "line": "Now the numbers around it.",
+    "say": "This morning I covered the report that OpenAI missed most November targets, with enterprise sales 42% short and corporate growth at 1%. I went back in to check."
+  },
+  "findings": [
+    {
+      "label": "RUN RATE",
+      "big": "$50B",
+      "headline": "Annualized revenue, flat since September",
+      "detail": "Also nearly 20% below OpenAI's own internal outlook, per the report.",
+      "bars": [],
+      "source": 1,
+      "evidence": "Annualised revenue stood at approximately $50bn at the end of November, broadly unchanged from September and nearly 20% below the company's internal outlook.",
+      "say": "First, annualized revenue sits near $50 billion, about the same as September and nearly 20% under OpenAI's own internal outlook.",
+      "status": "confirmed"
+    },
+    {
+      "label": "MARKET SHARE",
+      "big": "31%",
+      "headline": "OpenAI's share of enterprise LLM API spend",
+      "detail": "Menlo Ventures survey of about 400 US enterprises. Menlo invests in Anthropic.",
+      "bars": [
+        {
+          "label": "Anthropic share of API spend, %",
+          "value": 55,
+          "display": "55%",
+          "kind": "solid"
+        },
+        {
+          "label": "OpenAI share of API spend, %",
+          "value": 31,
+          "display": "31%",
+          "kind": "accent"
+        },
+        {
+          "label": "Google share of API spend, %",
+          "value": 9,
+          "display": "9%",
+          "kind": "solid"
+        }
+      ],
+      "source": 2,
+      "evidence": "puts Anthropic at 55 percent of enterprise LLM API spend, OpenAI at 31 and Google at 9.",
+      "say": "Second, Menlo Ventures puts OpenAI at 31% of enterprise API spend, while Anthropic holds 55%. Menlo is an Anthropic investor, so weigh that.",
+      "status": "confirmed"
+    },
+    {
+      "label": "CONSUMER",
+      "big": "56.4%",
+      "headline": "ChatGPT share of gen AI web visits, September",
+      "detail": "Similarweb data, so consumer reach is still large.",
+      "bars": [],
+      "source": 3,
+      "evidence": "56.4%ChatGPT share of gen AI web visits, September 2026 (Similarweb)",
+      "say": "Third, Similarweb shows ChatGPT at 56.4% of generative AI web visits in September, so consumer reach is still big.",
+      "status": "confirmed"
+    }
+  ],
+  "take": {
+    "headline": "Reach is not revenue.",
+    "say": "My take: a big user base does not guarantee paid usage. Measure what your teams actually use, and keep your model swappable."
+  },
+  "sources": [
+    {
+      "n": 1,
+      "title": "The Middle East Observer: OpenAI's Enterprise Sales Miss Target by 42%",
+      "url": "https://meobserver.news/technology/2026/12/13/openais-enterprise-sales-miss-target-by-42-as-revenue-growth-slows-ahead-of-potential-ipo/"
+    },
+    {
+      "n": 2,
+      "title": "Traversaal.ai: Enterprise AI market share and Menlo's survey",
+      "url": "https://traversaal.ai/blog/enterprise-ai-market-share-anthropic-openai-and-what-menlos-survey-says-about-pi"
+    },
+    {
+      "n": 3,
+      "title": "AI Funding Tracker: AI market share statistics",
+      "url": "https://aifundingtracker.com/ai-market-share-statistics/"
+    }
+  ],
+  "caption": "This morning: OpenAI reportedly missed most of its November revenue targets, with enterprise sales 42% short and corporate growth at 1%.\n\nThe deep dive: annualized revenue is flat near $50B. Menlo Ventures puts OpenAI at 31% of enterprise API spend versus 55% for Anthropic. ChatGPT still had 56.4% of gen AI web visits in September.\n\nMy take: reach is not revenue. Measure real usage in your own operation and keep the model layer swappable.\n\nComment ADOPTION and I will send you the details by DM.\n\nSources in the first comment.",
+  "first_comment": "Sources:\n[1] The Middle East Observer: OpenAI's Enterprise Sales Miss Target by 42% — https://meobserver.news/technology/2026/12/13/openais-enterprise-sales-miss-target-by-42-as-revenue-growth-slows-ahead-of-potential-ipo/\n[2] Traversaal.ai: Enterprise AI market share and Menlo's survey — https://traversaal.ai/blog/enterprise-ai-market-share-anthropic-openai-and-what-menlos-survey-says-about-pi\n[3] AI Funding Tracker: AI market share statistics — https://aifundingtracker.com/ai-market-share-statistics/\n\nvssolutions.io",
+  "gerado_em": "2026-12-13T13:00:28.330Z"
+}
