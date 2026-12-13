@@ -1,0 +1,18 @@
+{
+  "slug": "2026-12-13-openai-revenue-slowdown-and-your-ai-plans",
+  "video": "2026-12-13-openai-revenue-slowdown-and-your-ai-plans.mp4",
+  "duration": 51.33,
+  "voice": "am_liam",
+  "tts": "kokoro",
+  "caption": "This morning: OpenAI reportedly missed most of its November revenue targets, with enterprise sales 42% short and corporate growth at 1%.\n\nThe deep dive: annualized revenue is flat near $50B. Menlo Ventures puts OpenAI at 31% of enterprise API spend versus 55% for Anthropic. ChatGPT still had 56.4% of gen AI web visits in September.\n\nMy take: reach is not revenue. Measure real usage in your own operation and keep the model layer swappable.\n\nComment ADOPTION and I will send you the details by DM.\n\nSources in the first comment.",
+  "first_comment": "Sources:\n[1] The Middle East Observer: OpenAI's Enterprise Sales Miss Target by 42% — https://meobserver.news/technology/2026/12/13/openais-enterprise-sales-miss-target-by-42-as-revenue-growth-slows-ahead-of-potential-ipo/\n[2] Traversaal.ai: Enterprise AI market share and Menlo's survey — https://traversaal.ai/blog/enterprise-ai-market-share-anthropic-openai-and-what-menlos-survey-says-about-pi\n[3] AI Funding Tracker: AI market share statistics — https://aifundingtracker.com/ai-market-share-statistics/\n\nvssolutions.io",
+  "keyword": "ADOPTION",
+  "check_dm": "",
+  "scenes": [
+    "This morning I covered the report that OpenAI missed most November targets, with enterprise sales 42% short and corporate growth at 1%. I went back in to check.",
+    "First, annualized revenue sits near $50 billion, about the same as September and nearly 20% under OpenAI's own internal outlook.",
+    "Second, Menlo Ventures puts OpenAI at 31% of enterprise API spend, while Anthropic holds 55%. Menlo is an Anthropic investor, so weigh that.",
+    "Third, Similarweb shows ChatGPT at 56.4% of generative AI web visits in September, so consumer reach is still big.",
+    "My take: a big user base does not guarantee paid usage. Measure what your teams actually use, and keep your model swappable."
+  ]
+}
