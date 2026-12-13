@@ -1,0 +1,39 @@
+{
+  "slug": "2026-12-13-openai-revenue-slowdown-and-your-ai-plans",
+  "slides": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png",
+    "7.png"
+  ],
+  "slides_jpg": [
+    "1.jpg",
+    "2.jpg",
+    "3.jpg",
+    "4.jpg",
+    "5.jpg",
+    "6.jpg",
+    "7.jpg"
+  ],
+  "story": "story.png",
+  "story_jpg": "story.jpg",
+  "caption": "OpenAI reportedly missed most of its revenue targets in November. According to the WSJ, as reported by TechCrunch, its enterprise product missed target by 42%, and corporate sales grew only 1% month-over-month.\n\nI won't speculate on the reasons. What I see in companies is a different risk: AI roadmaps built around one vendor's hype cycle, with no measurement of whether people actually use the tools.\n\nI lived a version of this with AskMoses.AI, the AI sales-coaching SaaS I built end to end and run as a contractor. 17 organizations in the US signed up. 6 actually use it. 11 of 17 never activated, because onboarding required a CRM and a rubric before delivering any value.\n\nLaunching is not the same as being used. Only measured adoption turns into results.\n\nMy advice: measure adoption and business outcomes in your own operation, and keep the model layer swappable.\n\nComment ADOPTION and I'll DM you how I did it.\n\nSources: techcrunch.com\n\n#AI #ArtificialIntelligence #AIStrategy #OpenAI #SaaS #ProductAdoption",
+  "first_comment": "Sources: https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/\n\nvssolutions.io",
+  "en": {
+    "slides_jpg": [
+      "1.jpg",
+      "2.jpg",
+      "3.jpg",
+      "4.jpg",
+      "5.jpg",
+      "6.jpg",
+      "7.jpg"
+    ],
+    "pdf": "carousel-en.pdf",
+    "title": "OpenAI reportedly missed most of its November revenue targets",
+    "caption": "OpenAI reportedly missed most of its revenue targets in November. According to the WSJ, as reported by TechCrunch, its enterprise product missed target by 42%, and corporate sales grew only 1% month-over-month.\n\nI won't speculate on the reasons. What I see in companies is a different risk: AI roadmaps built around one vendor's hype cycle, with no measurement of whether people actually use the tools.\n\nI lived a version of this with AskMoses.AI, the AI sales-coaching SaaS I built end to end and run as a contractor. 17 organizations in the US signed up. 6 actually use it. 11 of 17 never activated, because onboarding required a CRM and a rubric before delivering any value.\n\nLaunching is not the same as being used. Only measured adoption turns into results.\n\nMy advice: measure adoption and business outcomes in your own operation, and keep the model layer swappable.\n\nComment ADOPTION and I'll DM you how I did it.\n\nSources: techcrunch.com\n\n#AI #ArtificialIntelligence #AIStrategy #OpenAI #SaaS #ProductAdoption"
+  }
+}
