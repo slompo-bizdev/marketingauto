@@ -1,0 +1,201 @@
+{
+  "slug": "2026-12-13-openai-revenue-slowdown-and-your-ai-plans",
+  "lang": "en",
+  "palette": [
+    "black",
+    "offwhite"
+  ],
+  "accent": "green",
+  "footer": "Victor Slompo · vssolutions.io",
+  "footer_last": "Victor Slompo · Florianópolis, Brazil · GMT-3",
+  "story_eyebrow": "QUESTION OF THE DAY",
+  "story_pergunta": "At your company, who measures whether the AI is actually used?",
+  "slides": [
+    {
+      "type": "hook",
+      "eyebrow": "AI ON THE RISE · OPENAI REVENUE",
+      "headline": "OpenAI reportedly missed most of its November revenue targets",
+      "sub": "What a vendor's slowdown means for your own AI roadmap."
+    },
+    {
+      "type": "text",
+      "eyebrow": "WHAT HAPPENED",
+      "headline": "The WSJ reports growth has slowed sharply since early fall",
+      "body": "OpenAI missed most of its November revenue targets, per the WSJ. Enterprise sales fell short of target by 42%. Corporate sales grew a reported 1% month-over-month, versus 6% for the consumer business."
+    },
+    {
+      "type": "stat",
+      "eyebrow": "THE NUMBER",
+      "stat": "42%",
+      "label": "Enterprise revenue target miss, according to the WSJ",
+      "sub": "Corporate sales reportedly grew just 1% month-over-month."
+    },
+    {
+      "type": "bullets",
+      "eyebrow": "THE REAL PROBLEM IN COMPANIES",
+      "headline": "What I see in companies: the plan follows the vendor, not the data",
+      "items": [
+        "The AI roadmap is tied to one vendor's model and its launch calendar.",
+        "Nobody measures whether teams actually use the tool after rollout.",
+        "Swapping the model later means rebuilding the whole system."
+      ]
+    },
+    {
+      "type": "bullets",
+      "eyebrow": "I'VE ALREADY SOLVED THIS",
+      "headline": "AskMoses.AI, the SaaS I built end to end and run as a contractor",
+      "items": [
+        "17 US organizations signed up. Only 6 actually use it.",
+        "11 of 17 never activated: onboarding required a CRM and a rubric first.",
+        "Script Intelligence mines winning CRM calls into a weekly script. 88% gross margin."
+      ],
+      "highlight_last": true
+    },
+    {
+      "type": "text",
+      "eyebrow": "MY TAKE",
+      "headline": "Launching is not the same as being used.",
+      "body": "In practice, signups and launches are not the result. Adoption is. Measure usage and business outcomes in your own operation, and keep the model layer swappable so a vendor's cycle never sets your plan."
+    },
+    {
+      "type": "cta",
+      "eyebrow": "WANT TO SEE HOW I DID IT?",
+      "headline": "Comment ADOPTION.",
+      "body": "I'll send you the step-by-step of this case by DM. I take AI off the drawing board and put it into production, with measured results.",
+      "button": "Comment ADOPTION · vssolutions.io"
+    }
+  ],
+  "caption": "OpenAI reportedly missed most of its revenue targets in November. According to the WSJ, as reported by TechCrunch, its enterprise product missed target by 42%, and corporate sales grew only 1% month-over-month.\n\nI won't speculate on the reasons. What I see in companies is a different risk: AI roadmaps built around one vendor's hype cycle, with no measurement of whether people actually use the tools.\n\nI lived a version of this with AskMoses.AI, the AI sales-coaching SaaS I built end to end and run as a contractor. 17 organizations in the US signed up. 6 actually use it. 11 of 17 never activated, because onboarding required a CRM and a rubric before delivering any value.\n\nLaunching is not the same as being used. Only measured adoption turns into results.\n\nMy advice: measure adoption and business outcomes in your own operation, and keep the model layer swappable.\n\nComment ADOPTION and I'll DM you how I did it.\n\nSources: techcrunch.com\n\n#AI #ArtificialIntelligence #AIStrategy #OpenAI #SaaS #ProductAdoption",
+  "first_comment": "Sources: https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/\n\nvssolutions.io",
+  "meta": {
+    "tema": "OpenAI reportedly missed most of its revenue targets in November: what it means for your AI plans",
+    "tipo": "ponte",
+    "case_id": "adocao",
+    "palavra": "ADOPTION",
+    "valor": "Launching is not the same as being used.",
+    "angulo": "Don't build your AI roadmap on a vendor's hype cycle: measure adoption and business results in your own operation, and keep the model layer swappable.",
+    "fontes": [
+      "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+    ],
+    "roteiro_reels": "[0-3s] OpenAI reportedly missed most of its November revenue targets. Here's what that means for your AI plans.\n[3-20s] The WSJ says enterprise sales missed target by 42%. Don't build your roadmap on one vendor's hype cycle. Measure adoption in your own operation, and keep the model swappable.\n[20-30s] In my SaaS, 17 organizations signed up and 6 use it. Launching is not being used. Comment ADOPTION and I'll send you how I did it.",
+    "gerado_em": "2026-12-13T09:30:53.798Z"
+  },
+  "traducoes": {
+    "en": {
+      "slides": [
+        {
+          "type": "hook",
+          "eyebrow": "AI ON THE RISE · OPENAI REVENUE",
+          "headline": "OpenAI reportedly missed most of its November revenue targets",
+          "sub": "What a vendor's slowdown means for your own AI roadmap."
+        },
+        {
+          "type": "text",
+          "eyebrow": "WHAT HAPPENED",
+          "headline": "The WSJ reports growth has slowed sharply since early fall",
+          "body": "OpenAI missed most of its November revenue targets, per the WSJ. Enterprise sales fell short of target by 42%. Corporate sales grew a reported 1% month-over-month, versus 6% for the consumer business."
+        },
+        {
+          "type": "stat",
+          "eyebrow": "THE NUMBER",
+          "stat": "42%",
+          "label": "Enterprise revenue target miss, according to the WSJ",
+          "sub": "Corporate sales reportedly grew just 1% month-over-month."
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "THE REAL PROBLEM IN COMPANIES",
+          "headline": "What I see in companies: the plan follows the vendor, not the data",
+          "items": [
+            "The AI roadmap is tied to one vendor's model and its launch calendar.",
+            "Nobody measures whether teams actually use the tool after rollout.",
+            "Swapping the model later means rebuilding the whole system."
+          ]
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "I'VE ALREADY SOLVED THIS",
+          "headline": "AskMoses.AI, the SaaS I built end to end and run as a contractor",
+          "items": [
+            "17 US organizations signed up. Only 6 actually use it.",
+            "11 of 17 never activated: onboarding required a CRM and a rubric first.",
+            "Script Intelligence mines winning CRM calls into a weekly script. 88% gross margin."
+          ],
+          "highlight_last": true
+        },
+        {
+          "type": "text",
+          "eyebrow": "MY TAKE",
+          "headline": "Launching is not the same as being used.",
+          "body": "In practice, signups and launches are not the result. Adoption is. Measure usage and business outcomes in your own operation, and keep the model layer swappable so a vendor's cycle never sets your plan."
+        },
+        {
+          "type": "cta",
+          "eyebrow": "WANT TO SEE HOW I DID IT?",
+          "headline": "Comment ADOPTION.",
+          "body": "I'll send you the step-by-step of this case by DM. I take AI off the drawing board and put it into production, with measured results.",
+          "button": "Comment ADOPTION · vssolutions.io"
+        }
+      ],
+      "caption": "OpenAI reportedly missed most of its revenue targets in November. According to the WSJ, as reported by TechCrunch, its enterprise product missed target by 42%, and corporate sales grew only 1% month-over-month.\n\nI won't speculate on the reasons. What I see in companies is a different risk: AI roadmaps built around one vendor's hype cycle, with no measurement of whether people actually use the tools.\n\nI lived a version of this with AskMoses.AI, the AI sales-coaching SaaS I built end to end and run as a contractor. 17 organizations in the US signed up. 6 actually use it. 11 of 17 never activated, because onboarding required a CRM and a rubric before delivering any value.\n\nLaunching is not the same as being used. Only measured adoption turns into results.\n\nMy advice: measure adoption and business outcomes in your own operation, and keep the model layer swappable.\n\nComment ADOPTION and I'll DM you how I did it.\n\nSources: techcrunch.com\n\n#AI #ArtificialIntelligence #AIStrategy #OpenAI #SaaS #ProductAdoption"
+    },
+    "ru": {
+      "slides": [
+        {
+          "type": "hook",
+          "eyebrow": "ИИ НА ПОДЪЕМЕ · ВЫРУЧКА OPENAI",
+          "headline": "OpenAI, по данным источников, не выполнила большую часть планов по выручке за ноябрь",
+          "sub": "Что замедление у поставщика значит для вашей собственной дорожной карты ИИ."
+        },
+        {
+          "type": "text",
+          "eyebrow": "ЧТО ПРОИЗОШЛО",
+          "headline": "WSJ пишет, что рост заметно замедлился с начала осени",
+          "body": "OpenAI не выполнила большую часть плановых показателей выручки за ноябрь, пишет WSJ. Продажи для корпоративных клиентов не дотянули до плана на 42%. По сообщениям, корпоративные продажи выросли всего на 1% месяц к месяцу, а потребительский бизнес — на 6%."
+        },
+        {
+          "type": "stat",
+          "eyebrow": "ЦИФРА",
+          "stat": "42%",
+          "label": "Недовыполнение плана по выручке корпоративного направления, по данным WSJ",
+          "sub": "По сообщениям, корпоративные продажи выросли лишь на 1% месяц к месяцу."
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "НАСТОЯЩАЯ ПРОБЛЕМА В КОМПАНИЯХ",
+          "headline": "Что я вижу в компаниях: план подстраивается под поставщика, а не под данные",
+          "items": [
+            "Дорожная карта ИИ привязана к модели одного поставщика и к его графику релизов.",
+            "После внедрения никто не измеряет, действительно ли команды пользуются инструментом.",
+            "Смена модели потом означает переделку всей системы."
+          ]
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "Я УЖЕ РЕШАЛ ЭТУ ЗАДАЧУ",
+          "headline": "AskMoses.AI, SaaS, который я создал от начала до конца и веду как подрядчик",
+          "items": [
+            "17 организаций в США зарегистрировались. Реально пользуются только 6.",
+            "11 из 17 так и не активировались: для начала нужны были CRM и рубрика оценки.",
+            "Script Intelligence извлекает из успешных звонков в CRM еженедельный скрипт. Валовая маржа 88%."
+          ],
+          "highlight_last": true
+        },
+        {
+          "type": "text",
+          "eyebrow": "МОЁ МНЕНИЕ",
+          "headline": "Запуск — это не то же самое, что использование.",
+          "body": "На практике результатом являются не регистрации и не запуски, а внедрение в работу. Измеряйте использование и бизнес-результаты в своей операционной деятельности и держите слой моделей сменяемым, чтобы цикл одного поставщика никогда не определял ваш план."
+        },
+        {
+          "type": "cta",
+          "eyebrow": "ХОТИТЕ УВИДЕТЬ, КАК Я ЭТО СДЕЛАЛ?",
+          "headline": "Напишите ADOPTION.",
+          "body": "Пришлю пошаговый разбор этого кейса в личные сообщения. Я перевожу ИИ из стадии чертежей в продакшн с измеримыми результатами.",
+          "button": "Напишите ADOPTION · vssolutions.io"
+        }
+      ],
+      "caption": "OpenAI, по данным источников, в ноябре не выполнила большую часть плановых показателей выручки. По сообщению WSJ, которое передал TechCrunch, план продаж корпоративного продукта был недовыполнен на 42%, а корпоративные продажи выросли лишь на 1% месяц к месяцу.\n\nЯ не буду гадать о причинах. Что я вижу в компаниях, так это другой риск: дорожные карты ИИ, построенные вокруг хайпа одного поставщика, без измерения того, действительно ли люди пользуются инструментами.\n\nЯ сам проходил через похожую ситуацию с AskMoses.AI, SaaS для ИИ-коучинга продаж, который я создал от начала до конца и веду как подрядчик. 17 организаций в США зарегистрировались. 6 реально пользуются. 11 из 17 так и не активировались, потому что для начала работы требовались CRM и рубрика оценки.\n\nЗапуск — это не то же самое, что использование. Только измеренное внедрение превращается в результат.\n\nМой совет: измеряйте внедрение и бизнес-результаты в своей операционной деятельности и держите слой моделей сменяемым.\n\nНапишите ADOPTION, и я пришлю в личные сообщения, как я это сделал.\n\nИсточники: techcrunch.com\n\n#ИИ #ИскусственныйИнтеллект #СтратегияИИ #OpenAI #SaaS #внедрениеПродуктов"
+    }
+  }
+}
