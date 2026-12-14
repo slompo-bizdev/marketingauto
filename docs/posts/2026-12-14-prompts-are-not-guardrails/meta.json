@@ -1,0 +1,39 @@
+{
+  "slug": "2026-12-14-prompts-are-not-guardrails",
+  "slides": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png",
+    "7.png"
+  ],
+  "slides_jpg": [
+    "1.jpg",
+    "2.jpg",
+    "3.jpg",
+    "4.jpg",
+    "5.jpg",
+    "6.jpg",
+    "7.jpg"
+  ],
+  "story": "story.png",
+  "story_jpg": "story.jpg",
+  "caption": "A rule in a prompt is a suggestion. This week a post on Hacker News made that concrete. An engineer logged every tool call his agent pipeline blocked. Since 26 October the count reached 3,787. Each block was Opus or Sonnet breaking a rule already written in the skill text. His ship gate, which decides by exit code, is what actually held the line.\n\nWhat I see in companies is the same pattern. Rules sit in a prompt or a document, nobody verifies adherence, and the demo looks fine until production finds the cases nobody wrote down.\n\nRunning a multi-agent platform in production at an enterprise account taught me this directly. It is a US$5.5 million account, with about 60% efficiency gain. And multi-agent in production requires an audited defect log. Without it, you can't tell whether the agents follow your rules or only seem to.\n\nMy take: measure instead of assuming. Enforce constraints in code, add checks on the result, and track adherence in production.\n\nComment AGENTS and I'll DM you how I did it.\n\nSources: ajaychavda.com\n\n#AIAgents #LLM #AIEngineering #MultiAgent #AIinProduction",
+  "first_comment": "Sources: https://ajaychavda.com/blog/turn-off-superpowers-frontier-models\n\nvssolutions.io",
+  "en": {
+    "slides_jpg": [
+      "1.jpg",
+      "2.jpg",
+      "3.jpg",
+      "4.jpg",
+      "5.jpg",
+      "6.jpg",
+      "7.jpg"
+    ],
+    "pdf": "carousel-en.pdf",
+    "title": "Your prompt says \"never.\" The model does it anyway.",
+    "caption": "A rule in a prompt is a suggestion. This week a post on Hacker News made that concrete. An engineer logged every tool call his agent pipeline blocked. Since 26 October the count reached 3,787. Each block was Opus or Sonnet breaking a rule already written in the skill text. His ship gate, which decides by exit code, is what actually held the line.\n\nWhat I see in companies is the same pattern. Rules sit in a prompt or a document, nobody verifies adherence, and the demo looks fine until production finds the cases nobody wrote down.\n\nRunning a multi-agent platform in production at an enterprise account taught me this directly. It is a US$5.5 million account, with about 60% efficiency gain. And multi-agent in production requires an audited defect log. Without it, you can't tell whether the agents follow your rules or only seem to.\n\nMy take: measure instead of assuming. Enforce constraints in code, add checks on the result, and track adherence in production.\n\nComment AGENTS and I'll DM you how I did it.\n\nSources: ajaychavda.com\n\n#AIAgents #LLM #AIEngineering #MultiAgent #AIinProduction"
+  }
+}
