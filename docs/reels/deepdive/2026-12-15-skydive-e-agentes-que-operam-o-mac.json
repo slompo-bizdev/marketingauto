@@ -1,0 +1,18 @@
+{
+  "slug": "2026-12-15-skydive-e-agentes-que-operam-o-mac",
+  "video": "2026-12-15-skydive-e-agentes-que-operam-o-mac.mp4",
+  "duration": 51.03,
+  "voice": "am_liam",
+  "tts": "kokoro",
+  "caption": "This morning I covered OpenAI's Skydive: ChatGPT now clicks through your Mac, about 5x faster on OSWorld 2.1, and the hard part is permissions.\n\nI went back in for three more numbers. Usage: about 5 to 25 hours a week depending on the Pro plan. Price: $100 a month for the cheapest plan, against $20 for Claude Pro. Human baseline: about 1.6 hours per benchmark task.\n\nMy take: speed is only worth something if people use it and you measure the result.\n\nComment AGENTS and I will send you the details by DM.\n\nSources in the first comment.",
+  "first_comment": "Sources:\n[1] MacRumors, OpenAI Launches Skydive for Real-Time Mac Control in ChatGPT — https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/\n[2] ContextBolt, ChatGPT Skydive vs Claude Computer Use — https://contextbolt.com/blog/chatgpt-skydive-vs-claude/\n[3] Interesting Engineering, ChatGPT can now control PCs independently at the speed of thought — https://interestingengineering.com/ai-robotics/openai-skydive-chatgpt-desktop-control\n\nvssolutions.io",
+  "keyword": "AGENTS",
+  "check_dm": "",
+  "scenes": [
+    "This morning: Skydive lets ChatGPT click through your Mac, about 5 times faster than before on OSWorld 2.1 tasks. I went back in to check the numbers around it.",
+    "First, speed has a cap. MacRumors reports the allowance is about 5 hours a week on Pro 100, and 25 hours on Pro 500.",
+    "Second, the entry price is $100 a month. ContextBolt notes Claude's computer use starts at $20, though nobody has tested the two head to head.",
+    "Third, the tasks are long. Interesting Engineering reports a person needs about 1.6 hours per task, so the 2 minutes is measured against hard work.",
+    "My take: a weekly hour cap and a $100 entry price mean usage decides the value. Measure what your team actually finishes with it."
+  ]
+}
