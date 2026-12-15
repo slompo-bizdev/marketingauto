@@ -1,0 +1,101 @@
+{
+  "slug": "2026-12-15-skydive-e-agentes-que-operam-o-mac",
+  "topic": "SKYDIVE LIMITS",
+  "keyword": "AGENTS",
+  "hook": {
+    "claim": "\"5x faster.\"",
+    "line": "Now the numbers around it.",
+    "say": "This morning: Skydive lets ChatGPT click through your Mac, about 5 times faster than before on OSWorld 2.1 tasks. I went back in to check the numbers around it."
+  },
+  "findings": [
+    {
+      "label": "USAGE CAP",
+      "big": "25 hrs",
+      "headline": "Weekly Skydive time at the default speed on Pro 500",
+      "detail": "Pro 100 gets about 5 hours a week, Pro 200 about 10, drawn from shared ChatGPT and Codex limits.",
+      "bars": [
+        {
+          "label": "Pro 100 hours per week",
+          "value": 5,
+          "display": "5 h",
+          "kind": "solid"
+        },
+        {
+          "label": "Pro 200 hours per week",
+          "value": 10,
+          "display": "10 h",
+          "kind": "solid"
+        },
+        {
+          "label": "Pro 500 hours per week",
+          "value": 25,
+          "display": "25 h",
+          "kind": "accent"
+        }
+      ],
+      "source": 1,
+      "evidence": "OpenAI estimates that the full usage allowance covers about five hours a week on the Pro 100 plan, 10 on Pro 200, and 25 on Pro 500",
+      "say": "First, speed has a cap. MacRumors reports the allowance is about 5 hours a week on Pro 100, and 25 hours on Pro 500.",
+      "status": "confirmed"
+    },
+    {
+      "label": "PRICE",
+      "big": "$100",
+      "headline": "Cheapest plan with Skydive, versus $20 for Claude Pro",
+      "detail": "Claude's computer use runs on Mac and Windows from a $20 plan, but it uses screenshots and publishes no speed.",
+      "bars": [
+        {
+          "label": "Skydive cheapest plan, USD per month",
+          "value": 100,
+          "display": "$100",
+          "kind": "accent"
+        },
+        {
+          "label": "Claude Pro, USD per month",
+          "value": 20,
+          "display": "$20",
+          "kind": "solid"
+        }
+      ],
+      "source": 2,
+      "evidence": "Pro 100, $100 a month",
+      "say": "Second, the entry price is $100 a month. ContextBolt notes Claude's computer use starts at $20, though nobody has tested the two head to head.",
+      "status": "confirmed"
+    },
+    {
+      "label": "HUMAN BASELINE",
+      "big": "1.6 hrs",
+      "headline": "Average human time per OSWorld 2.1 task, cited by OpenAI",
+      "detail": "Skydive averages about 2 minutes on the same benchmark tasks.",
+      "bars": [],
+      "source": 3,
+      "evidence": "OpenAI also cited an average human completion time of 1.6 hours per benchmark task.",
+      "say": "Third, the tasks are long. Interesting Engineering reports a person needs about 1.6 hours per task, so the 2 minutes is measured against hard work.",
+      "status": "confirmed"
+    }
+  ],
+  "take": {
+    "headline": "Fast is not the same as used.",
+    "say": "My take: a weekly hour cap and a $100 entry price mean usage decides the value. Measure what your team actually finishes with it."
+  },
+  "sources": [
+    {
+      "n": 1,
+      "title": "MacRumors, OpenAI Launches Skydive for Real-Time Mac Control in ChatGPT",
+      "url": "https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/"
+    },
+    {
+      "n": 2,
+      "title": "ContextBolt, ChatGPT Skydive vs Claude Computer Use",
+      "url": "https://contextbolt.com/blog/chatgpt-skydive-vs-claude/"
+    },
+    {
+      "n": 3,
+      "title": "Interesting Engineering, ChatGPT can now control PCs independently at the speed of thought",
+      "url": "https://interestingengineering.com/ai-robotics/openai-skydive-chatgpt-desktop-control"
+    }
+  ],
+  "caption": "This morning I covered OpenAI's Skydive: ChatGPT now clicks through your Mac, about 5x faster on OSWorld 2.1, and the hard part is permissions.\n\nI went back in for three more numbers. Usage: about 5 to 25 hours a week depending on the Pro plan. Price: $100 a month for the cheapest plan, against $20 for Claude Pro. Human baseline: about 1.6 hours per benchmark task.\n\nMy take: speed is only worth something if people use it and you measure the result.\n\nComment AGENTS and I will send you the details by DM.\n\nSources in the first comment.",
+  "first_comment": "Sources:\n[1] MacRumors, OpenAI Launches Skydive for Real-Time Mac Control in ChatGPT — https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/\n[2] ContextBolt, ChatGPT Skydive vs Claude Computer Use — https://contextbolt.com/blog/chatgpt-skydive-vs-claude/\n[3] Interesting Engineering, ChatGPT can now control PCs independently at the speed of thought — https://interestingengineering.com/ai-robotics/openai-skydive-chatgpt-desktop-control\n\nvssolutions.io",
+  "gerado_em": "2026-12-15T13:00:25.984Z"
+}
