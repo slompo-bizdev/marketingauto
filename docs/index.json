@@ -1,6 +1,210 @@
 {
-  "atualizado_em": "2026-12-14T09:32:23.390532Z",
+  "atualizado_em": "2026-12-15T09:32:07.793000Z",
   "posts": [
+    {
+      "slug": "2026-12-15-skydive-e-agentes-que-operam-o-mac",
+      "data": "2026-12-15",
+      "titulo": "ChatGPT can now click through your Mac. Who approves what?",
+      "subtitulo": "The demo is the easy part. Permissions are the hard part.",
+      "tema": "OpenAI's Skydive lets ChatGPT see and operate your Mac: computer-use agents at work",
+      "tipo": "ponte",
+      "case_id": "enterprise",
+      "palavra": "AGENTS",
+      "valor": "Measure instead of assuming.",
+      "fontes": [
+        "https://openai.com/index/meet-skydive",
+        "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+      ],
+      "slides": [
+        {
+          "type": "hook",
+          "eyebrow": "AI ON THE RISE · COMPUTER-USE AGENTS",
+          "headline": "ChatGPT can now click through your Mac. Who approves what?",
+          "sub": "The demo is the easy part. Permissions are the hard part."
+        },
+        {
+          "type": "text",
+          "eyebrow": "WHAT HAPPENED",
+          "headline": "OpenAI launched Skydive in the ChatGPT desktop app for macOS",
+          "body": "Skydive sees your screen and clicks, types and navigates your apps, by voice or text. It pauses for review before actions like sending a message or permanently deleting files. It is live for Pro users outside the EEA, UK and Switzerland, and for Business Premium users globally."
+        },
+        {
+          "type": "stat",
+          "eyebrow": "THE NUMBER",
+          "stat": "5x",
+          "label": "Faster than before on OSWorld 2.1 tasks, per OpenAI",
+          "sub": "About 2 minutes per task versus 11. Accuracy was similar to the earlier feature."
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "THE REAL PROBLEM IN COMPANIES",
+          "headline": "What I see in companies when agents touch real systems",
+          "items": [
+            "Nobody has defined what the agent is allowed to touch and what stays off limits",
+            "Approvals exist on paper, but no one owns them when the agent is moving fast",
+            "Errors are noticed by accident, because no one is logging and measuring them"
+          ]
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "I'VE ALREADY SOLVED THIS",
+          "headline": "A multi-agent platform in production at an enterprise account",
+          "items": [
+            "A multi-agent platform running in production at a US$5.5 million account",
+            "About 60% efficiency gain on the work it handles",
+            "Multi-agent in production requires an audited defect log"
+          ],
+          "highlight_last": true
+        },
+        {
+          "type": "text",
+          "eyebrow": "MY TAKE",
+          "headline": "Measure instead of assuming.",
+          "body": "Skydive's speed is impressive, but speed also scales mistakes. An agent that acts on real systems needs defined permissions, clear approvals and a log of its errors. Without that, you don't know if it's working. You just know it's fast."
+        },
+        {
+          "type": "cta",
+          "eyebrow": "WANT TO SEE HOW I DID IT?",
+          "headline": "Comment AGENTS.",
+          "body": "I'll send you the step-by-step of this case by DM. I take AI off the drawing board and put it into production, with measured results.",
+          "button": "Comment AGENTS · vssolutions.io"
+        }
+      ],
+      "legenda": "OpenAI launched Skydive in the ChatGPT desktop app for macOS. It sees your screen and clicks, types and navigates your apps, by voice or text. According to OpenAI, it completed OSWorld 2.1 tasks over 5x faster than the earlier computer use feature, at similar accuracy. It also pauses for review before actions like sending a message or permanently deleting files.\n\nIn practice, this is the part I care about. Once an agent can act on real systems, the question stops being \"can it do it?\" and becomes \"what may it touch, who approves it, and how do we measure its errors?\"\n\nThat is what I see in companies. The demo works. Then nobody owns the permissions, the approvals are informal, and errors surface by accident.\n\nI run a multi-agent platform in production at a US$5.5 million enterprise account. About 60% efficiency gain. And multi-agent in production requires an audited defect log. That log is what turns an agent from a demo into something a company can trust.\n\nSpeed is not the hard part. Control is.\n\nComment AGENTS and I'll DM you how I did it.\n\nSources: openai.com, techcrunch.com\n\n#AIAgents #ComputerUse #AIinProduction #MultiAgent #EnterpriseAI",
+      "imagens": [
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-15-skydive-e-agentes-que-operam-o-mac/1.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-15-skydive-e-agentes-que-operam-o-mac/2.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-15-skydive-e-agentes-que-operam-o-mac/3.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-15-skydive-e-agentes-que-operam-o-mac/4.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-15-skydive-e-agentes-que-operam-o-mac/5.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-15-skydive-e-agentes-que-operam-o-mac/6.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-15-skydive-e-agentes-que-operam-o-mac/7.jpg"
+      ],
+      "capa": "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-15-skydive-e-agentes-que-operam-o-mac/1.jpg",
+      "gerado_em": "2026-12-15T09:30:55.430Z",
+      "traducoes": {
+        "en": {
+          "titulo": "ChatGPT can now click through your Mac. Who approves what?",
+          "subtitulo": "The demo is the easy part. Permissions are the hard part.",
+          "slides": [
+            {
+              "type": "hook",
+              "eyebrow": "AI ON THE RISE · COMPUTER-USE AGENTS",
+              "headline": "ChatGPT can now click through your Mac. Who approves what?",
+              "sub": "The demo is the easy part. Permissions are the hard part."
+            },
+            {
+              "type": "text",
+              "eyebrow": "WHAT HAPPENED",
+              "headline": "OpenAI launched Skydive in the ChatGPT desktop app for macOS",
+              "body": "Skydive sees your screen and clicks, types and navigates your apps, by voice or text. It pauses for review before actions like sending a message or permanently deleting files. It is live for Pro users outside the EEA, UK and Switzerland, and for Business Premium users globally."
+            },
+            {
+              "type": "stat",
+              "eyebrow": "THE NUMBER",
+              "stat": "5x",
+              "label": "Faster than before on OSWorld 2.1 tasks, per OpenAI",
+              "sub": "About 2 minutes per task versus 11. Accuracy was similar to the earlier feature."
+            },
+            {
+              "type": "bullets",
+              "eyebrow": "THE REAL PROBLEM IN COMPANIES",
+              "headline": "What I see in companies when agents touch real systems",
+              "items": [
+                "Nobody has defined what the agent is allowed to touch and what stays off limits",
+                "Approvals exist on paper, but no one owns them when the agent is moving fast",
+                "Errors are noticed by accident, because no one is logging and measuring them"
+              ]
+            },
+            {
+              "type": "bullets",
+              "eyebrow": "I'VE ALREADY SOLVED THIS",
+              "headline": "A multi-agent platform in production at an enterprise account",
+              "items": [
+                "A multi-agent platform running in production at a US$5.5 million account",
+                "About 60% efficiency gain on the work it handles",
+                "Multi-agent in production requires an audited defect log"
+              ],
+              "highlight_last": true
+            },
+            {
+              "type": "text",
+              "eyebrow": "MY TAKE",
+              "headline": "Measure instead of assuming.",
+              "body": "Skydive's speed is impressive, but speed also scales mistakes. An agent that acts on real systems needs defined permissions, clear approvals and a log of its errors. Without that, you don't know if it's working. You just know it's fast."
+            },
+            {
+              "type": "cta",
+              "eyebrow": "WANT TO SEE HOW I DID IT?",
+              "headline": "Comment AGENTS.",
+              "body": "I'll send you the step-by-step of this case by DM. I take AI off the drawing board and put it into production, with measured results.",
+              "button": "Comment AGENTS · vssolutions.io"
+            }
+          ],
+          "legenda": "OpenAI launched Skydive in the ChatGPT desktop app for macOS. It sees your screen and clicks, types and navigates your apps, by voice or text. According to OpenAI, it completed OSWorld 2.1 tasks over 5x faster than the earlier computer use feature, at similar accuracy. It also pauses for review before actions like sending a message or permanently deleting files.\n\nIn practice, this is the part I care about. Once an agent can act on real systems, the question stops being \"can it do it?\" and becomes \"what may it touch, who approves it, and how do we measure its errors?\"\n\nThat is what I see in companies. The demo works. Then nobody owns the permissions, the approvals are informal, and errors surface by accident.\n\nI run a multi-agent platform in production at a US$5.5 million enterprise account. About 60% efficiency gain. And multi-agent in production requires an audited defect log. That log is what turns an agent from a demo into something a company can trust.\n\nSpeed is not the hard part. Control is.\n\nComment AGENTS and I'll DM you how I did it.\n\nSources: openai.com, techcrunch.com\n\n#AIAgents #ComputerUse #AIinProduction #MultiAgent #EnterpriseAI"
+        },
+        "ru": {
+          "titulo": "ChatGPT теперь может кликать по вашему Mac. Кто что одобряет?",
+          "subtitulo": "Демо — самая простая часть. Трудная часть — разрешения.",
+          "slides": [
+            {
+              "type": "hook",
+              "eyebrow": "ИИ НАБИРАЕТ ОБОРОТЫ · АГЕНТЫ, КОТОРЫЕ РАБОТАЮТ С КОМПЬЮТЕРОМ",
+              "headline": "ChatGPT теперь может кликать по вашему Mac. Кто что одобряет?",
+              "sub": "Демо — самая простая часть. Трудная часть — разрешения."
+            },
+            {
+              "type": "text",
+              "eyebrow": "ЧТО ПРОИЗОШЛО",
+              "headline": "OpenAI запустила Skydive в настольном приложении ChatGPT для macOS",
+              "body": "Skydive видит ваш экран и кликает, печатает и перемещается по вашим приложениям, по голосу или текстом. Перед действиями вроде отправки сообщения или безвозвратного удаления файлов она приостанавливается и ждёт проверки. Функция доступна пользователям Pro вне ЕЭЗ, Великобритании и Швейцарии, а также пользователям Business Premium по всему миру."
+            },
+            {
+              "type": "stat",
+              "eyebrow": "ЦИФРА",
+              "stat": "5x",
+              "label": "Быстрее прежнего на задачах OSWorld 2.1, по данным OpenAI",
+              "sub": "Около 2 минут на задачу против 11. Точность примерно такая же, как у предыдущей функции."
+            },
+            {
+              "type": "bullets",
+              "eyebrow": "РЕАЛЬНАЯ ПРОБЛЕМА В КОМПАНИЯХ",
+              "headline": "Что я вижу в компаниях, когда агенты работают с настоящими системами",
+              "items": [
+                "Никто не определил, к чему агенту разрешён доступ, а что остаётся под запретом",
+                "Согласования существуют на бумаге, но когда агент действует быстро, за них никто не отвечает",
+                "Ошибки замечают случайно, потому что никто их не логирует и не измеряет"
+              ]
+            },
+            {
+              "type": "bullets",
+              "eyebrow": "Я УЖЕ РЕШАЛ ЭТУ ЗАДАЧУ",
+              "headline": "Мультиагентная платформа в продуктиве у корпоративного клиента",
+              "items": [
+                "Мультиагентная платформа работает в продуктиве у клиента с оборотом 5,5 млн долларов США",
+                "Около 60% прироста эффективности в задачах, которые она берёт на себя",
+                "Мультиагентность в продуктиве требует аудируемого журнала дефектов"
+              ],
+              "highlight_last": true
+            },
+            {
+              "type": "text",
+              "eyebrow": "МОЁ МНЕНИЕ",
+              "headline": "Измеряйте, а не предполагайте.",
+              "body": "Скорость Skydive впечатляет, но скорость также масштабирует ошибки. Агент, который действует в реальных системах, нуждается в чётко определённых разрешениях, понятных согласованиях и журнале своих ошибок. Без этого вы не знаете, работает ли он. Вы знаете только, что он быстрый."
+            },
+            {
+              "type": "cta",
+              "eyebrow": "ХОТИТЕ УВИДЕТЬ, КАК Я ЭТО СДЕЛАЛ?",
+              "headline": "Напишите AGENTS в комментариях.",
+              "body": "Я пришлю вам в личные сообщения пошаговый разбор этого кейса. Я перевожу ИИ из стадии чертежей в продуктив, с измеримыми результатами.",
+              "button": "Напишите AGENTS · vssolutions.io"
+            }
+          ],
+          "legenda": "OpenAI запустила Skydive в настольном приложении ChatGPT для macOS. Она видит ваш экран и кликает, печатает и перемещается по приложениям, по голосу или текстом. По данным OpenAI, на задачах OSWorld 2.1 она выполняется более чем в 5 раз быстрее предыдущей функции управления компьютером при схожей точности. Перед действиями вроде отправки сообщения или безвозвратного удаления файлов она также приостанавливается и ждёт проверки.\n\nНа практике меня интересует именно эта часть. Как только агент может действовать в реальных системах, вопрос перестаёт быть «сможет ли он это сделать?» и становится «к чему ему разрешён доступ, кто это одобряет и как мы измеряем его ошибки?»\n\nВот что я вижу в компаниях. Демо работает. Потом никто не отвечает за разрешения, согласования неформальные, а ошибки всплывают случайно.\n\nЯ веду мультиагентную платформу в продуктиве у корпоративного клиента с оборотом 5,5 млн долларов США. Около 60% прироста эффективности. А мультиагентность в продуктиве требует аудируемого журнала дефектов. Именно этот журнал превращает агента из демо в то, чему компания может доверять.\n\nСкорость — не главная сложность. Главное — контроль.\n\nНапишите AGENTS в комментариях, и я пришлю вам в личные сообщения, как я это сделал.\n\nИсточники: openai.com, techcrunch.com\n\n#AIAgents #ComputerUse #AIinProduction #MultiAgent #EnterpriseAI"
+        }
+      }
+    },
     {
       "slug": "2026-12-14-prompts-are-not-guardrails",
       "data": "2026-12-14",

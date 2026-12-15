@@ -1,0 +1,39 @@
+{
+  "slug": "2026-12-15-skydive-e-agentes-que-operam-o-mac",
+  "slides": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png",
+    "7.png"
+  ],
+  "slides_jpg": [
+    "1.jpg",
+    "2.jpg",
+    "3.jpg",
+    "4.jpg",
+    "5.jpg",
+    "6.jpg",
+    "7.jpg"
+  ],
+  "story": "story.png",
+  "story_jpg": "story.jpg",
+  "caption": "OpenAI launched Skydive in the ChatGPT desktop app for macOS. It sees your screen and clicks, types and navigates your apps, by voice or text. According to OpenAI, it completed OSWorld 2.1 tasks over 5x faster than the earlier computer use feature, at similar accuracy. It also pauses for review before actions like sending a message or permanently deleting files.\n\nIn practice, this is the part I care about. Once an agent can act on real systems, the question stops being \"can it do it?\" and becomes \"what may it touch, who approves it, and how do we measure its errors?\"\n\nThat is what I see in companies. The demo works. Then nobody owns the permissions, the approvals are informal, and errors surface by accident.\n\nI run a multi-agent platform in production at a US$5.5 million enterprise account. About 60% efficiency gain. And multi-agent in production requires an audited defect log. That log is what turns an agent from a demo into something a company can trust.\n\nSpeed is not the hard part. Control is.\n\nComment AGENTS and I'll DM you how I did it.\n\nSources: openai.com, techcrunch.com\n\n#AIAgents #ComputerUse #AIinProduction #MultiAgent #EnterpriseAI",
+  "first_comment": "Sources: https://openai.com/index/meet-skydive · https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/\n\nvssolutions.io",
+  "en": {
+    "slides_jpg": [
+      "1.jpg",
+      "2.jpg",
+      "3.jpg",
+      "4.jpg",
+      "5.jpg",
+      "6.jpg",
+      "7.jpg"
+    ],
+    "pdf": "carousel-en.pdf",
+    "title": "ChatGPT can now click through your Mac. Who approves what?",
+    "caption": "OpenAI launched Skydive in the ChatGPT desktop app for macOS. It sees your screen and clicks, types and navigates your apps, by voice or text. According to OpenAI, it completed OSWorld 2.1 tasks over 5x faster than the earlier computer use feature, at similar accuracy. It also pauses for review before actions like sending a message or permanently deleting files.\n\nIn practice, this is the part I care about. Once an agent can act on real systems, the question stops being \"can it do it?\" and becomes \"what may it touch, who approves it, and how do we measure its errors?\"\n\nThat is what I see in companies. The demo works. Then nobody owns the permissions, the approvals are informal, and errors surface by accident.\n\nI run a multi-agent platform in production at a US$5.5 million enterprise account. About 60% efficiency gain. And multi-agent in production requires an audited defect log. That log is what turns an agent from a demo into something a company can trust.\n\nSpeed is not the hard part. Control is.\n\nComment AGENTS and I'll DM you how I did it.\n\nSources: openai.com, techcrunch.com\n\n#AIAgents #ComputerUse #AIinProduction #MultiAgent #EnterpriseAI"
+  }
+}
