@@ -1,0 +1,39 @@
+{
+  "slug": "2026-12-16-meesho-ai-code-review-risk-threshold",
+  "slides": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png",
+    "7.png"
+  ],
+  "slides_jpg": [
+    "1.jpg",
+    "2.jpg",
+    "3.jpg",
+    "4.jpg",
+    "5.jpg",
+    "6.jpg",
+    "7.jpg"
+  ],
+  "story": "story.png",
+  "story_jpg": "story.jpg",
+  "caption": "Meesho built an AI code reviewer called mReview, using GPT-6.1 Sol and the Codex SDK. It rates the risk of every pull request. It approves one automatically only when the change is low risk and every comment on it is resolved. When it is unsure, it rates the risk higher and sends it to an engineer.\n\nWhat stands out to me is not the AI reviewing code. It is the threshold. Meesho also tracks how many comments developers resolve, and its principal engineer reads that as the clearest sign of trust.\n\nWhat I see in companies is the opposite. Nobody defines what ships alone and what needs a person. So every change waits on the same reviewer, or trust in the tool is assumed and never checked.\n\nI deal with this in the AskMoses.AI development team. Every dev works with Claude Code on the project. Another Claude reviews the pull request. The human decides on business grounds, not technical ones. Deploys run on Vercel with 1-click rollback and daily backups.\n\nThe design choice is the risk threshold. And you only trust it if you measure it.\n\nComment CLAUDE and I'll DM you how I did it.\n\nSources: openai.com\n\n#AIAgents #CodeReview #SoftwareEngineering #AIinProduction #Codex",
+  "first_comment": "Sources: https://openai.com/business/customer-stories/meesho-code-review-codex · https://openai.com/index/enterprise-ai-in-2027\n\nvssolutions.io",
+  "en": {
+    "slides_jpg": [
+      "1.jpg",
+      "2.jpg",
+      "3.jpg",
+      "4.jpg",
+      "5.jpg",
+      "6.jpg",
+      "7.jpg"
+    ],
+    "pdf": "carousel-en.pdf",
+    "title": "AI approves the pull request. Who decides which ones?",
+    "caption": "Meesho built an AI code reviewer called mReview, using GPT-6.1 Sol and the Codex SDK. It rates the risk of every pull request. It approves one automatically only when the change is low risk and every comment on it is resolved. When it is unsure, it rates the risk higher and sends it to an engineer.\n\nWhat stands out to me is not the AI reviewing code. It is the threshold. Meesho also tracks how many comments developers resolve, and its principal engineer reads that as the clearest sign of trust.\n\nWhat I see in companies is the opposite. Nobody defines what ships alone and what needs a person. So every change waits on the same reviewer, or trust in the tool is assumed and never checked.\n\nI deal with this in the AskMoses.AI development team. Every dev works with Claude Code on the project. Another Claude reviews the pull request. The human decides on business grounds, not technical ones. Deploys run on Vercel with 1-click rollback and daily backups.\n\nThe design choice is the risk threshold. And you only trust it if you measure it.\n\nComment CLAUDE and I'll DM you how I did it.\n\nSources: openai.com\n\n#AIAgents #CodeReview #SoftwareEngineering #AIinProduction #Codex"
+  }
+}

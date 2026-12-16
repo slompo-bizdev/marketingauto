@@ -1,6 +1,219 @@
 {
-  "atualizado_em": "2026-12-15T09:32:07.793000Z",
+  "atualizado_em": "2026-12-16T09:32:21.153520Z",
   "posts": [
+    {
+      "slug": "2026-12-16-meesho-ai-code-review-risk-threshold",
+      "data": "2026-12-16",
+      "titulo": "AI approves the pull request. Who decides which ones?",
+      "subtitulo": "Meesho lets AI clear low-risk code and sends the rest to humans.",
+      "tema": "Meesho lets AI clear low-risk pull requests and sends risky ones to humans",
+      "tipo": "ponte",
+      "case_id": "agentic",
+      "palavra": "CLAUDE",
+      "valor": "Measure instead of assuming.",
+      "fontes": [
+        "https://openai.com/business/customer-stories/meesho-code-review-codex",
+        "https://openai.com/index/enterprise-ai-in-2027"
+      ],
+      "slides": [
+        {
+          "type": "hook",
+          "eyebrow": "AI ON THE RISE · AI CODE REVIEW",
+          "headline": "AI approves the pull request. Who decides which ones?",
+          "sub": "Meesho lets AI clear low-risk code and sends the rest to humans."
+        },
+        {
+          "type": "text",
+          "eyebrow": "WHAT HAPPENED",
+          "headline": "Meesho built a reviewer that approves only low-risk changes",
+          "body": "Meesho built mReview with GPT-6.1 Sol and the Codex SDK. It rates the risk of each pull request. It approves automatically only when the change is low risk and every comment is resolved. When it is unsure, it rates the risk higher."
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "WHAT CHANGES",
+          "headline": "The review is no longer one step. It is a filter.",
+          "items": [
+            "A separate agent checks each finding and drops any it can't trace to code",
+            "Only blockers and warnings reach the pull request",
+            "Human reviewers focus on changes that could affect other services"
+          ]
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "THE REAL PROBLEM IN COMPANIES",
+          "headline": "What I see in companies: nobody defines the threshold",
+          "items": [
+            "Teams argue about whether AI should review code, not about what ships alone",
+            "Without a clear risk rule, every pull request waits for the same human",
+            "Trust in the tool is assumed, never measured, so it breaks at the first miss"
+          ]
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "I'VE ALREADY SOLVED THIS",
+          "headline": "The AskMoses.AI development team runs this way every day",
+          "items": [
+            "Every dev works with Claude Code on the project",
+            "Another Claude reviews the pull request",
+            "The human decides on business grounds, not technical ones"
+          ],
+          "highlight_last": true
+        },
+        {
+          "type": "text",
+          "eyebrow": "MY TAKE",
+          "headline": "Measure instead of assuming.",
+          "body": "Meesho tracks the share of bugs mReview catches and the share of comments developers resolve. Its engineer reads the second as the sign of trust. In practice, a threshold only works if you can show it works. Otherwise it is a guess."
+        },
+        {
+          "type": "cta",
+          "eyebrow": "WANT TO SEE HOW I DID IT?",
+          "headline": "Comment CLAUDE.",
+          "body": "I'll send you the step-by-step of this case by DM. I take AI off the drawing board and put it into production, with measured results.",
+          "button": "Comment CLAUDE · vssolutions.io"
+        }
+      ],
+      "legenda": "Meesho built an AI code reviewer called mReview, using GPT-6.1 Sol and the Codex SDK. It rates the risk of every pull request. It approves one automatically only when the change is low risk and every comment on it is resolved. When it is unsure, it rates the risk higher and sends it to an engineer.\n\nWhat stands out to me is not the AI reviewing code. It is the threshold. Meesho also tracks how many comments developers resolve, and its principal engineer reads that as the clearest sign of trust.\n\nWhat I see in companies is the opposite. Nobody defines what ships alone and what needs a person. So every change waits on the same reviewer, or trust in the tool is assumed and never checked.\n\nI deal with this in the AskMoses.AI development team. Every dev works with Claude Code on the project. Another Claude reviews the pull request. The human decides on business grounds, not technical ones. Deploys run on Vercel with 1-click rollback and daily backups.\n\nThe design choice is the risk threshold. And you only trust it if you measure it.\n\nComment CLAUDE and I'll DM you how I did it.\n\nSources: openai.com\n\n#AIAgents #CodeReview #SoftwareEngineering #AIinProduction #Codex",
+      "imagens": [
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-16-meesho-ai-code-review-risk-threshold/1.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-16-meesho-ai-code-review-risk-threshold/2.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-16-meesho-ai-code-review-risk-threshold/3.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-16-meesho-ai-code-review-risk-threshold/4.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-16-meesho-ai-code-review-risk-threshold/5.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-16-meesho-ai-code-review-risk-threshold/6.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-16-meesho-ai-code-review-risk-threshold/7.jpg"
+      ],
+      "capa": "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-16-meesho-ai-code-review-risk-threshold/1.jpg",
+      "gerado_em": "2026-12-16T09:30:54.847Z",
+      "traducoes": {
+        "en": {
+          "titulo": "AI approves the pull request. Who decides which ones?",
+          "subtitulo": "Meesho lets AI clear low-risk code and sends the rest to humans.",
+          "slides": [
+            {
+              "type": "hook",
+              "eyebrow": "AI ON THE RISE · AI CODE REVIEW",
+              "headline": "AI approves the pull request. Who decides which ones?",
+              "sub": "Meesho lets AI clear low-risk code and sends the rest to humans."
+            },
+            {
+              "type": "text",
+              "eyebrow": "WHAT HAPPENED",
+              "headline": "Meesho built a reviewer that approves only low-risk changes",
+              "body": "Meesho built mReview with GPT-6.1 Sol and the Codex SDK. It rates the risk of each pull request. It approves automatically only when the change is low risk and every comment is resolved. When it is unsure, it rates the risk higher."
+            },
+            {
+              "type": "bullets",
+              "eyebrow": "WHAT CHANGES",
+              "headline": "The review is no longer one step. It is a filter.",
+              "items": [
+                "A separate agent checks each finding and drops any it can't trace to code",
+                "Only blockers and warnings reach the pull request",
+                "Human reviewers focus on changes that could affect other services"
+              ]
+            },
+            {
+              "type": "bullets",
+              "eyebrow": "THE REAL PROBLEM IN COMPANIES",
+              "headline": "What I see in companies: nobody defines the threshold",
+              "items": [
+                "Teams argue about whether AI should review code, not about what ships alone",
+                "Without a clear risk rule, every pull request waits for the same human",
+                "Trust in the tool is assumed, never measured, so it breaks at the first miss"
+              ]
+            },
+            {
+              "type": "bullets",
+              "eyebrow": "I'VE ALREADY SOLVED THIS",
+              "headline": "The AskMoses.AI development team runs this way every day",
+              "items": [
+                "Every dev works with Claude Code on the project",
+                "Another Claude reviews the pull request",
+                "The human decides on business grounds, not technical ones"
+              ],
+              "highlight_last": true
+            },
+            {
+              "type": "text",
+              "eyebrow": "MY TAKE",
+              "headline": "Measure instead of assuming.",
+              "body": "Meesho tracks the share of bugs mReview catches and the share of comments developers resolve. Its engineer reads the second as the sign of trust. In practice, a threshold only works if you can show it works. Otherwise it is a guess."
+            },
+            {
+              "type": "cta",
+              "eyebrow": "WANT TO SEE HOW I DID IT?",
+              "headline": "Comment CLAUDE.",
+              "body": "I'll send you the step-by-step of this case by DM. I take AI off the drawing board and put it into production, with measured results.",
+              "button": "Comment CLAUDE · vssolutions.io"
+            }
+          ],
+          "legenda": "Meesho built an AI code reviewer called mReview, using GPT-6.1 Sol and the Codex SDK. It rates the risk of every pull request. It approves one automatically only when the change is low risk and every comment on it is resolved. When it is unsure, it rates the risk higher and sends it to an engineer.\n\nWhat stands out to me is not the AI reviewing code. It is the threshold. Meesho also tracks how many comments developers resolve, and its principal engineer reads that as the clearest sign of trust.\n\nWhat I see in companies is the opposite. Nobody defines what ships alone and what needs a person. So every change waits on the same reviewer, or trust in the tool is assumed and never checked.\n\nI deal with this in the AskMoses.AI development team. Every dev works with Claude Code on the project. Another Claude reviews the pull request. The human decides on business grounds, not technical ones. Deploys run on Vercel with 1-click rollback and daily backups.\n\nThe design choice is the risk threshold. And you only trust it if you measure it.\n\nComment CLAUDE and I'll DM you how I did it.\n\nSources: openai.com\n\n#AIAgents #CodeReview #SoftwareEngineering #AIinProduction #Codex"
+        },
+        "ru": {
+          "titulo": "ИИ одобряет pull request. А кто решает, какие именно?",
+          "subtitulo": "Meesho позволяет ИИ пропускать код с низким риском, а остальное отправляет людям.",
+          "slides": [
+            {
+              "type": "hook",
+              "eyebrow": "ИИ НАБИРАЕТ ОБОРОТЫ · ИИ-РЕВЬЮ КОДА",
+              "headline": "ИИ одобряет pull request. А кто решает, какие именно?",
+              "sub": "Meesho позволяет ИИ пропускать код с низким риском, а остальное отправляет людям."
+            },
+            {
+              "type": "text",
+              "eyebrow": "ЧТО ПРОИЗОШЛО",
+              "headline": "Meesho создала ревьюера, который одобряет только изменения с низким риском",
+              "body": "Meesho построила mReview на GPT-6.1 Sol и Codex SDK. Он оценивает риск каждого pull request. Одобряет автоматически только тогда, когда изменение несёт низкий риск и все комментарии закрыты. Если он не уверен, то ставит более высокий уровень риска."
+            },
+            {
+              "type": "bullets",
+              "eyebrow": "ЧТО МЕНЯЕТСЯ",
+              "headline": "Ревью больше не один шаг. Это фильтр.",
+              "items": [
+                "Отдельный агент проверяет каждое замечание и отбрасывает то, которое нельзя связать с кодом",
+                "В pull request попадают только блокеры и предупреждения",
+                "Люди-ревьюеры сосредотачиваются на изменениях, которые могут затронуть другие сервисы"
+              ]
+            },
+            {
+              "type": "bullets",
+              "eyebrow": "ГЛАВНАЯ ПРОБЛЕМА В КОМПАНИЯХ",
+              "headline": "Что я вижу в компаниях: никто не задаёт порог",
+              "items": [
+                "Команды спорят о том, должен ли ИИ проверять код, а не о том, что можно выпускать без проверки",
+                "Без чёткого правила риска каждый pull request ждёт одного и того же человека",
+                "Доверие к инструменту предполагают, но не измеряют, и оно ломается при первой ошибке"
+              ]
+            },
+            {
+              "type": "bullets",
+              "eyebrow": "Я ЭТО УЖЕ РЕШИЛ",
+              "headline": "Команда разработки AskMoses.AI работает так каждый день",
+              "items": [
+                "Каждый разработчик работает над проектом с Claude Code",
+                "Ещё один Claude проверяет pull request",
+                "Решение принимает человек, исходя из бизнес-причин, а не технических"
+              ],
+              "highlight_last": true
+            },
+            {
+              "type": "text",
+              "eyebrow": "МОЁ МНЕНИЕ",
+              "headline": "Измеряйте, а не предполагайте.",
+              "body": "Meesho отслеживает долю ошибок, которые ловит mReview, и долю комментариев, которые разработчики закрывают. Её главный инженер считает вторую метрику признаком доверия. На практике порог работает только тогда, когда можно показать, что он работает. Иначе это догадка."
+            },
+            {
+              "type": "cta",
+              "eyebrow": "ХОЧЕШЬ УВИДЕТЬ, КАК Я ЭТО СДЕЛАЛ?",
+              "headline": "Напиши CLAUDE в комментариях.",
+              "body": "Пришлю пошаговый разбор этого кейса в личные сообщения. Я перевожу ИИ из чертёжа в продакшн, с измеренными результатами.",
+              "button": "Напиши CLAUDE в комментариях · vssolutions.io"
+            }
+          ],
+          "legenda": "Meesho создала ИИ-ревьюера кода под названием mReview на основе GPT-6.1 Sol и Codex SDK. Он оценивает риск каждого pull request. Одобряет изменение автоматически, только если оно несёт низкий риск и все комментарии к нему закрыты. Если он не уверен, то повышает уровень риска и передаёт его инженеру.\n\nМеня в этом кейсе привлекает не то, что ИИ проверяет код. А порог. Meesho также отслеживает, сколько комментариев закрывают разработчики, и её главный инженер считает это самым ясным признаком доверия.\n\nТо, что я вижу в компаниях, — обратное. Никто не определяет, что можно выпускать без проверки, а что требует человека. Поэтому каждое изменение ждёт одного и того же ревьюера, или доверие к инструменту просто предполагается и никогда не проверяется.\n\nЯ решаю эту задачу в команде разработки AskMoses.AI. Каждый разработчик работает над проектом с Claude Code. Ещё один Claude проверяет pull request. Решение принимает человек, исходя из бизнес-причин, а не технических. Деплой идёт на Vercel с откатом в один клик и ежедневными бэкапами.\n\nКлючевое решение здесь — порог риска. И доверять ему можно только тогда, когда его измеряешь.\n\nНапиши CLAUDE в комментариях, и я пришлю в личные сообщения, как я это сделал.\n\nИсточники: openai.com\n\n#AIAgents #CodeReview #SoftwareEngineering #AIinProduction #Codex"
+        }
+      }
+    },
     {
       "slug": "2026-12-15-skydive-e-agentes-que-operam-o-mac",
       "data": "2026-12-15",
