@@ -1,0 +1,88 @@
+{
+  "slug": "2026-12-17-radiology-ai-benchmark-vs-real-reports",
+  "topic": "RADIOLOGY AI",
+  "keyword": "AGENTS",
+  "hook": {
+    "claim": "\"Fails 81% of CT reports.\"",
+    "line": "Now the numbers around it.",
+    "say": "A radiologist's benchmark found the best AI model wrote a CT report without a major error only 13 times out of 70. I went back in to check the numbers."
+  },
+  "findings": [
+    {
+      "label": "EMPHYSEMA",
+      "big": "0.624",
+      "headline": "Best model's emphysema AUC on 30 chest CTs; chance is 0.50",
+      "detail": "Even a narrow check is patchy. Every model scored between 0.515 and 0.665.",
+      "bars": [
+        {
+          "label": "GPT-6.3 Astra AUC",
+          "value": 0.624,
+          "display": "0.624",
+          "kind": "accent"
+        },
+        {
+          "label": "Gemini 4 Neon AUC",
+          "value": 0.515,
+          "display": "0.515",
+          "kind": "solid"
+        },
+        {
+          "label": "Chance level AUC",
+          "value": 0.5,
+          "display": "0.50",
+          "kind": "solid"
+        }
+      ],
+      "source": 2,
+      "evidence": "every model's AUC is between 0.515 and 0.665, against 0.50 for chance",
+      "say": "First, on emphysema in 30 chest CTs, the best model scored 0.624, where 0.50 is a coin flip. Narrow checks are patchy too.",
+      "status": "confirmed"
+    },
+    {
+      "label": "MISSED",
+      "big": "1.4-1.9",
+      "headline": "Missed actionable findings per scan, outside the checklist",
+      "detail": "The same reports also added 0.9 to 2.1 false findings per scan.",
+      "bars": [],
+      "source": 2,
+      "evidence": "1.4 to 1.9 missed actionable findings per scan outside the six-item checklist",
+      "say": "Second, outside the checklist, reports missed 1.4 to 1.9 actionable findings per scan, and added up to 2.1 false ones.",
+      "status": "confirmed"
+    },
+    {
+      "label": "HUMAN BASELINE",
+      "big": "2.4%",
+      "headline": "Radiologist major discrepancy rate in a CT meta-analysis",
+      "detail": "Older meta-analysis of 58 studies and 388,123 CT exams. Different method, so context only.",
+      "bars": [],
+      "source": 3,
+      "evidence": "The pooled major discrepancy rate was 2.4%, and 2.6% for abdominal CT and 2.8% for chest CT.",
+      "say": "Third, for context, an older meta-analysis of 388,123 CT exams put the radiologist major discrepancy rate at 2.4%.",
+      "status": "confirmed"
+    }
+  ],
+  "take": {
+    "headline": "Test the workflow, not the demo.",
+    "say": "My take: measure the whole workflow, not the demo score. Keep a human on high-risk steps."
+  },
+  "sources": [
+    {
+      "n": 1,
+      "title": "FourWeekMBA - Best AI Wrote 13 Clean CT Reports of 70 in Radiology Test",
+      "url": "https://fourweekmba.com/ai-best-ai-wrote-13-clean-ct-reports-of-70-in-radiology-test/"
+    },
+    {
+      "n": 2,
+      "title": "explainx.ai - AI Radiology Benchmark: 81-96% of CT Reports Flawed",
+      "url": "https://explainx.ai/blog/radaibench-full-ct-reports-gpt-6-3-astra-81-percent-major-error-hn-december-2026"
+    },
+    {
+      "n": 3,
+      "title": "wpnews - Eighty-One Percent Wrong, Graded Against One Radiologist",
+      "url": "https://wpnews.pro/news/eighty-one-percent-wrong-graded-against-one-radiologist"
+    }
+  ],
+  "caption": "This morning: a blinded benchmark found the best AI model wrote only 13 of 70 full CT reports without a major error.\n\nThree more data points: emphysema AUC of 0.624 on 30 chest CTs where chance is 0.50. 1.4 to 1.9 missed actionable findings per scan outside the checklist. A 2.4% major discrepancy rate for radiologists in an older meta-analysis of 388,123 CT exams.\n\nMy take: measure the whole workflow, not the demo score, and keep a human on high-risk steps.\n\nComment AGENTS and I will send you the details by DM.\n\nSources in the first comment.",
+  "first_comment": "Sources:\n[1] FourWeekMBA - Best AI Wrote 13 Clean CT Reports of 70 in Radiology Test — https://fourweekmba.com/ai-best-ai-wrote-13-clean-ct-reports-of-70-in-radiology-test/\n[2] explainx.ai - AI Radiology Benchmark: 81-96% of CT Reports Flawed — https://explainx.ai/blog/radaibench-full-ct-reports-gpt-6-3-astra-81-percent-major-error-hn-december-2026\n[3] wpnews - Eighty-One Percent Wrong, Graded Against One Radiologist — https://wpnews.pro/news/eighty-one-percent-wrong-graded-against-one-radiologist\n\nvssolutions.io",
+  "gerado_em": "2026-12-17T13:00:42.715Z"
+}
