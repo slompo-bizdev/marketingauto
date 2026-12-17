@@ -1,6 +1,210 @@
 {
-  "atualizado_em": "2026-12-16T09:32:21.153520Z",
+  "atualizado_em": "2026-12-17T09:32:04.579718Z",
   "posts": [
+    {
+      "slug": "2026-12-17-radiology-ai-benchmark-vs-real-reports",
+      "data": "2026-12-17",
+      "titulo": "Top AI catches 90% of fractures. Then fails 81% of CT reports.",
+      "subtitulo": "Narrow benchmark scores say little about the whole job.",
+      "tema": "10 years after 'stop training radiologists,' AI fails 81-93% of full CT reports",
+      "tipo": "ponte",
+      "case_id": "enterprise",
+      "palavra": "AGENTS",
+      "valor": "Measure instead of assuming.",
+      "fontes": [
+        "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+        "https://huggingface.co/papers/2612.22634"
+      ],
+      "slides": [
+        {
+          "type": "hook",
+          "eyebrow": "AI ON THE RISE · RADIOLOGY AI",
+          "headline": "Top AI catches 90% of fractures. Then fails 81% of CT reports.",
+          "sub": "Narrow benchmark scores say little about the whole job."
+        },
+        {
+          "type": "text",
+          "eyebrow": "WHAT HAPPENED",
+          "headline": "A blinded benchmark tested 8 AI models on real radiology work",
+          "body": "RadAIBench covers 356 scans. On 70 full CT reports, the best model, GPT-6.3 Astra, produced only 13 without a major clinically actionable error. The others did worse. Even a specialist native-3D model got 3 clean reports out of 70."
+        },
+        {
+          "type": "stat",
+          "eyebrow": "THE NUMBER",
+          "stat": "81.4%",
+          "label": "of the best model's full CT reports had at least one major error",
+          "sub": "Other models: 88.6% to 95.7%. The same models score well on narrow checklists."
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "THE REAL PROBLEM IN COMPANIES",
+          "headline": "What I see in companies: the demo score becomes the plan",
+          "items": [
+            "Teams approve AI on a narrow test, then deploy it on the whole workflow",
+            "Nobody owns a log of the errors the AI makes after launch",
+            "High-risk steps run without a human check because the score looked good"
+          ]
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "I'VE ALREADY SOLVED THIS",
+          "headline": "Same gap, closed with measurement at an enterprise account",
+          "items": [
+            "Multi-agent platform running in production at a US$5.5 million account",
+            "About 60% efficiency gain, measured on the real workflow",
+            "Multi-agent in production requires an audited defect log"
+          ],
+          "highlight_last": true
+        },
+        {
+          "type": "text",
+          "eyebrow": "MY TAKE",
+          "headline": "Measure instead of assuming.",
+          "body": "A benchmark score tells you how a model does on a narrow test. It does not tell you how it does on your end-to-end workflow. Measure on your real process, and keep humans on the high-risk steps."
+        },
+        {
+          "type": "cta",
+          "eyebrow": "WANT TO SEE HOW I DID IT?",
+          "headline": "Comment AGENTS.",
+          "body": "I'll send you the step-by-step of this case by DM. I take AI off the drawing board and put it into production, with measured results.",
+          "button": "Comment AGENTS · vssolutions.io"
+        }
+      ],
+      "legenda": "Ten years ago, a famous prediction said we should stop training radiologists. A new blinded benchmark, RadAIBench, tested 8 AI models on 356 scans.\n\nOn narrow tasks, the top models look strong. They catch around 90% of fractures on limb X-rays. But on 70 full CT reports, the best model produced only 13 without a major clinically actionable error. That is 81.4% with at least one major error. Other models ranged from 88.6% to 95.7%. Turning reasoning effort up barely helped.\n\nIn practice, this is the gap I see in companies. A model passes a narrow test, the team approves it, and then it runs on a whole workflow nobody measured. Errors pile up with no log and no owner.\n\nThis is the problem I work on. At an enterprise account, I run a multi-agent platform in production: a US$5.5 million account with about 60% efficiency gain. Multi-agent in production requires an audited defect log.\n\nMy view: measure instead of assuming. Test AI on your real end-to-end workflow, and keep humans on the high-risk steps.\n\nComment AGENTS and I'll DM you how I did it.\n\nSources: radaibench.org, huggingface.co\n\n#AI #AIinProduction #AIAgents #MachineLearning #Healthcare #AIEvaluation",
+      "imagens": [
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-17-radiology-ai-benchmark-vs-real-reports/1.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-17-radiology-ai-benchmark-vs-real-reports/2.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-17-radiology-ai-benchmark-vs-real-reports/3.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-17-radiology-ai-benchmark-vs-real-reports/4.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-17-radiology-ai-benchmark-vs-real-reports/5.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-17-radiology-ai-benchmark-vs-real-reports/6.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-17-radiology-ai-benchmark-vs-real-reports/7.jpg"
+      ],
+      "capa": "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-17-radiology-ai-benchmark-vs-real-reports/1.jpg",
+      "gerado_em": "2026-12-17T09:30:56.171Z",
+      "traducoes": {
+        "en": {
+          "titulo": "Top AI catches 90% of fractures. Then fails 81% of CT reports.",
+          "subtitulo": "Narrow benchmark scores say little about the whole job.",
+          "slides": [
+            {
+              "type": "hook",
+              "eyebrow": "AI ON THE RISE · RADIOLOGY AI",
+              "headline": "Top AI catches 90% of fractures. Then fails 81% of CT reports.",
+              "sub": "Narrow benchmark scores say little about the whole job."
+            },
+            {
+              "type": "text",
+              "eyebrow": "WHAT HAPPENED",
+              "headline": "A blinded benchmark tested 8 AI models on real radiology work",
+              "body": "RadAIBench covers 356 scans. On 70 full CT reports, the best model, GPT-6.3 Astra, produced only 13 without a major clinically actionable error. The others did worse. Even a specialist native-3D model got 3 clean reports out of 70."
+            },
+            {
+              "type": "stat",
+              "eyebrow": "THE NUMBER",
+              "stat": "81.4%",
+              "label": "of the best model's full CT reports had at least one major error",
+              "sub": "Other models: 88.6% to 95.7%. The same models score well on narrow checklists."
+            },
+            {
+              "type": "bullets",
+              "eyebrow": "THE REAL PROBLEM IN COMPANIES",
+              "headline": "What I see in companies: the demo score becomes the plan",
+              "items": [
+                "Teams approve AI on a narrow test, then deploy it on the whole workflow",
+                "Nobody owns a log of the errors the AI makes after launch",
+                "High-risk steps run without a human check because the score looked good"
+              ]
+            },
+            {
+              "type": "bullets",
+              "eyebrow": "I'VE ALREADY SOLVED THIS",
+              "headline": "Same gap, closed with measurement at an enterprise account",
+              "items": [
+                "Multi-agent platform running in production at a US$5.5 million account",
+                "About 60% efficiency gain, measured on the real workflow",
+                "Multi-agent in production requires an audited defect log"
+              ],
+              "highlight_last": true
+            },
+            {
+              "type": "text",
+              "eyebrow": "MY TAKE",
+              "headline": "Measure instead of assuming.",
+              "body": "A benchmark score tells you how a model does on a narrow test. It does not tell you how it does on your end-to-end workflow. Measure on your real process, and keep humans on the high-risk steps."
+            },
+            {
+              "type": "cta",
+              "eyebrow": "WANT TO SEE HOW I DID IT?",
+              "headline": "Comment AGENTS.",
+              "body": "I'll send you the step-by-step of this case by DM. I take AI off the drawing board and put it into production, with measured results.",
+              "button": "Comment AGENTS · vssolutions.io"
+            }
+          ],
+          "legenda": "Ten years ago, a famous prediction said we should stop training radiologists. A new blinded benchmark, RadAIBench, tested 8 AI models on 356 scans.\n\nOn narrow tasks, the top models look strong. They catch around 90% of fractures on limb X-rays. But on 70 full CT reports, the best model produced only 13 without a major clinically actionable error. That is 81.4% with at least one major error. Other models ranged from 88.6% to 95.7%. Turning reasoning effort up barely helped.\n\nIn practice, this is the gap I see in companies. A model passes a narrow test, the team approves it, and then it runs on a whole workflow nobody measured. Errors pile up with no log and no owner.\n\nThis is the problem I work on. At an enterprise account, I run a multi-agent platform in production: a US$5.5 million account with about 60% efficiency gain. Multi-agent in production requires an audited defect log.\n\nMy view: measure instead of assuming. Test AI on your real end-to-end workflow, and keep humans on the high-risk steps.\n\nComment AGENTS and I'll DM you how I did it.\n\nSources: radaibench.org, huggingface.co\n\n#AI #AIinProduction #AIAgents #MachineLearning #Healthcare #AIEvaluation"
+        },
+        "ru": {
+          "titulo": "Лучший ИИ находит 90% переломов. Но 81% его КТ-заключений содержат ошибки.",
+          "subtitulo": "Оценки на узких тестах мало что говорят о всей работе целиком.",
+          "slides": [
+            {
+              "type": "hook",
+              "eyebrow": "ИИ НАБИРАЕТ ОБОРОТЫ · ИИ В РАДИОЛОГИИ",
+              "headline": "Лучший ИИ находит 90% переломов. Но 81% его КТ-заключений содержат ошибки.",
+              "sub": "Оценки на узких тестах мало что говорят о всей работе целиком."
+            },
+            {
+              "type": "text",
+              "eyebrow": "ЧТО ПРОИЗОШЛО",
+              "headline": "Слепой бенчмарк проверил 8 ИИ-моделей на реальной работе радиолога",
+              "body": "RadAIBench охватывает 356 снимков. По 70 полным КТ-заключениям лучшая модель, GPT-6.3 Astra, дала только 13 без значимой клинически важной ошибки. Остальные справились хуже. Даже специализированная модель для нативных 3D-данных получила 3 чистых заключения из 70."
+            },
+            {
+              "type": "stat",
+              "eyebrow": "ГЛАВНАЯ ЦИФРА",
+              "stat": "81,4%",
+              "label": "полных КТ-заключений лучшей модели содержали хотя бы одну значимую ошибку",
+              "sub": "У остальных моделей: от 88,6% до 95,7%. Те же модели хорошо справляются с узкими чек-листами."
+            },
+            {
+              "type": "bullets",
+              "eyebrow": "РЕАЛЬНАЯ ПРОБЛЕМА В КОМПАНИЯХ",
+              "headline": "Что я вижу в компаниях: демо-оценка становится планом",
+              "items": [
+                "Команды одобряют ИИ по узкому тесту, а потом запускают его на всём процессе",
+                "После запуска никто не ведёт журнал ошибок, которые делает ИИ",
+                "Опасные шаги работают без проверки человеком, потому что оценка выглядела хорошо"
+              ]
+            },
+            {
+              "type": "bullets",
+              "eyebrow": "Я УЖЕ РЕШАЛ ЭТУ ЗАДАЧУ",
+              "headline": "Тот же разрыв, закрытый измерениями в корпоративном проекте",
+              "items": [
+                "Мультиагентная платформа работает в продакшене в проекте на US$5,5 млн",
+                "Около 60% прироста эффективности, измеренного на реальном процессе",
+                "Мультиагентность в продакшене требует аудируемого журнала дефектов"
+              ],
+              "highlight_last": true
+            },
+            {
+              "type": "text",
+              "eyebrow": "МОЁ МНЕНИЕ",
+              "headline": "Измеряйте, а не предполагайте.",
+              "body": "Оценка бенчмарка показывает, как модель справляется с узким тестом. Она не показывает, как модель работает на всём вашем процессе от начала до конца. Измеряйте на своём реальном процессе и оставляйте человека на опасных шагах."
+            },
+            {
+              "type": "cta",
+              "eyebrow": "ХОТИТЕ УВИДЕТЬ, КАК Я ЭТО ДЕЛАЛ?",
+              "headline": "Напишите AGENTS в комментариях.",
+              "body": "Пришлю пошаговый разбор этого кейса в личные сообщения. Я перевожу ИИ из чертежей в продакшен, с измеренными результатами.",
+              "button": "Напишите AGENTS · vssolutions.io"
+            }
+          ],
+          "legenda": "Десять лет назад знаменитый прогноз говорил, что радиологов пора переставать готовить. Новый слепой бенчмарк RadAIBench проверил 8 ИИ-моделей на 356 снимках.\n\nНа узких задачах лучшие модели выглядят сильно. Они находят около 90% переломов на рентгене конечностей. Но по 70 полным КТ-заключениям лучшая модель дала только 13 без значимой клинически важной ошибки. Это 81,4% с хотя бы одной значимой ошибкой. У остальных моделей показатель колеблется от 88,6% до 95,7%. Увеличение «усилия на рассуждение» почти не помогло.\n\nНа практике это тот разрыв, который я вижу в компаниях. Модель проходит узкий тест, команда её одобряет, а потом она работает на всём процессе, который никто не измерял. Ошибки копятся без журнала и без ответственного.\n\nИмenно этой проблемой я и занимаюсь. В корпоративном проекте я веду мультиагентную платформу в продакшене: проект на US$5,5 млн и около 60% прироста эффективности. Мультиагентность в продакшене требует аудируемого журнала дефектов.\n\nМоя позиция: измеряйте, а не предполагайте. Проверяйте ИИ на своём реальном процессе от начала до конца и оставляйте человека на опасных шагах.\n\nНапишите AGENTS, и я пришлю вам в личные сообщения, как я это делал.\n\nИсточники: radaibench.org, huggingface.co\n\n#AI #AIinProduction #AIAgents #MachineLearning #Healthcare #AIEvaluation"
+        }
+      }
+    },
     {
       "slug": "2026-12-16-meesho-ai-code-review-risk-threshold",
       "data": "2026-12-16",

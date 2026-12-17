@@ -1,0 +1,39 @@
+{
+  "slug": "2026-12-17-radiology-ai-benchmark-vs-real-reports",
+  "slides": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png",
+    "7.png"
+  ],
+  "slides_jpg": [
+    "1.jpg",
+    "2.jpg",
+    "3.jpg",
+    "4.jpg",
+    "5.jpg",
+    "6.jpg",
+    "7.jpg"
+  ],
+  "story": "story.png",
+  "story_jpg": "story.jpg",
+  "caption": "Ten years ago, a famous prediction said we should stop training radiologists. A new blinded benchmark, RadAIBench, tested 8 AI models on 356 scans.\n\nOn narrow tasks, the top models look strong. They catch around 90% of fractures on limb X-rays. But on 70 full CT reports, the best model produced only 13 without a major clinically actionable error. That is 81.4% with at least one major error. Other models ranged from 88.6% to 95.7%. Turning reasoning effort up barely helped.\n\nIn practice, this is the gap I see in companies. A model passes a narrow test, the team approves it, and then it runs on a whole workflow nobody measured. Errors pile up with no log and no owner.\n\nThis is the problem I work on. At an enterprise account, I run a multi-agent platform in production: a US$5.5 million account with about 60% efficiency gain. Multi-agent in production requires an audited defect log.\n\nMy view: measure instead of assuming. Test AI on your real end-to-end workflow, and keep humans on the high-risk steps.\n\nComment AGENTS and I'll DM you how I did it.\n\nSources: radaibench.org, huggingface.co\n\n#AI #AIinProduction #AIAgents #MachineLearning #Healthcare #AIEvaluation",
+  "first_comment": "Sources: https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/ · https://huggingface.co/papers/2612.22634\n\nvssolutions.io",
+  "en": {
+    "slides_jpg": [
+      "1.jpg",
+      "2.jpg",
+      "3.jpg",
+      "4.jpg",
+      "5.jpg",
+      "6.jpg",
+      "7.jpg"
+    ],
+    "pdf": "carousel-en.pdf",
+    "title": "Top AI catches 90% of fractures. Then fails 81% of CT reports.",
+    "caption": "Ten years ago, a famous prediction said we should stop training radiologists. A new blinded benchmark, RadAIBench, tested 8 AI models on 356 scans.\n\nOn narrow tasks, the top models look strong. They catch around 90% of fractures on limb X-rays. But on 70 full CT reports, the best model produced only 13 without a major clinically actionable error. That is 81.4% with at least one major error. Other models ranged from 88.6% to 95.7%. Turning reasoning effort up barely helped.\n\nIn practice, this is the gap I see in companies. A model passes a narrow test, the team approves it, and then it runs on a whole workflow nobody measured. Errors pile up with no log and no owner.\n\nThis is the problem I work on. At an enterprise account, I run a multi-agent platform in production: a US$5.5 million account with about 60% efficiency gain. Multi-agent in production requires an audited defect log.\n\nMy view: measure instead of assuming. Test AI on your real end-to-end workflow, and keep humans on the high-risk steps.\n\nComment AGENTS and I'll DM you how I did it.\n\nSources: radaibench.org, huggingface.co\n\n#AI #AIinProduction #AIAgents #MachineLearning #Healthcare #AIEvaluation"
+  }
+}
