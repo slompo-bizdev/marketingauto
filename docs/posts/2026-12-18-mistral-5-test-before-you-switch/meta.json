@@ -1,0 +1,39 @@
+{
+  "slug": "2026-12-18-mistral-5-test-before-you-switch",
+  "slides": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png",
+    "7.png"
+  ],
+  "slides_jpg": [
+    "1.jpg",
+    "2.jpg",
+    "3.jpg",
+    "4.jpg",
+    "5.jpg",
+    "6.jpg",
+    "7.jpg"
+  ],
+  "story": "story.png",
+  "story_jpg": "story.jpg",
+  "caption": "Mistral just released two open-weight models, Mistral 5 Nano and Flash. According to Mistral, Flash matches the latest DeepSeek, GLM and Qwen models at a smaller size (422B parameters, 24B active). Nano is 95B (7B active) and runs on a single NVIDIA Hopper GPU. Preview pricing for Nano is $0.30 per million output tokens.\n\nThe news is interesting. But what I see in companies is a familiar pattern: a launch trends, and someone wants to switch models right away. Nobody replays real conversations. Nobody compares cost per resolved task.\n\nI already built a system where this matters. It's an AI sales rep on WhatsApp for a building materials store in southern Brazil. The AI never sees the catalog. A simple search answers in milliseconds and hands 8 results to the model. The whole flow has 9 nodes. 65 out of 65 real customer questions found the right product.\n\nIn a setup like that, a small, cheap open-weight model is exactly what I would test. Not adopt. Test, on real conversations, measuring resolution rate and cost per task.\n\nMeasure instead of assuming.\n\nComment SDR and I'll DM you how I did it.\n\nSources: mistral.ai, techcrunch.com\n\n#AI #OpenSource #Mistral #LLM #AIAgents #WhatsApp",
+  "first_comment": "Sources: https://mistral.ai/news/mistral-5/ · https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/\n\nvssolutions.io",
+  "en": {
+    "slides_jpg": [
+      "1.jpg",
+      "2.jpg",
+      "3.jpg",
+      "4.jpg",
+      "5.jpg",
+      "6.jpg",
+      "7.jpg"
+    ],
+    "pdf": "carousel-en.pdf",
+    "title": "A cheaper open model just launched. Should you switch?",
+    "caption": "Mistral just released two open-weight models, Mistral 5 Nano and Flash. According to Mistral, Flash matches the latest DeepSeek, GLM and Qwen models at a smaller size (422B parameters, 24B active). Nano is 95B (7B active) and runs on a single NVIDIA Hopper GPU. Preview pricing for Nano is $0.30 per million output tokens.\n\nThe news is interesting. But what I see in companies is a familiar pattern: a launch trends, and someone wants to switch models right away. Nobody replays real conversations. Nobody compares cost per resolved task.\n\nI already built a system where this matters. It's an AI sales rep on WhatsApp for a building materials store in southern Brazil. The AI never sees the catalog. A simple search answers in milliseconds and hands 8 results to the model. The whole flow has 9 nodes. 65 out of 65 real customer questions found the right product.\n\nIn a setup like that, a small, cheap open-weight model is exactly what I would test. Not adopt. Test, on real conversations, measuring resolution rate and cost per task.\n\nMeasure instead of assuming.\n\nComment SDR and I'll DM you how I did it.\n\nSources: mistral.ai, techcrunch.com\n\n#AI #OpenSource #Mistral #LLM #AIAgents #WhatsApp"
+  }
+}

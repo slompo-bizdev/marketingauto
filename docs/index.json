@@ -1,6 +1,210 @@
 {
-  "atualizado_em": "2026-12-17T09:32:04.579718Z",
+  "atualizado_em": "2026-12-18T09:32:27.762062Z",
   "posts": [
+    {
+      "slug": "2026-12-18-mistral-5-test-before-you-switch",
+      "data": "2026-12-18",
+      "titulo": "A cheaper open model just launched. Should you switch?",
+      "subtitulo": "Not because it's trending. Only if it wins on your data.",
+      "tema": "Mistral 5 Nano and Flash: open-weight models that rival China's on cost and efficiency",
+      "tipo": "ponte",
+      "case_id": "sdr",
+      "palavra": "SDR",
+      "valor": "Measure instead of assuming.",
+      "fontes": [
+        "https://mistral.ai/news/mistral-5/",
+        "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+      ],
+      "slides": [
+        {
+          "type": "hook",
+          "eyebrow": "AI ON THE RISE · MISTRAL 5",
+          "headline": "A cheaper open model just launched. Should you switch?",
+          "sub": "Not because it's trending. Only if it wins on your data."
+        },
+        {
+          "type": "text",
+          "eyebrow": "WHAT HAPPENED",
+          "headline": "Mistral released two open-weight models built for efficiency",
+          "body": "Mistral 5 Nano (95B parameters, 7B active) and Flash (422B, 24B active). Mistral says Flash matches the latest DeepSeek, GLM and Qwen models at a smaller size. Nano runs on a single NVIDIA Hopper GPU. Both are previews."
+        },
+        {
+          "type": "stat",
+          "eyebrow": "THE NUMBER",
+          "stat": "$0.30",
+          "label": "per million output tokens for Mistral 5 Nano",
+          "sub": "Flash is $0.60 per million output tokens. Both are preview prices."
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "THE REAL PROBLEM IN COMPANIES",
+          "headline": "What I see in companies: models get swapped on hype",
+          "items": [
+            "A launch trends, and the team wants to switch before anyone defines a test",
+            "Benchmarks get quoted, but nobody replays real customer conversations",
+            "Cost is discussed per token, not per resolved task"
+          ]
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "I'VE ALREADY SOLVED THIS",
+          "headline": "A building materials store in southern Brazil: an AI sales rep on WhatsApp",
+          "items": [
+            "The AI never sees the catalog: a simple search hands 8 results to the model",
+            "The whole flow has 9 nodes: one agent and three tools",
+            "65 out of 65 real customer questions found the right product"
+          ],
+          "highlight_last": true
+        },
+        {
+          "type": "text",
+          "eyebrow": "MY TAKE",
+          "headline": "Measure instead of assuming.",
+          "body": "A new small model is worth testing, not adopting on faith. Run it against your own production conversations. Compare resolution rate and cost per task. Then decide. That is how a model swap becomes a business decision, not a reaction to a launch."
+        },
+        {
+          "type": "cta",
+          "eyebrow": "WANT TO SEE HOW I DID IT?",
+          "headline": "Comment SDR.",
+          "body": "I'll send you the step-by-step of this case by DM. I take AI off the drawing board and put it into production, with measured results.",
+          "button": "Comment SDR · vssolutions.io"
+        }
+      ],
+      "legenda": "Mistral just released two open-weight models, Mistral 5 Nano and Flash. According to Mistral, Flash matches the latest DeepSeek, GLM and Qwen models at a smaller size (422B parameters, 24B active). Nano is 95B (7B active) and runs on a single NVIDIA Hopper GPU. Preview pricing for Nano is $0.30 per million output tokens.\n\nThe news is interesting. But what I see in companies is a familiar pattern: a launch trends, and someone wants to switch models right away. Nobody replays real conversations. Nobody compares cost per resolved task.\n\nI already built a system where this matters. It's an AI sales rep on WhatsApp for a building materials store in southern Brazil. The AI never sees the catalog. A simple search answers in milliseconds and hands 8 results to the model. The whole flow has 9 nodes. 65 out of 65 real customer questions found the right product.\n\nIn a setup like that, a small, cheap open-weight model is exactly what I would test. Not adopt. Test, on real conversations, measuring resolution rate and cost per task.\n\nMeasure instead of assuming.\n\nComment SDR and I'll DM you how I did it.\n\nSources: mistral.ai, techcrunch.com\n\n#AI #OpenSource #Mistral #LLM #AIAgents #WhatsApp",
+      "imagens": [
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-18-mistral-5-test-before-you-switch/1.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-18-mistral-5-test-before-you-switch/2.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-18-mistral-5-test-before-you-switch/3.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-18-mistral-5-test-before-you-switch/4.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-18-mistral-5-test-before-you-switch/5.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-18-mistral-5-test-before-you-switch/6.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-18-mistral-5-test-before-you-switch/7.jpg"
+      ],
+      "capa": "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-18-mistral-5-test-before-you-switch/1.jpg",
+      "gerado_em": "2026-12-18T09:30:54.622Z",
+      "traducoes": {
+        "en": {
+          "titulo": "A cheaper open model just launched. Should you switch?",
+          "subtitulo": "Not because it's trending. Only if it wins on your data.",
+          "slides": [
+            {
+              "type": "hook",
+              "eyebrow": "AI ON THE RISE · MISTRAL 5",
+              "headline": "A cheaper open model just launched. Should you switch?",
+              "sub": "Not because it's trending. Only if it wins on your data."
+            },
+            {
+              "type": "text",
+              "eyebrow": "WHAT HAPPENED",
+              "headline": "Mistral released two open-weight models built for efficiency",
+              "body": "Mistral 5 Nano (95B parameters, 7B active) and Flash (422B, 24B active). Mistral says Flash matches the latest DeepSeek, GLM and Qwen models at a smaller size. Nano runs on a single NVIDIA Hopper GPU. Both are previews."
+            },
+            {
+              "type": "stat",
+              "eyebrow": "THE NUMBER",
+              "stat": "$0.30",
+              "label": "per million output tokens for Mistral 5 Nano",
+              "sub": "Flash is $0.60 per million output tokens. Both are preview prices."
+            },
+            {
+              "type": "bullets",
+              "eyebrow": "THE REAL PROBLEM IN COMPANIES",
+              "headline": "What I see in companies: models get swapped on hype",
+              "items": [
+                "A launch trends, and the team wants to switch before anyone defines a test",
+                "Benchmarks get quoted, but nobody replays real customer conversations",
+                "Cost is discussed per token, not per resolved task"
+              ]
+            },
+            {
+              "type": "bullets",
+              "eyebrow": "I'VE ALREADY SOLVED THIS",
+              "headline": "A building materials store in southern Brazil: an AI sales rep on WhatsApp",
+              "items": [
+                "The AI never sees the catalog: a simple search hands 8 results to the model",
+                "The whole flow has 9 nodes: one agent and three tools",
+                "65 out of 65 real customer questions found the right product"
+              ],
+              "highlight_last": true
+            },
+            {
+              "type": "text",
+              "eyebrow": "MY TAKE",
+              "headline": "Measure instead of assuming.",
+              "body": "A new small model is worth testing, not adopting on faith. Run it against your own production conversations. Compare resolution rate and cost per task. Then decide. That is how a model swap becomes a business decision, not a reaction to a launch."
+            },
+            {
+              "type": "cta",
+              "eyebrow": "WANT TO SEE HOW I DID IT?",
+              "headline": "Comment SDR.",
+              "body": "I'll send you the step-by-step of this case by DM. I take AI off the drawing board and put it into production, with measured results.",
+              "button": "Comment SDR · vssolutions.io"
+            }
+          ],
+          "legenda": "Mistral just released two open-weight models, Mistral 5 Nano and Flash. According to Mistral, Flash matches the latest DeepSeek, GLM and Qwen models at a smaller size (422B parameters, 24B active). Nano is 95B (7B active) and runs on a single NVIDIA Hopper GPU. Preview pricing for Nano is $0.30 per million output tokens.\n\nThe news is interesting. But what I see in companies is a familiar pattern: a launch trends, and someone wants to switch models right away. Nobody replays real conversations. Nobody compares cost per resolved task.\n\nI already built a system where this matters. It's an AI sales rep on WhatsApp for a building materials store in southern Brazil. The AI never sees the catalog. A simple search answers in milliseconds and hands 8 results to the model. The whole flow has 9 nodes. 65 out of 65 real customer questions found the right product.\n\nIn a setup like that, a small, cheap open-weight model is exactly what I would test. Not adopt. Test, on real conversations, measuring resolution rate and cost per task.\n\nMeasure instead of assuming.\n\nComment SDR and I'll DM you how I did it.\n\nSources: mistral.ai, techcrunch.com\n\n#AI #OpenSource #Mistral #LLM #AIAgents #WhatsApp"
+        },
+        "ru": {
+          "titulo": "Вышла дешёвая открытая модель. Пора переходить?",
+          "subtitulo": "Не потому что это в тренде. Только если она выигрывает на ваших данных.",
+          "slides": [
+            {
+              "type": "hook",
+              "eyebrow": "ИИ НАБИРАЕТ ОБОРОТЫ · MISTRAL 5",
+              "headline": "Вышла дешёвая открытая модель. Пора переходить?",
+              "sub": "Не потому что это в тренде. Только если она выигрывает на ваших данных."
+            },
+            {
+              "type": "text",
+              "eyebrow": "ЧТО ПРОИЗОШЛО",
+              "headline": "Mistral выпустила две открытые модели, созданные для эффективности",
+              "body": "Mistral 5 Nano (95 млрд параметров, 7 млрд активных) и Flash (422 млрд, 24 млрд активных). Mistral утверждает, что Flash не уступает последним моделям DeepSeek, GLM и Qwen при меньшем размере. Nano работает на одном GPU NVIDIA Hopper. Обе модели пока в превью."
+            },
+            {
+              "type": "stat",
+              "eyebrow": "ЦИФРА",
+              "stat": "$0,30",
+              "label": "за миллион выходных токенов для Mistral 5 Nano",
+              "sub": "Flash стоит $0,60 за миллион выходных токенов. Обе цены предварительные."
+            },
+            {
+              "type": "bullets",
+              "eyebrow": "РЕАЛЬНАЯ ПРОБЛЕМА В КОМПАНИЯХ",
+              "headline": "Что я вижу в компаниях: модели меняют из-за хайпа",
+              "items": [
+                "Запуск попадает в тренды, и команда хочет переключиться, пока никто не описал тест",
+                "Бенчмарки цитируют, но никто не прогоняет реальные диалоги с клиентами",
+                "Стоимость обсуждают за токен, а не за решённую задачу"
+              ]
+            },
+            {
+              "type": "bullets",
+              "eyebrow": "ЭТО Я УЖЕ РЕШАЛ",
+              "headline": "Строительный магазин на юге Бразилии: ИИ-продавец в WhatsApp",
+              "items": [
+                "ИИ никогда не видит каталог: простой поиск передаёт модели 8 результатов",
+                "Весь процесс состоит из 9 узлов: один агент и три инструмента",
+                "65 из 65 реальных вопросов клиентов нашли нужный товар"
+              ],
+              "highlight_last": true
+            },
+            {
+              "type": "text",
+              "eyebrow": "МОЁ МНЕНИЕ",
+              "headline": "Измеряйте, а не предполагайте.",
+              "body": "Новую небольшую модель стоит тестировать, а не принимать на веру. Прогоните её по своим боевым диалогам. Сравните долю решённых обращений и стоимость одной задачи. Потом решайте. Так замена модели становится бизнес-решением, а не реакцией на запуск."
+            },
+            {
+              "type": "cta",
+              "eyebrow": "ХОТИТЕ УВИДЕТЬ, КАК Я ЭТО СДЕЛАЛ?",
+              "headline": "Напишите SDR.",
+              "body": "Пришлю пошаговый разбор этого кейса в личные сообщения. Я перевожу ИИ из чертежей в продакшн, с измеренными результатами.",
+              "button": "Напишите SDR · vssolutions.io"
+            }
+          ],
+          "legenda": "Mistral только что выпустила две открытые модели: Mistral 5 Nano и Flash. По словам Mistral, Flash не уступает последним моделям DeepSeek, GLM и Qwen при меньшем размере (422 млрд параметров, 24 млрд активных). Nano имеет 95 млрд (7 млрд активных) и работает на одном GPU NVIDIA Hopper. Предварительная цена Nano составляет $0,30 за миллион выходных токенов.\n\nНовость интересная. Но в компаниях я вижу знакомую картину: запуск попадает в тренды, и кто-то сразу хочет сменить модель. Никто не прогоняет реальные диалоги. Никто не сравнивает стоимость решённой задачи.\n\nЯ уже построил систему, где это важно. Это ИИ-продавец в WhatsApp для строительного магазина на юге Бразилии. ИИ никогда не видит каталог. Простой поиск отвечает за миллисекунды и передаёт модели 8 результатов. Весь процесс состоит из 9 узлов. 65 из 65 реальных вопросов клиентов нашли нужный товар.\n\nВ такой системе маленькая дешёвая открытая модель — именно то, что я бы проверил. Не внедрил, а проверил: на реальных диалогах, измеряя долю решённых обращений и стоимость одной задачи.\n\nИзмеряйте, а не предполагайте.\n\nНапишите SDR, и я пришлю в личные сообщения, как я это сделал.\n\nИсточники: mistral.ai, techcrunch.com\n\n#AI #OpenSource #Mistral #LLM #AIAgents #WhatsApp"
+        }
+      }
+    },
     {
       "slug": "2026-12-17-radiology-ai-benchmark-vs-real-reports",
       "data": "2026-12-17",
