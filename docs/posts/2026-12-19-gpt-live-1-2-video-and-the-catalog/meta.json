@@ -1,0 +1,39 @@
+{
+  "slug": "2026-12-19-gpt-live-1-2-video-and-the-catalog",
+  "slides": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png",
+    "7.png"
+  ],
+  "slides_jpg": [
+    "1.jpg",
+    "2.jpg",
+    "3.jpg",
+    "4.jpg",
+    "5.jpg",
+    "6.jpg",
+    "7.jpg"
+  ],
+  "story": "story.png",
+  "story_jpg": "story.jpg",
+  "caption": "OpenAI announced GPT-Live-1.2 today. It is a voice model that listens, speaks and sees at the same time, through the phone camera or a shared screen. Developers can already use it in the API.\n\nIt makes for a strong demo. In practice, I think the model is not where companies get stuck. The hard part is making the agent answer from the company's own data and rules.\n\nThat is what I built for a building materials store in southern Brazil: an AI sales rep on WhatsApp. The ERP has 13,312 products and 136 different ways of writing the unit of measure. Customers use counter slang, so I mapped 245 synonyms. The AI never sees the catalog. A simple search answers in milliseconds and hands 8 results to the model. The rules are fixed: no made-up specs, never reveals stock, never gives discounts. In the test, 65 out of 65 real customer questions found the right product.\n\nA voice and video agent is the next channel for this kind of system. The work underneath stays the same. Measure instead of assuming.\n\nComment SDR and I'll DM you how I did it.\n\nSources: openai.com, techcrunch.com\n\n#AI #AIAgents #Automation #WhatsApp #OpenAI #Sales",
+  "first_comment": "Sources: https://openai.com/index/introducing-gpt-live-1-2/ · https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/\n\nvssolutions.io",
+  "en": {
+    "slides_jpg": [
+      "1.jpg",
+      "2.jpg",
+      "3.jpg",
+      "4.jpg",
+      "5.jpg",
+      "6.jpg",
+      "7.jpg"
+    ],
+    "pdf": "carousel-en.pdf",
+    "title": "AI can now see and talk live. Does it know your catalog?",
+    "caption": "OpenAI announced GPT-Live-1.2 today. It is a voice model that listens, speaks and sees at the same time, through the phone camera or a shared screen. Developers can already use it in the API.\n\nIt makes for a strong demo. In practice, I think the model is not where companies get stuck. The hard part is making the agent answer from the company's own data and rules.\n\nThat is what I built for a building materials store in southern Brazil: an AI sales rep on WhatsApp. The ERP has 13,312 products and 136 different ways of writing the unit of measure. Customers use counter slang, so I mapped 245 synonyms. The AI never sees the catalog. A simple search answers in milliseconds and hands 8 results to the model. The rules are fixed: no made-up specs, never reveals stock, never gives discounts. In the test, 65 out of 65 real customer questions found the right product.\n\nA voice and video agent is the next channel for this kind of system. The work underneath stays the same. Measure instead of assuming.\n\nComment SDR and I'll DM you how I did it.\n\nSources: openai.com, techcrunch.com\n\n#AI #AIAgents #Automation #WhatsApp #OpenAI #Sales"
+  }
+}

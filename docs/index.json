@@ -1,6 +1,150 @@
 {
-  "atualizado_em": "2026-12-18T09:32:27.762062Z",
+  "atualizado_em": "2026-12-19T09:32:16.050123Z",
   "posts": [
+    {
+      "slug": "2026-12-19-gpt-live-1-2-video-and-the-catalog",
+      "data": "2026-12-19",
+      "titulo": "AI can now see and talk live. Does it know your catalog?",
+      "subtitulo": "The demo is easy. Answering from your own data is the hard part.",
+      "tema": "OpenAI GPT-Live-1.2 adds full-duplex video: real-time AI that sees and talks",
+      "tipo": "ponte",
+      "case_id": "sdr",
+      "palavra": "SDR",
+      "valor": "Measure instead of assuming.",
+      "fontes": [
+        "https://openai.com/index/introducing-gpt-live-1-2/",
+        "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+      ],
+      "slides": [
+        {
+          "type": "hook",
+          "eyebrow": "AI ON THE RISE · GPT-LIVE-1.2",
+          "headline": "AI can now see and talk live. Does it know your catalog?",
+          "sub": "The demo is easy. Answering from your own data is the hard part."
+        },
+        {
+          "type": "text",
+          "eyebrow": "WHAT HAPPENED",
+          "headline": "OpenAI added full-duplex video to its voice model",
+          "body": "OpenAI announced GPT-Live-1.2. The model listens, speaks and sees at the same time, through the phone camera or a shared screen. It is also available to developers in the API, so companies can build audio-visual agents."
+        },
+        {
+          "type": "stat",
+          "eyebrow": "THE NUMBER",
+          "stat": "79/80",
+          "label": "spoken requests delegated to HubSpot's CRM agent",
+          "sub": "HubSpot's own test of GPT-Live-1.2, as quoted by OpenAI."
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "THE REAL PROBLEM IN COMPANIES",
+          "headline": "What I see in companies: the model is rarely the bottleneck",
+          "items": [
+            "The product data is messy: customers describe items one way, the ERP another",
+            "Nobody defines what the agent may say about stock, specs or discounts",
+            "The agent ships, but nobody checks if it actually closes sales"
+          ]
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "I'VE ALREADY SOLVED THIS",
+          "headline": "A building materials store in southern Brazil: an AI sales rep on WhatsApp",
+          "items": [
+            "13,312 products in the ERP, 136 ways of writing the unit of measure, 245 slang synonyms mapped",
+            "The AI never sees the catalog: a search answers in milliseconds and hands 8 results to the model",
+            "9 nodes, no made-up specs, never reveals stock, no discounts: 65 out of 65 real questions found the right product"
+          ],
+          "highlight_last": true
+        },
+        {
+          "type": "text",
+          "eyebrow": "MY TAKE",
+          "headline": "Measure instead of assuming.",
+          "body": "Seeing and hearing in real time makes a great demo. But a business only gets value if the agent answers from its own catalog and policies, and if you measure whether it closes the sale. Voice and video are a new channel. The grounding work stays the same."
+        },
+        {
+          "type": "cta",
+          "eyebrow": "WANT TO SEE HOW I DID IT?",
+          "headline": "Comment SDR.",
+          "body": "I'll send you the step-by-step of this case by DM. I take AI off the drawing board and put it into production, with measured results.",
+          "button": "Comment SDR · vssolutions.io"
+        }
+      ],
+      "legenda": "OpenAI announced GPT-Live-1.2 today. It is a voice model that listens, speaks and sees at the same time, through the phone camera or a shared screen. Developers can already use it in the API.\n\nIt makes for a strong demo. In practice, I think the model is not where companies get stuck. The hard part is making the agent answer from the company's own data and rules.\n\nThat is what I built for a building materials store in southern Brazil: an AI sales rep on WhatsApp. The ERP has 13,312 products and 136 different ways of writing the unit of measure. Customers use counter slang, so I mapped 245 synonyms. The AI never sees the catalog. A simple search answers in milliseconds and hands 8 results to the model. The rules are fixed: no made-up specs, never reveals stock, never gives discounts. In the test, 65 out of 65 real customer questions found the right product.\n\nA voice and video agent is the next channel for this kind of system. The work underneath stays the same. Measure instead of assuming.\n\nComment SDR and I'll DM you how I did it.\n\nSources: openai.com, techcrunch.com\n\n#AI #AIAgents #Automation #WhatsApp #OpenAI #Sales",
+      "imagens": [
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-19-gpt-live-1-2-video-and-the-catalog/1.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-19-gpt-live-1-2-video-and-the-catalog/2.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-19-gpt-live-1-2-video-and-the-catalog/3.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-19-gpt-live-1-2-video-and-the-catalog/4.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-19-gpt-live-1-2-video-and-the-catalog/5.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-19-gpt-live-1-2-video-and-the-catalog/6.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-19-gpt-live-1-2-video-and-the-catalog/7.jpg"
+      ],
+      "capa": "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-19-gpt-live-1-2-video-and-the-catalog/1.jpg",
+      "gerado_em": "2026-12-19T09:30:59.499Z",
+      "traducoes": {
+        "en": {
+          "titulo": "AI can now see and talk live. Does it know your catalog?",
+          "subtitulo": "The demo is easy. Answering from your own data is the hard part.",
+          "slides": [
+            {
+              "type": "hook",
+              "eyebrow": "AI ON THE RISE · GPT-LIVE-1.2",
+              "headline": "AI can now see and talk live. Does it know your catalog?",
+              "sub": "The demo is easy. Answering from your own data is the hard part."
+            },
+            {
+              "type": "text",
+              "eyebrow": "WHAT HAPPENED",
+              "headline": "OpenAI added full-duplex video to its voice model",
+              "body": "OpenAI announced GPT-Live-1.2. The model listens, speaks and sees at the same time, through the phone camera or a shared screen. It is also available to developers in the API, so companies can build audio-visual agents."
+            },
+            {
+              "type": "stat",
+              "eyebrow": "THE NUMBER",
+              "stat": "79/80",
+              "label": "spoken requests delegated to HubSpot's CRM agent",
+              "sub": "HubSpot's own test of GPT-Live-1.2, as quoted by OpenAI."
+            },
+            {
+              "type": "bullets",
+              "eyebrow": "THE REAL PROBLEM IN COMPANIES",
+              "headline": "What I see in companies: the model is rarely the bottleneck",
+              "items": [
+                "The product data is messy: customers describe items one way, the ERP another",
+                "Nobody defines what the agent may say about stock, specs or discounts",
+                "The agent ships, but nobody checks if it actually closes sales"
+              ]
+            },
+            {
+              "type": "bullets",
+              "eyebrow": "I'VE ALREADY SOLVED THIS",
+              "headline": "A building materials store in southern Brazil: an AI sales rep on WhatsApp",
+              "items": [
+                "13,312 products in the ERP, 136 ways of writing the unit of measure, 245 slang synonyms mapped",
+                "The AI never sees the catalog: a search answers in milliseconds and hands 8 results to the model",
+                "9 nodes, no made-up specs, never reveals stock, no discounts: 65 out of 65 real questions found the right product"
+              ],
+              "highlight_last": true
+            },
+            {
+              "type": "text",
+              "eyebrow": "MY TAKE",
+              "headline": "Measure instead of assuming.",
+              "body": "Seeing and hearing in real time makes a great demo. But a business only gets value if the agent answers from its own catalog and policies, and if you measure whether it closes the sale. Voice and video are a new channel. The grounding work stays the same."
+            },
+            {
+              "type": "cta",
+              "eyebrow": "WANT TO SEE HOW I DID IT?",
+              "headline": "Comment SDR.",
+              "body": "I'll send you the step-by-step of this case by DM. I take AI off the drawing board and put it into production, with measured results.",
+              "button": "Comment SDR · vssolutions.io"
+            }
+          ],
+          "legenda": "OpenAI announced GPT-Live-1.2 today. It is a voice model that listens, speaks and sees at the same time, through the phone camera or a shared screen. Developers can already use it in the API.\n\nIt makes for a strong demo. In practice, I think the model is not where companies get stuck. The hard part is making the agent answer from the company's own data and rules.\n\nThat is what I built for a building materials store in southern Brazil: an AI sales rep on WhatsApp. The ERP has 13,312 products and 136 different ways of writing the unit of measure. Customers use counter slang, so I mapped 245 synonyms. The AI never sees the catalog. A simple search answers in milliseconds and hands 8 results to the model. The rules are fixed: no made-up specs, never reveals stock, never gives discounts. In the test, 65 out of 65 real customer questions found the right product.\n\nA voice and video agent is the next channel for this kind of system. The work underneath stays the same. Measure instead of assuming.\n\nComment SDR and I'll DM you how I did it.\n\nSources: openai.com, techcrunch.com\n\n#AI #AIAgents #Automation #WhatsApp #OpenAI #Sales"
+        }
+      }
+    },
     {
       "slug": "2026-12-18-mistral-5-test-before-you-switch",
       "data": "2026-12-18",
