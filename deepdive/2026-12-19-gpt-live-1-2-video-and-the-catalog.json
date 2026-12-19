@@ -1,0 +1,112 @@
+{
+  "slug": "2026-12-19-gpt-live-1-2-video-and-the-catalog",
+  "topic": "GPT-LIVE COSTS",
+  "keyword": "SDR",
+  "hook": {
+    "claim": "\"Sees and talks live.\"",
+    "line": "Now the numbers around it.",
+    "say": "This morning I covered GPT-Live-1.2, which now sees and talks live, and HubSpot's 79 of 80 delegated requests. I went back in to check the numbers around it."
+  },
+  "findings": [
+    {
+      "label": "COST",
+      "big": "$0.07",
+      "headline": "OpenAI lists live video at $0.07 per minute in the API",
+      "detail": "We could not find this price on the cited page at check time.",
+      "bars": [],
+      "source": 1,
+      "evidence": "For gpt-live-1.2, the $0.07 per minute video rate includes $0.05 for audio and $0.02 for video.",
+      "say": "First, OpenAI's API pricing page is the source of the seven cents a minute video price, but we could not confirm that number on their page.",
+      "status": "unconfirmed"
+    },
+    {
+      "label": "BACKGROUND SPE",
+      "big": "94%",
+      "headline": "Ignores side talk, up from 60% on version 1.1",
+      "detail": "Full-Duplex-Bench 1.5. Gemini Live Duplex 1 scored 81% in OpenAI's testing.",
+      "bars": [
+        {
+          "label": "GPT-Live-1.2, % on side talk",
+          "value": 94,
+          "display": "94%",
+          "kind": "accent"
+        },
+        {
+          "label": "Gemini Live Duplex 1, % on side talk",
+          "value": 81,
+          "display": "81%",
+          "kind": "solid"
+        },
+        {
+          "label": "GPT-Live-1.1, % on side talk",
+          "value": 60,
+          "display": "60%",
+          "kind": "solid"
+        }
+      ],
+      "source": 3,
+      "evidence": "On Full-Duplex-Bench 1.5, GPT-Live-1.2 scored 94% on side conversations and background speech, up from 60% for GPT-Live-1.1.",
+      "say": "Second, on background speech it scores 94%, up from 60%, and ahead of Gemini at 81%, though that is OpenAI's own test.",
+      "status": "confirmed"
+    },
+    {
+      "label": "VIDEO",
+      "big": "52.3",
+      "headline": "ProactiveVideoQA score vs 37.7 for Gemini Duplex",
+      "detail": "Gemini 4 Live scored 49.8. Scores come from OpenAI's own evaluations.",
+      "bars": [
+        {
+          "label": "GPT-Live-1.2, ProactiveVideoQA score",
+          "value": 52.3,
+          "display": "52.3",
+          "kind": "accent"
+        },
+        {
+          "label": "Gemini 4 Live, ProactiveVideoQA score",
+          "value": 49.8,
+          "display": "49.8",
+          "kind": "solid"
+        },
+        {
+          "label": "Gemini Live Duplex 1, ProactiveVideoQA score",
+          "value": 37.7,
+          "display": "37.7",
+          "kind": "solid"
+        }
+      ],
+      "source": 3,
+      "evidence": "On ProactiveVideoQA, it scored 52.3 against 37.7 for Gemini Live Duplex 1 and 49.8 for Gemini 4 Live.",
+      "say": "Third, on a video benchmark it scores 52.3 against 37.7 for Gemini Live Duplex 1. Again, OpenAI ran the tests.",
+      "status": "confirmed"
+    }
+  ],
+  "take": {
+    "headline": "Cheap minutes are the easy part.",
+    "say": "Cheap minutes are the easy part. Test it on your own data. Do you use it, and what do you pay? Comment CHECK and tell me."
+  },
+  "sources": [
+    {
+      "n": 1,
+      "title": "OpenAI Developers, API Pricing",
+      "url": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "n": 2,
+      "title": "The New Stack, OpenAI's new voice agent can hear you say 'stop'",
+      "url": "https://thenewstack.io/openai-gpt-live-video/"
+    },
+    {
+      "n": 3,
+      "title": "Pulse 2, OpenAI Launches GPT-Live-1.2 With Full-Duplex Video",
+      "url": "https://pulse2.com/openai-launches-gpt-live-1-2-with-full-duplex-video-for-chatgpt-voice-and-developer-api/"
+    }
+  ],
+  "caption": "This morning I covered GPT-Live-1.2, OpenAI's voice model that now sees and talks at the same time. The demo is easy. Answering from your own catalog is the hard part.\n\nI went back in for three more numbers. One is NOT CONFIRMED: OpenAI Developers, API Pricing is cited for video at $0.07 a minute in the API, but I could not find that price on the page at check time. It scores 94% on background speech, up from 60%. It scores 52.3 on ProactiveVideoQA against 37.7 for Gemini Live Duplex 1. Most benchmark scores are from OpenAI's own tests.\n\nMy take: cheap minutes and good benchmarks are the easy part. Measure it on your own data before you trust it.\n\nComment CHECK and I will DM you what I find.\n\nSources in the first comment.",
+  "first_comment": "Sources:\n[1] OpenAI Developers, API Pricing — https://developers.openai.com/api/docs/pricing (claim not confirmed on this page at check time)\n[2] The New Stack, OpenAI's new voice agent can hear you say 'stop' — https://thenewstack.io/openai-gpt-live-video/\n[3] Pulse 2, OpenAI Launches GPT-Live-1.2 With Full-Duplex Video — https://pulse2.com/openai-launches-gpt-live-1-2-with-full-duplex-video-for-chatgpt-voice-and-developer-api/\n\nvssolutions.io",
+  "gerado_em": "2026-12-19T13:00:35.311Z",
+  "cta": {
+    "keyword": "CHECK",
+    "line": "I'll DM you what I find"
+  },
+  "check_dm": "Thanks for your comment! The claim I could not confirm is the video price of $0.07 a minute for GPT-Live-1.2 in the API. It comes from the page titled OpenAI Developers, API Pricing, and I could not find that price there at check time. What do you see or pay in practice? I will reply here as soon as I confirm it."
+}
