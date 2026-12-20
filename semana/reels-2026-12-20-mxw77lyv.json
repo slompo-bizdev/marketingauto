@@ -1,0 +1,16 @@
+{
+  "slug": "reels-2026-12-20-mxw77lyv",
+  "video": "semana/reels-2026-12-20-mxw77lyv-raw.mp4",
+  "titulo": "The week in AI",
+  "gancho": "Trusting AI demos instead of real results",
+  "roteiro": "This week exposed a problem: companies trust AI because of demos and benchmarks.\nThe fix: measure it on your real workflow, limit what it can touch, and keep humans on high-risk steps.\nGo deeper on my blog: vssolutions.io.",
+  "posts": [
+    "2026-12-15-skydive-e-agentes-que-operam-o-mac",
+    "2026-12-17-radiology-ai-benchmark-vs-real-reports",
+    "2026-12-18-mistral-5-test-before-you-switch",
+    "2026-12-19-gpt-live-1-2-video-and-the-catalog",
+    "2026-12-20-vendor-policy-risk-in-your-ai-stack"
+  ],
+  "legenda": "This week showed companies the cost of trusting AI demos over real-world measurement. The fix: test on your own end-to-end workflow, set clear limits on what agents can touch, keep humans on high-risk steps, and keep a fallback model ready.\n\nThis week's news:\n→ OpenAI's Skydive lets ChatGPT operate your Mac\n→ AI fails 81-93% of full CT reports\n→ Mistral 5 Nano and Flash challenge on cost\n→ Opus 5.5 refuses 'biology-adjacent' code\n\nFull analysis on the blog: vssolutions.io\n\n#AI #AIStrategy #AIAgents #Business #Automation #VSSolutions",
+  "abertura": "aberturas/escritorio-noite-01.mp4"
+}
