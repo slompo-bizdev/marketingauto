@@ -1,0 +1,39 @@
+{
+  "slug": "2026-12-20-vendor-policy-risk-in-your-ai-stack",
+  "slides": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png",
+    "7.png"
+  ],
+  "slides_jpg": [
+    "1.jpg",
+    "2.jpg",
+    "3.jpg",
+    "4.jpg",
+    "5.jpg",
+    "6.jpg",
+    "7.jpg"
+  ],
+  "story": "story.png",
+  "story_jpg": "story.jpg",
+  "caption": "A researcher posted on Hacker News that Opus 5.5 refuses to touch his biology-adjacent code. The thread has 1,452 points and 460 comments. He says his work is routine analysis of healthy donor data. The safeguard flagged it anyway.\n\nI won't judge the vendor's reasons. That's not the point. The point is operational: a provider's safety policy can stop your work without any change on your side.\n\nWhat I see in companies is the same pattern. Everything is wired to one model. Nobody monitors refusals. There is no tested fallback. When a block hits, delivery stalls and nobody knows why.\n\nThe AskMoses.AI development team is 100% agentic. Every dev works with Claude Code. Another Claude reviews the pull request. The human decides on business grounds. Deploys run on Vercel with 1-click rollback and daily backups.\n\nMy rule: measure instead of assuming. Before you commit a pipeline to one provider, you need portability, refusal monitoring and a fallback model.\n\nComment CLAUDE and I'll DM you how I did it.\n\nSources: news.ycombinator.com, techcrunch.com\n\n#AI #AIEngineering #LLM #VendorRisk #AIinProduction",
+  "first_comment": "Sources: https://news.ycombinator.com/item?id=50968353 · https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/\n\nvssolutions.io",
+  "en": {
+    "slides_jpg": [
+      "1.jpg",
+      "2.jpg",
+      "3.jpg",
+      "4.jpg",
+      "5.jpg",
+      "6.jpg",
+      "7.jpg"
+    ],
+    "pdf": "carousel-en.pdf",
+    "title": "Your AI vendor can block your work overnight",
+    "caption": "A researcher posted on Hacker News that Opus 5.5 refuses to touch his biology-adjacent code. The thread has 1,452 points and 460 comments. He says his work is routine analysis of healthy donor data. The safeguard flagged it anyway.\n\nI won't judge the vendor's reasons. That's not the point. The point is operational: a provider's safety policy can stop your work without any change on your side.\n\nWhat I see in companies is the same pattern. Everything is wired to one model. Nobody monitors refusals. There is no tested fallback. When a block hits, delivery stalls and nobody knows why.\n\nThe AskMoses.AI development team is 100% agentic. Every dev works with Claude Code. Another Claude reviews the pull request. The human decides on business grounds. Deploys run on Vercel with 1-click rollback and daily backups.\n\nMy rule: measure instead of assuming. Before you commit a pipeline to one provider, you need portability, refusal monitoring and a fallback model.\n\nComment CLAUDE and I'll DM you how I did it.\n\nSources: news.ycombinator.com, techcrunch.com\n\n#AI #AIEngineering #LLM #VendorRisk #AIinProduction"
+  }
+}
