@@ -1,0 +1,205 @@
+{
+  "slug": "2026-12-20-vendor-policy-risk-in-your-ai-stack",
+  "lang": "en",
+  "palette": [
+    "red",
+    "black"
+  ],
+  "accent": "red",
+  "footer": "Victor Slompo · vssolutions.io",
+  "footer_last": "Victor Slompo · Florianópolis, Brazil · GMT-3",
+  "story_eyebrow": "QUESTION OF THE DAY",
+  "story_pergunta": "If your AI vendor blocked your use case tomorrow, what's your plan B?",
+  "slides": [
+    {
+      "type": "hook",
+      "eyebrow": "AI ON THE RISE · VENDOR POLICY RISK",
+      "headline": "Your AI vendor can block your work overnight",
+      "sub": "A postdoc's code was flagged and refused. Nothing in the code changed."
+    },
+    {
+      "type": "text",
+      "eyebrow": "WHAT HAPPENED",
+      "headline": "Opus 5.5 started refusing biology-adjacent code",
+      "body": "A biomedical researcher posted on Hacker News that Opus 5.5 flagged his sessions under a [bio] safeguard. He says he analyzes data from healthy donors. He writes that another model still worked, \"for now.\""
+    },
+    {
+      "type": "stat",
+      "eyebrow": "THE NUMBER",
+      "stat": "1,452",
+      "label": "points on the Hacker News thread about the refusals",
+      "sub": "It has 460 comments. Related Anthropic restriction stories are circulating too."
+    },
+    {
+      "type": "bullets",
+      "eyebrow": "THE REAL PROBLEM IN COMPANIES",
+      "headline": "What I see in companies: one vendor, no plan B",
+      "items": [
+        "The whole pipeline is wired to one model and one provider's policy",
+        "Nobody tracks refusals, so a block looks like a slow week",
+        "No fallback model is tested before the day it's needed"
+      ]
+    },
+    {
+      "type": "bullets",
+      "eyebrow": "I'VE ALREADY SOLVED THIS",
+      "headline": "The AskMoses.AI development team runs 100% agentic",
+      "items": [
+        "Every dev works with Claude Code on the project",
+        "Another Claude reviews the pull request",
+        "The human decides on business grounds, not technical ones",
+        "Deploys on Vercel with 1-click rollback and daily backups"
+      ],
+      "highlight_last": true
+    },
+    {
+      "type": "text",
+      "eyebrow": "MY TAKE",
+      "headline": "Measure instead of assuming.",
+      "body": "Don't assume your model will keep doing what it did last month. Log refusals. Test a second model on real tasks. Keep the stack portable. This thread shows policy can change without any change in your code."
+    },
+    {
+      "type": "cta",
+      "eyebrow": "WANT TO SEE HOW I DID IT?",
+      "headline": "Comment CLAUDE.",
+      "body": "I'll send you the step-by-step of this case by DM. I take AI off the drawing board and put it into production, with measured results.",
+      "button": "Comment CLAUDE · vssolutions.io"
+    }
+  ],
+  "caption": "A researcher posted on Hacker News that Opus 5.5 refuses to touch his biology-adjacent code. The thread has 1,452 points and 460 comments. He says his work is routine analysis of healthy donor data. The safeguard flagged it anyway.\n\nI won't judge the vendor's reasons. That's not the point. The point is operational: a provider's safety policy can stop your work without any change on your side.\n\nWhat I see in companies is the same pattern. Everything is wired to one model. Nobody monitors refusals. There is no tested fallback. When a block hits, delivery stalls and nobody knows why.\n\nThe AskMoses.AI development team is 100% agentic. Every dev works with Claude Code. Another Claude reviews the pull request. The human decides on business grounds. Deploys run on Vercel with 1-click rollback and daily backups.\n\nMy rule: measure instead of assuming. Before you commit a pipeline to one provider, you need portability, refusal monitoring and a fallback model.\n\nComment CLAUDE and I'll DM you how I did it.\n\nSources: news.ycombinator.com, techcrunch.com\n\n#AI #AIEngineering #LLM #VendorRisk #AIinProduction",
+  "first_comment": "Sources: https://news.ycombinator.com/item?id=50968353 · https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/\n\nvssolutions.io",
+  "meta": {
+    "tema": "Opus 5.5 refuses 'biology-adjacent' code: the vendor-policy risk in your AI stack",
+    "tipo": "ponte",
+    "case_id": "agentic",
+    "palavra": "CLAUDE",
+    "valor": "Measure instead of assuming.",
+    "angulo": "If a single vendor's safety policy can block your production work overnight, you need model portability, refusal monitoring and a fallback model before you commit your pipeline to one provider.",
+    "fontes": [
+      "https://news.ycombinator.com/item?id=50968353",
+      "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+    ],
+    "roteiro_reels": "[0-3s] Your AI vendor can block your work overnight, and your code didn't change.\n[3-20s] A researcher says Opus 5.5 refused his biology-adjacent code. The thread has 1,452 points. In companies, I see one model, no refusal monitoring and no fallback. When a block hits, delivery just stalls.\n[20-30s] Measure instead of assuming. Build for portability before you commit. Comment CLAUDE and I'll send you how I did it.",
+    "gerado_em": "2026-12-20T09:30:56.290Z"
+  },
+  "traducoes": {
+    "en": {
+      "slides": [
+        {
+          "type": "hook",
+          "eyebrow": "AI ON THE RISE · VENDOR POLICY RISK",
+          "headline": "Your AI vendor can block your work overnight",
+          "sub": "A postdoc's code was flagged and refused. Nothing in the code changed."
+        },
+        {
+          "type": "text",
+          "eyebrow": "WHAT HAPPENED",
+          "headline": "Opus 5.5 started refusing biology-adjacent code",
+          "body": "A biomedical researcher posted on Hacker News that Opus 5.5 flagged his sessions under a [bio] safeguard. He says he analyzes data from healthy donors. He writes that another model still worked, \"for now.\""
+        },
+        {
+          "type": "stat",
+          "eyebrow": "THE NUMBER",
+          "stat": "1,452",
+          "label": "points on the Hacker News thread about the refusals",
+          "sub": "It has 460 comments. Related Anthropic restriction stories are circulating too."
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "THE REAL PROBLEM IN COMPANIES",
+          "headline": "What I see in companies: one vendor, no plan B",
+          "items": [
+            "The whole pipeline is wired to one model and one provider's policy",
+            "Nobody tracks refusals, so a block looks like a slow week",
+            "No fallback model is tested before the day it's needed"
+          ]
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "I'VE ALREADY SOLVED THIS",
+          "headline": "The AskMoses.AI development team runs 100% agentic",
+          "items": [
+            "Every dev works with Claude Code on the project",
+            "Another Claude reviews the pull request",
+            "The human decides on business grounds, not technical ones",
+            "Deploys on Vercel with 1-click rollback and daily backups"
+          ],
+          "highlight_last": true
+        },
+        {
+          "type": "text",
+          "eyebrow": "MY TAKE",
+          "headline": "Measure instead of assuming.",
+          "body": "Don't assume your model will keep doing what it did last month. Log refusals. Test a second model on real tasks. Keep the stack portable. This thread shows policy can change without any change in your code."
+        },
+        {
+          "type": "cta",
+          "eyebrow": "WANT TO SEE HOW I DID IT?",
+          "headline": "Comment CLAUDE.",
+          "body": "I'll send you the step-by-step of this case by DM. I take AI off the drawing board and put it into production, with measured results.",
+          "button": "Comment CLAUDE · vssolutions.io"
+        }
+      ],
+      "caption": "A researcher posted on Hacker News that Opus 5.5 refuses to touch his biology-adjacent code. The thread has 1,452 points and 460 comments. He says his work is routine analysis of healthy donor data. The safeguard flagged it anyway.\n\nI won't judge the vendor's reasons. That's not the point. The point is operational: a provider's safety policy can stop your work without any change on your side.\n\nWhat I see in companies is the same pattern. Everything is wired to one model. Nobody monitors refusals. There is no tested fallback. When a block hits, delivery stalls and nobody knows why.\n\nThe AskMoses.AI development team is 100% agentic. Every dev works with Claude Code. Another Claude reviews the pull request. The human decides on business grounds. Deploys run on Vercel with 1-click rollback and daily backups.\n\nMy rule: measure instead of assuming. Before you commit a pipeline to one provider, you need portability, refusal monitoring and a fallback model.\n\nComment CLAUDE and I'll DM you how I did it.\n\nSources: news.ycombinator.com, techcrunch.com\n\n#AI #AIEngineering #LLM #VendorRisk #AIinProduction"
+    },
+    "ru": {
+      "slides": [
+        {
+          "type": "hook",
+          "eyebrow": "ИИ НА ПОДЪЁМЕ · РИСК ПОЛИТИКИ ПОСТАВЩИКА",
+          "headline": "Ваш ИИ-поставщик может заблокировать вашу работу за одну ночь",
+          "sub": "Код постдока пометили и отказались его обрабатывать. В коде ничего не менялось."
+        },
+        {
+          "type": "text",
+          "eyebrow": "ЧТО ПРОИЗОШЛО",
+          "headline": "Opus 5.5 начал отказывать в коде, близком к биологии",
+          "body": "Биомедицинский исследователь написал на Hacker News, что Opus 5.5 пометил его сессии как [bio]-защиту. По его словам, он анализирует данные здоровых доноров. Он пишет, что другая модель всё ещё работала, «пока что»."
+        },
+        {
+          "type": "stat",
+          "eyebrow": "ЦИФРА",
+          "stat": "1 452",
+          "label": "балла в ветке Hacker News об отказах",
+          "sub": "В ней 460 комментариев. Также ходят истории о других ограничениях Anthropic."
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "НАСТОЯЩАЯ ПРОБЛЕМА В КОМПАНИЯХ",
+          "headline": "Что я вижу в компаниях: один поставщик, нет плана Б",
+          "items": [
+            "Весь конвейер завязан на одну модель и политику одного провайдера",
+            "Никто не отслеживает отказы, поэтому блокировка выглядит как «медленная неделя»",
+            "Ни одна резервная модель не проверена до того дня, когда она понадобится"
+          ]
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "Я УЖЕ ЭТО РЕШИЛ",
+          "headline": "Команда разработки AskMoses.AI работает на 100% агентно",
+          "items": [
+            "Каждый разработчик работает с Claude Code над проектом",
+            "Ещё один Claude проверяет pull request",
+            "Решение принимает человек, исходя из бизнес-логики, а не технической",
+            "Деплой на Vercel с откатом в один клик и ежедневными бэкапами"
+          ],
+          "highlight_last": true
+        },
+        {
+          "type": "text",
+          "eyebrow": "МОЁ МНЕНИЕ",
+          "headline": "Измеряйте, а не предполагайте.",
+          "body": "Не предполагайте, что ваша модель будет делать то же, что и в прошлом месяце. Логируйте отказы. Проверяйте вторую модель на реальных задачах. Держите стек переносимым. Эта ветка показывает: политика может измениться без единого изменения в вашем коде."
+        },
+        {
+          "type": "cta",
+          "eyebrow": "ХОТИТЕ УВИДЕТЬ, КАК Я ЭТО СДЕЛАЛ?",
+          "headline": "Напишите CLAUDE в комментариях.",
+          "body": "Пришлю вам пошаговый разбор этого случая в личные сообщения. Я перевожу ИИ из стадии идей в продакшн, с измеримыми результатами.",
+          "button": "Напишите CLAUDE · vssolutions.io"
+        }
+      ],
+      "caption": "Исследователь написал на Hacker News, что Opus 5.5 отказывается работать с его кодом, близким к биологии. В ветке 1 452 балла и 460 комментариев. Он говорит, что его работа — рутинный анализ данных здоровых доноров. Защита всё равно сработала.\n\nНе буду судить о причинах поставщика. Дело не в этом. Дело в операционной стороне: политика безопасности провайдера может остановить вашу работу без каких-либо изменений с вашей стороны.\n\nТо же самое я вижу и в компаниях. Всё завязано на одну модель. Никто не отслеживает отказы. Проверенной замены нет. Когда блокировка случается, поставка встаёт, и никто не понимает почему.\n\nКоманда разработки AskMoses.AI работает на 100% агентно. Каждый разработчик работает с Claude Code. Ещё один Claude проверяет pull request. Решение принимает человек, исходя из бизнес-логики. Деплой идёт на Vercel с откатом в один клик и ежедневными бэкапами.\n\nМоё правило: измеряйте, а не предполагайте. Прежде чем привязывать конвейер к одному провайдеру, нужны переносимость, мониторинг отказов и резервная модель.\n\nНапишите CLAUDE в комментариях, и я пришлю вам в личные сообщения, как я это сделал.\n\nИсточники: news.ycombinator.com, techcrunch.com\n\n#AI #AIEngineering #LLM #VendorRisk #AIinProduction"
+    }
+  }
+}
