@@ -9,7 +9,9 @@ O spec vem do n8n (formulário do Reels da semana):
 {
   "slug": "reels-2026-10-20-abc", "video": "semana/reels-2026-10-20-abc-raw.mp4",
   "roteiro": "texto que o avatar falou, com quebras de linha entre os blocos",
-  "posts": ["2026-10-17-...", "2026-10-20-..."], "legenda": "..."
+  "posts": ["2026-10-17-...", "2026-10-20-..."], "legenda": "...",
+  "abertura": "semana/<slug>-intro.mp4 (opcional: B-roll do Higgsfield, até 8s, vai antes do avatar)",
+  "gancho": "texto do problema por cima da abertura (opcional)"
 }
 Layout 1080x1920: posts (slides já renderizados em docs/posts/<slug>/) em cima, legenda no meio,
 o avatar recortado embaixo. A troca de slide segue o momento em que cada bloco do roteiro é falado
@@ -30,6 +32,7 @@ VID_Y, VID_S = 810, 1080  # avatar: quadrado 1080x1080
 BG = "#111111"
 GREEN = "#00FF88"
 SPEED = float(os.environ.get("REELS_SPEED", "1.125"))
+INTRO_MAX = 8.0  # segundos máximos da abertura cinematográfica
 FONTS = ROOT / "node_modules" / "@fontsource" / "inter" / "files"
 esc = html.escape
 
@@ -120,6 +123,38 @@ def card(eyebrow, title, extra=""):
             f".t{{font-weight:800;font-size:74px;line-height:1.05;margin-top:24px;letter-spacing:-1px}}"
             f".b{{margin-top:44px;display:inline-block;background:{GREEN};color:#111;font-weight:800;font-size:44px;padding:22px 34px}}"
             f"</style></head><body><div class='e'>{esc(eyebrow)}</div><div class='t'>{esc(title)}</div>{extra}</body></html>")
+
+
+def intro_card(eyebrow, title):
+    """Texto por cima da abertura cinematográfica (fundo transparente, degradê embaixo)."""
+    return (f"<!doctype html><html><head><meta charset='utf-8'><style>{fontface()}"
+            f"html,body{{margin:0;width:{W}px;height:{H}px;background:transparent;font-family:I}}"
+            f".g{{position:absolute;left:0;right:0;bottom:0;height:900px;background:linear-gradient(to top,rgba(0,0,0,.85),rgba(0,0,0,0))}}"
+            f".x{{position:absolute;left:80px;right:80px;bottom:260px;color:#F5F3EE}}"
+            f".e{{color:{GREEN};font-weight:800;font-size:34px;letter-spacing:6px}}"
+            f".t{{font-weight:800;font-size:82px;line-height:1.04;margin-top:22px;letter-spacing:-1px}}"
+            f"</style></head><body><div class='g'></div><div class='x'><div class='e'>{esc(eyebrow)}</div>"
+            f"<div class='t'>{esc(title)}</div></div></body></html>")
+
+
+def abertura(browser, sp, tmp):
+    """Abertura cinematográfica (Higgsfield) em tela cheia, com o problema da semana por cima. Sem voz."""
+    rel = sp.get("abertura")
+    if not rel or not (ROOT / rel).exists():
+        return None
+    src = ROOT / rel
+    dur = min(INTRO_MAX, duracao(src))
+    ov = tmp / "intro_txt.png"
+    RL.html_png(browser, intro_card("THIS WEEK'S PROBLEM", sp.get("gancho") or sp.get("titulo") or ""), ov, W, H, transparent=True)
+    out = tmp / "intro.mp4"
+    fc = (f"[0:v]fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1,"
+          f"trim=0:{dur:.3f},setpts=PTS-STARTPTS[b];[1:v]format=rgba,fade=t=in:st=0.6:d=0.6:alpha=1[o];"
+          f"[b][o]overlay=0:0:shortest=1,fade=t=in:st=0:d=0.4,format=yuv420p[v]")
+    RL.run(["ffmpeg", "-y", "-v", "error", "-i", str(src), "-loop", "1", "-t", f"{dur:.3f}", "-i", str(ov),
+            "-f", "lavfi", "-t", f"{dur:.3f}", "-i", "anullsrc=r=44100:cl=stereo",
+            "-filter_complex", fc, "-map", "[v]", "-map", "2:a", "-t", f"{dur:.3f}",
+            "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-r", str(FPS), "-c:a", "aac", "-b:a", "160k", str(out)])
+    return out
 
 
 def slide_png(slug, n, path):
@@ -243,6 +278,10 @@ def build(spec_path, usar_whisper, browser):
             if i == 0:
                 img = tmp / "c0.png"; RL.html_png(browser, card("THE WEEK IN AI · @victorslompo", sp.get("titulo") or "AI in business, in practice"), img, W, TOP_H)
                 cenas.append((img, a, z)); continue
+            if "vssolutions" in " ".join(nb) and "comment" not in nb:
+                img = tmp / f"c{i}.png"
+                RL.html_png(browser, card("GO DEEPER", "Full analysis on my blog", f"<div><span class='b'>vssolutions.io →</span></div>"), img, W, TOP_H)
+                cenas.append((img, a, z)); continue
             if nb[:1] in (["comenta"], ["comment"]) or " ".join(nb).find("comenta projeto") >= 0 or " ".join(nb).find("comment project") >= 0:
                 img = tmp / f"c{i}.png"
                 RL.html_png(browser, card("WANT TO SOLVE THIS?", "Comment PROJECT", f"<div><span class='b'>vssolutions.io →</span></div>"), img, W, TOP_H)
@@ -303,6 +342,14 @@ def build(spec_path, usar_whisper, browser):
         RL.run(["ffmpeg", "-y", "-v", "error", *inputs, "-filter_complex", fc, "-map", "[v]", "-map", "[voz]",
                 "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-r", str(FPS), "-c:a", "aac", "-b:a", "160k", str(corpo)])
 
+        intro = abertura(browser, sp, tmp)
+        if intro:
+            junto = tmp / "junto.mp4"
+            RL.run(["ffmpeg", "-y", "-v", "error", "-i", str(intro), "-i", str(corpo), "-filter_complex",
+                    "[0:a]aresample=44100,aformat=channel_layouts=stereo[a0];[1:a]aresample=44100,aformat=channel_layouts=stereo[a1];"
+                    "[0:v][a0][1:v][a1]concat=n=2:v=1:a=1[v][a]", "-map", "[v]", "-map", "[a]",
+                    "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-r", str(FPS), "-c:a", "aac", "-b:a", "160k", str(junto)])
+            corpo = junto
         final_dur = duracao(corpo)
         musica = tmp / "trilha.wav"
         trilha(musica, final_dur, semente=sum(map(ord, slug)) % 1000)
@@ -315,7 +362,7 @@ def build(spec_path, usar_whisper, browser):
                 "-map", "0:v", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", "24", "-maxrate", "3000k",
                 "-bufsize", "6000k", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", str(mp4)])
         meta = {"slug": slug, "video": f"{slug}.mp4", "duracao": round(duracao(mp4), 2), "velocidade": SPEED,
-                "legenda": sp.get("legenda", ""), "cenas": len(cenas), "legenda_palavra_a_palavra": bool(palavras)}
+                "legenda": sp.get("legenda", ""), "cenas": len(cenas), "legenda_palavra_a_palavra": bool(palavras), "abertura": bool(intro)}
         (OUT / f"{slug}.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2))
         print(f"ok  {slug}: {meta['duracao']}s, {len(cenas)} cenas -> {mp4.relative_to(ROOT)}")
     finally:
