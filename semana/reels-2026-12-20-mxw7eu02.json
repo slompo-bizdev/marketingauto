@@ -1,0 +1,16 @@
+{
+  "slug": "reels-2026-12-20-mxw7eu02",
+  "video": "semana/reels-2026-12-20-mxw7eu02-raw.mp4",
+  "titulo": "The week in AI",
+  "gancho": "Switching AI models because of hype",
+  "roteiro": "Companies are switching AI models because a launch is trending.\nTest it on your own conversations, then measure resolution rate and cost per task.\nGo deeper on my blog, vssolutions.io.",
+  "posts": [
+    "2026-12-15-skydive-e-agentes-que-operam-o-mac",
+    "2026-12-17-radiology-ai-benchmark-vs-real-reports",
+    "2026-12-18-mistral-5-test-before-you-switch",
+    "2026-12-19-gpt-live-1-2-video-and-the-catalog",
+    "2026-12-20-vendor-policy-risk-in-your-ai-stack"
+  ],
+  "legenda": "Companies are adopting AI on launch hype instead of testing it on their own work. Fix it by measuring every model on your real workflow, tracking errors and cost, and keeping a fallback.\n\nThis week:\n→ AI fails 81-93% of full CT reports\n→ Mistral 5 Nano and Flash rival China's on cost\n→ Opus 5.5 refuses 'biology-adjacent' code\n→ OpenAI's Skydive lets ChatGPT operate your Mac\n\nFull analysis on the blog: vssolutions.io\n\n#AI #AIStrategy #AIAgents #LLM #Enterprise",
+  "abertura": "aberturas/escritorio-noite-01.mp4"
+}
