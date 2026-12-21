@@ -1,0 +1,95 @@
+{
+  "slug": "2026-12-21-ey-ai-value-lost-without-redesign",
+  "topic": "EY WORK STUDY",
+  "keyword": "ADOPTION",
+  "hook": {
+    "claim": "\"AI is everywhere.\"",
+    "line": "Now the numbers around it.",
+    "say": "This morning I covered the EY study: AI is everywhere, but value leaks where work was not redesigned. I went back in to check the numbers."
+  },
+  "findings": [
+    {
+      "label": "REDESIGN",
+      "big": "35%",
+      "headline": "Only 35% have seen workflows redesigned around AI",
+      "detail": "Against 95% who use AI at work, in EY's survey of 21,500 employees.",
+      "bars": [
+        {
+          "label": "Employees using AI at work (%)",
+          "value": 95,
+          "display": "95%",
+          "kind": "solid"
+        },
+        {
+          "label": "Saw workflows redesigned (%)",
+          "value": 35,
+          "display": "35%",
+          "kind": "accent"
+        }
+      ],
+      "source": 1,
+      "evidence": "while 95% use AI at work, only 35% have redesigned workflows",
+      "say": "First, 95% of employees use AI at work, but only 35% have seen their workflows redesigned alongside it.",
+      "status": "confirmed"
+    },
+    {
+      "label": "REVIEW COST",
+      "big": "58%",
+      "headline": "58% say checking AI agents takes more effort than the work",
+      "detail": "A share of the 21,500 employees surveyed by EY, as reported by The Factum.",
+      "bars": [],
+      "source": 2,
+      "evidence": "58% of employees said checking the output of AI agents takes more effort than doing the work themselves",
+      "say": "Second, 58% of employees say checking an AI agent's output takes more effort than doing the work themselves.",
+      "status": "confirmed"
+    },
+    {
+      "label": "PROFIT IMPACT",
+      "big": "37%",
+      "headline": "Only 37% report any EBIT impact from AI",
+      "detail": "McKinsey's 2026 survey shows the same gap, flat versus 2025.",
+      "bars": [
+        {
+          "label": "Say AI improved their productivity (%)",
+          "value": 80,
+          "display": "80%",
+          "kind": "solid"
+        },
+        {
+          "label": "Attribute any EBIT impact to AI (%)",
+          "value": 37,
+          "display": "37%",
+          "kind": "accent"
+        }
+      ],
+      "source": 3,
+      "evidence": "80 percent of respondents say AI improved their productivity. Only 37 percent attribute any EBIT impact to it.",
+      "say": "Third, McKinsey's survey shows the same gap: 80% report better personal productivity, but only 37% see any profit impact.",
+      "status": "confirmed"
+    }
+  ],
+  "take": {
+    "headline": "Count the change, not the logins.",
+    "say": "My take: Usage is easy to count. Measure whether the work changed and whether the result moved, not whether people logged in."
+  },
+  "sources": [
+    {
+      "n": 1,
+      "title": "Futurum Group - AI Adoption Is Universal. Value Creation Is Not.",
+      "url": "https://futurumgroup.com/insights/ai-adoption-is-universal-value-creation-is-not/"
+    },
+    {
+      "n": 2,
+      "title": "The Factum - EY survey finds 58% say checking AI-agent output takes more effort",
+      "url": "https://thefactum.ai/articles/a270053e-a212-4ea0-9e59-b66d0a2606fa"
+    },
+    {
+      "n": 3,
+      "title": "The Langford Institute - Employees report AI productivity gains, most companies can't find them in operating profit",
+      "url": "https://www.thelangfordinstitute.org/articles/ai-productivity-gains-operating-profit/"
+    }
+  ],
+  "caption": "This morning I covered the EY study: AI is everywhere, but the value is lost where work was not redesigned.\n\nI went back in for the numbers. Only 35% have seen workflows redesigned, while 95% use AI. 58% say checking AI agents takes more effort than the work itself. And in McKinsey's survey, 80% report personal gains but only 37% see any EBIT impact.\n\nMy take: usage is easy to count. Measure whether the work changed and whether the result moved.\n\nComment ADOPTION and I will send you the details by DM.\n\nSources in the first comment.",
+  "first_comment": "Sources:\n[1] Futurum Group - AI Adoption Is Universal. Value Creation Is Not. — https://futurumgroup.com/insights/ai-adoption-is-universal-value-creation-is-not/\n[2] The Factum - EY survey finds 58% say checking AI-agent output takes more effort — https://thefactum.ai/articles/a270053e-a212-4ea0-9e59-b66d0a2606fa\n[3] The Langford Institute - Employees report AI productivity gains, most companies can't find them in operating profit — https://www.thelangfordinstitute.org/articles/ai-productivity-gains-operating-profit/\n\nvssolutions.io",
+  "gerado_em": "2026-12-21T13:00:25.697Z"
+}
