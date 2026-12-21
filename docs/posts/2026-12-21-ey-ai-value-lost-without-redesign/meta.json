@@ -1,0 +1,39 @@
+{
+  "slug": "2026-12-21-ey-ai-value-lost-without-redesign",
+  "slides": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png",
+    "7.png"
+  ],
+  "slides_jpg": [
+    "1.jpg",
+    "2.jpg",
+    "3.jpg",
+    "4.jpg",
+    "5.jpg",
+    "6.jpg",
+    "7.jpg"
+  ],
+  "story": "story.png",
+  "story_jpg": "story.jpg",
+  "caption": "EY's new study says AI is everywhere, but value is lost where work hasn't been redesigned.\n\nIn practice, this moves the problem. It is less about which model you pick and more about what happens around it: who does what, in which order, and who checks the result.\n\nWhat I see in companies is the same pattern. The tool goes live, the process stays the same, and success is defined as 'launched'. Nobody measures whether people use it.\n\nI learned this building AskMoses.AI, the SaaS I built end to end and run as a contractor. 17 organizations in the US signed up and 6 actually use it. 11 of the 17 never activated, because onboarding required a CRM and a rubric before delivering any value.\n\nThe product works. The workflow around it was the barrier. That is why Script Intelligence exists: it mines the winning calls in the CRM and generates a weekly script with real phrases.\n\nBuying or building AI doesn't create value. Redesigning who does what around it, and measuring the result, does.\n\nComment ADOPTION and I'll DM you how I did it.\n\nSources: ey.com\n\n#AIinProduction #AIAdoption #WorkflowDesign #B2BSaaS #AIStrategy",
+  "first_comment": "Sources: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned\n\nvssolutions.io",
+  "en": {
+    "slides_jpg": [
+      "1.jpg",
+      "2.jpg",
+      "3.jpg",
+      "4.jpg",
+      "5.jpg",
+      "6.jpg",
+      "7.jpg"
+    ],
+    "pdf": "carousel-en.pdf",
+    "title": "AI is everywhere. The value is lost where work didn't change.",
+    "caption": "EY's new study says AI is everywhere, but value is lost where work hasn't been redesigned.\n\nIn practice, this moves the problem. It is less about which model you pick and more about what happens around it: who does what, in which order, and who checks the result.\n\nWhat I see in companies is the same pattern. The tool goes live, the process stays the same, and success is defined as 'launched'. Nobody measures whether people use it.\n\nI learned this building AskMoses.AI, the SaaS I built end to end and run as a contractor. 17 organizations in the US signed up and 6 actually use it. 11 of the 17 never activated, because onboarding required a CRM and a rubric before delivering any value.\n\nThe product works. The workflow around it was the barrier. That is why Script Intelligence exists: it mines the winning calls in the CRM and generates a weekly script with real phrases.\n\nBuying or building AI doesn't create value. Redesigning who does what around it, and measuring the result, does.\n\nComment ADOPTION and I'll DM you how I did it.\n\nSources: ey.com\n\n#AIinProduction #AIAdoption #WorkflowDesign #B2BSaaS #AIStrategy"
+  }
+}

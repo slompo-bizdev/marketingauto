@@ -1,6 +1,155 @@
 {
-  "atualizado_em": "2026-12-20T09:32:04.261287Z",
+  "atualizado_em": "2026-12-21T09:32:42.520076Z",
   "posts": [
+    {
+      "slug": "2026-12-21-ey-ai-value-lost-without-redesign",
+      "data": "2026-12-21",
+      "titulo": "AI is everywhere. The value is lost where work didn't change.",
+      "subtitulo": "EY's new study points at the workflow, not the model.",
+      "tema": "EY study: AI value is lost where work hasn't been redesigned",
+      "tipo": "ponte",
+      "case_id": "adocao",
+      "palavra": "ADOPTION",
+      "valor": "Launching is not the same as being used.",
+      "fontes": [
+        "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned"
+      ],
+      "slides": [
+        {
+          "type": "hook",
+          "eyebrow": "AI ON THE RISE · EY STUDY",
+          "headline": "AI is everywhere. The value is lost where work didn't change.",
+          "sub": "EY's new study points at the workflow, not the model."
+        },
+        {
+          "type": "text",
+          "eyebrow": "WHAT HAPPENED",
+          "headline": "EY says the value leaks where work wasn't redesigned",
+          "body": "EY published a study with a clear message: AI is everywhere, but value is lost where work hasn't been redesigned. In practice, this puts the problem in the workflow around the tool, not in the tool itself."
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "WHAT CHANGES",
+          "headline": "The question moves from the tool to the work",
+          "items": [
+            "Buying or building AI is the easy part. Changing who does what is the hard part.",
+            "Adoption becomes a design problem, not a training problem.",
+            "Without a measured result, nobody knows if the redesign worked."
+          ]
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "THE REAL PROBLEM IN COMPANIES",
+          "headline": "What I see in companies: AI gets added, work stays the same",
+          "items": [
+            "The tool goes live, but the process around it is exactly as it was.",
+            "Nobody owns the new routine: who uses it, when, and who checks the output.",
+            "Success is defined as 'launched', so no one measures if it is used."
+          ]
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "I'VE ALREADY SOLVED THIS",
+          "headline": "AskMoses.AI, the SaaS I built end to end and run as a contractor",
+          "items": [
+            "17 organizations in the US signed up. 6 actually use it.",
+            "11 of 17 never activated: onboarding required a CRM and a rubric before any value.",
+            "Script Intelligence: weekly script from winning CRM calls, minimum 3 calls per org."
+          ],
+          "highlight_last": true
+        },
+        {
+          "type": "text",
+          "eyebrow": "MY TAKE",
+          "headline": "Launching is not the same as being used.",
+          "body": "A shipped product is not a result. If the user has to change their routine before seeing value, many never get there. The fix is to redesign the first step around the person, then measure who actually activates."
+        },
+        {
+          "type": "cta",
+          "eyebrow": "WANT TO SEE HOW I DID IT?",
+          "headline": "Comment ADOPTION.",
+          "body": "I'll send you the step-by-step of this case by DM. I take AI off the drawing board and put it into production, with measured results.",
+          "button": "Comment ADOPTION · vssolutions.io"
+        }
+      ],
+      "legenda": "EY's new study says AI is everywhere, but value is lost where work hasn't been redesigned.\n\nIn practice, this moves the problem. It is less about which model you pick and more about what happens around it: who does what, in which order, and who checks the result.\n\nWhat I see in companies is the same pattern. The tool goes live, the process stays the same, and success is defined as 'launched'. Nobody measures whether people use it.\n\nI learned this building AskMoses.AI, the SaaS I built end to end and run as a contractor. 17 organizations in the US signed up and 6 actually use it. 11 of the 17 never activated, because onboarding required a CRM and a rubric before delivering any value.\n\nThe product works. The workflow around it was the barrier. That is why Script Intelligence exists: it mines the winning calls in the CRM and generates a weekly script with real phrases.\n\nBuying or building AI doesn't create value. Redesigning who does what around it, and measuring the result, does.\n\nComment ADOPTION and I'll DM you how I did it.\n\nSources: ey.com\n\n#AIinProduction #AIAdoption #WorkflowDesign #B2BSaaS #AIStrategy",
+      "imagens": [
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-21-ey-ai-value-lost-without-redesign/1.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-21-ey-ai-value-lost-without-redesign/2.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-21-ey-ai-value-lost-without-redesign/3.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-21-ey-ai-value-lost-without-redesign/4.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-21-ey-ai-value-lost-without-redesign/5.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-21-ey-ai-value-lost-without-redesign/6.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-21-ey-ai-value-lost-without-redesign/7.jpg"
+      ],
+      "capa": "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-21-ey-ai-value-lost-without-redesign/1.jpg",
+      "gerado_em": "2026-12-21T09:31:04.088Z",
+      "traducoes": {
+        "en": {
+          "titulo": "AI is everywhere. The value is lost where work didn't change.",
+          "subtitulo": "EY's new study points at the workflow, not the model.",
+          "slides": [
+            {
+              "type": "hook",
+              "eyebrow": "AI ON THE RISE · EY STUDY",
+              "headline": "AI is everywhere. The value is lost where work didn't change.",
+              "sub": "EY's new study points at the workflow, not the model."
+            },
+            {
+              "type": "text",
+              "eyebrow": "WHAT HAPPENED",
+              "headline": "EY says the value leaks where work wasn't redesigned",
+              "body": "EY published a study with a clear message: AI is everywhere, but value is lost where work hasn't been redesigned. In practice, this puts the problem in the workflow around the tool, not in the tool itself."
+            },
+            {
+              "type": "bullets",
+              "eyebrow": "WHAT CHANGES",
+              "headline": "The question moves from the tool to the work",
+              "items": [
+                "Buying or building AI is the easy part. Changing who does what is the hard part.",
+                "Adoption becomes a design problem, not a training problem.",
+                "Without a measured result, nobody knows if the redesign worked."
+              ]
+            },
+            {
+              "type": "bullets",
+              "eyebrow": "THE REAL PROBLEM IN COMPANIES",
+              "headline": "What I see in companies: AI gets added, work stays the same",
+              "items": [
+                "The tool goes live, but the process around it is exactly as it was.",
+                "Nobody owns the new routine: who uses it, when, and who checks the output.",
+                "Success is defined as 'launched', so no one measures if it is used."
+              ]
+            },
+            {
+              "type": "bullets",
+              "eyebrow": "I'VE ALREADY SOLVED THIS",
+              "headline": "AskMoses.AI, the SaaS I built end to end and run as a contractor",
+              "items": [
+                "17 organizations in the US signed up. 6 actually use it.",
+                "11 of 17 never activated: onboarding required a CRM and a rubric before any value.",
+                "Script Intelligence: weekly script from winning CRM calls, minimum 3 calls per org."
+              ],
+              "highlight_last": true
+            },
+            {
+              "type": "text",
+              "eyebrow": "MY TAKE",
+              "headline": "Launching is not the same as being used.",
+              "body": "A shipped product is not a result. If the user has to change their routine before seeing value, many never get there. The fix is to redesign the first step around the person, then measure who actually activates."
+            },
+            {
+              "type": "cta",
+              "eyebrow": "WANT TO SEE HOW I DID IT?",
+              "headline": "Comment ADOPTION.",
+              "body": "I'll send you the step-by-step of this case by DM. I take AI off the drawing board and put it into production, with measured results.",
+              "button": "Comment ADOPTION · vssolutions.io"
+            }
+          ],
+          "legenda": "EY's new study says AI is everywhere, but value is lost where work hasn't been redesigned.\n\nIn practice, this moves the problem. It is less about which model you pick and more about what happens around it: who does what, in which order, and who checks the result.\n\nWhat I see in companies is the same pattern. The tool goes live, the process stays the same, and success is defined as 'launched'. Nobody measures whether people use it.\n\nI learned this building AskMoses.AI, the SaaS I built end to end and run as a contractor. 17 organizations in the US signed up and 6 actually use it. 11 of the 17 never activated, because onboarding required a CRM and a rubric before delivering any value.\n\nThe product works. The workflow around it was the barrier. That is why Script Intelligence exists: it mines the winning calls in the CRM and generates a weekly script with real phrases.\n\nBuying or building AI doesn't create value. Redesigning who does what around it, and measuring the result, does.\n\nComment ADOPTION and I'll DM you how I did it.\n\nSources: ey.com\n\n#AIinProduction #AIAdoption #WorkflowDesign #B2BSaaS #AIStrategy"
+        }
+      }
+    },
     {
       "slug": "2026-12-20-vendor-policy-risk-in-your-ai-stack",
       "data": "2026-12-20",
