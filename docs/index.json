@@ -1,6 +1,211 @@
 {
-  "atualizado_em": "2026-12-21T09:32:42.520076Z",
+  "atualizado_em": "2026-12-22T09:32:11.122451Z",
   "posts": [
+    {
+      "slug": "2026-12-22-opus-5-6-safeguards-vendor-risk",
+      "data": "2026-12-22",
+      "titulo": "Your AI vendor can decide your work is too risky",
+      "subtitulo": "Safeguards now redirect requests. Is your stack ready for that?",
+      "tema": "Opus 5.6's safeguards block legitimate work: the vendor-policy risk in your AI stack",
+      "tipo": "ponte",
+      "case_id": "enterprise",
+      "palavra": "AGENTS",
+      "valor": "Launching is not the same as being used.",
+      "fontes": [
+        "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+        "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
+      ],
+      "slides": [
+        {
+          "type": "hook",
+          "eyebrow": "AI ON THE RISE · OPUS 5.6 SAFEGUARDS",
+          "headline": "Your AI vendor can decide your work is too risky",
+          "sub": "Safeguards now redirect requests. Is your stack ready for that?"
+        },
+        {
+          "type": "text",
+          "eyebrow": "WHAT HAPPENED",
+          "headline": "Opus 5.6 ships with safeguards that redirect some requests",
+          "body": "Anthropic says the safeguards cover biology, cybersecurity, a narrow slice of AI research and cryptography. In most cases, they redirect requests to an earlier model. Anthropic admits they are conservative and may block valuable work."
+        },
+        {
+          "type": "stat",
+          "eyebrow": "THE NUMBER",
+          "stat": "1,172",
+          "label": "Hacker News points for the Opus 5.6 launch thread",
+          "sub": "Several top threads that day report legitimate tasks being blocked."
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "THE REAL PROBLEM IN COMPANIES",
+          "headline": "What I see in companies: nobody owns the refusal",
+          "items": [
+            "The agent returns a weaker answer and nobody notices it was redirected.",
+            "One model is wired into every step, so one policy change breaks the flow.",
+            "Teams test the happy path and never log what the model refused to do."
+          ]
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "I'VE ALREADY SOLVED THIS",
+          "headline": "A multi-agent platform in production at an enterprise account",
+          "items": [
+            "A US$5.5 million account running multi-agent in production.",
+            "About 60% efficiency gain, measured, not assumed.",
+            "Multi-agent in production requires an audited defect log."
+          ],
+          "highlight_last": true
+        },
+        {
+          "type": "text",
+          "eyebrow": "MY TAKE",
+          "headline": "Launching is not the same as being used.",
+          "body": "A model that ships is not a model that works for your task. In practice, silent refusals or changed behavior can break a workflow. Every agent needs fallbacks, monitoring and model-switching built in, not a single-vendor bet."
+        },
+        {
+          "type": "cta",
+          "eyebrow": "WANT TO SEE HOW I DID IT?",
+          "headline": "Comment AGENTS.",
+          "body": "I'll send you the step-by-step of this case by DM. I take AI off the drawing board and put it into production, with measured results.",
+          "button": "Comment AGENTS · vssolutions.io"
+        }
+      ],
+      "legenda": "Opus 5.6 launched with safeguards covering biology, cybersecurity, a narrow slice of AI research and cryptography. Anthropic says that in most cases they redirect requests to an earlier model, and admits they are conservative and might block valuable work. The launch hit 1,172 points on Hacker News, and several top threads that day report legitimate tasks being blocked. Meanwhile, OpenAI is loosening some restrictions for cybersecurity pros.\n\nWhat I see in companies: nobody owns the refusal. The agent gives a weaker answer, nobody notices, and the workflow quietly degrades. One model sits behind every step, so one vendor policy change becomes your outage.\n\nRunning a multi-agent platform in production at an enterprise account taught me this. It was a US$5.5 million account, with about 60% efficiency gain, and multi-agent in production requires an audited defect log. So every agent has fallbacks, monitoring and model-switching built in.\n\nLaunching is not the same as being used. Treat vendor policy as an operational risk, not a footnote.\n\nComment AGENTS and I'll DM you how I did it.\n\nSources: anthropic.com, simonwillison.net, techcrunch.com\n\n#AIagents #LLMOps #AIinProduction #Anthropic #EnterpriseAI",
+      "imagens": [
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-22-opus-5-6-safeguards-vendor-risk/1.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-22-opus-5-6-safeguards-vendor-risk/2.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-22-opus-5-6-safeguards-vendor-risk/3.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-22-opus-5-6-safeguards-vendor-risk/4.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-22-opus-5-6-safeguards-vendor-risk/5.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-22-opus-5-6-safeguards-vendor-risk/6.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-22-opus-5-6-safeguards-vendor-risk/7.jpg"
+      ],
+      "capa": "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-22-opus-5-6-safeguards-vendor-risk/1.jpg",
+      "gerado_em": "2026-12-22T09:30:57.611Z",
+      "traducoes": {
+        "en": {
+          "titulo": "Your AI vendor can decide your work is too risky",
+          "subtitulo": "Safeguards now redirect requests. Is your stack ready for that?",
+          "slides": [
+            {
+              "type": "hook",
+              "eyebrow": "AI ON THE RISE · OPUS 5.6 SAFEGUARDS",
+              "headline": "Your AI vendor can decide your work is too risky",
+              "sub": "Safeguards now redirect requests. Is your stack ready for that?"
+            },
+            {
+              "type": "text",
+              "eyebrow": "WHAT HAPPENED",
+              "headline": "Opus 5.6 ships with safeguards that redirect some requests",
+              "body": "Anthropic says the safeguards cover biology, cybersecurity, a narrow slice of AI research and cryptography. In most cases, they redirect requests to an earlier model. Anthropic admits they are conservative and may block valuable work."
+            },
+            {
+              "type": "stat",
+              "eyebrow": "THE NUMBER",
+              "stat": "1,172",
+              "label": "Hacker News points for the Opus 5.6 launch thread",
+              "sub": "Several top threads that day report legitimate tasks being blocked."
+            },
+            {
+              "type": "bullets",
+              "eyebrow": "THE REAL PROBLEM IN COMPANIES",
+              "headline": "What I see in companies: nobody owns the refusal",
+              "items": [
+                "The agent returns a weaker answer and nobody notices it was redirected.",
+                "One model is wired into every step, so one policy change breaks the flow.",
+                "Teams test the happy path and never log what the model refused to do."
+              ]
+            },
+            {
+              "type": "bullets",
+              "eyebrow": "I'VE ALREADY SOLVED THIS",
+              "headline": "A multi-agent platform in production at an enterprise account",
+              "items": [
+                "A US$5.5 million account running multi-agent in production.",
+                "About 60% efficiency gain, measured, not assumed.",
+                "Multi-agent in production requires an audited defect log."
+              ],
+              "highlight_last": true
+            },
+            {
+              "type": "text",
+              "eyebrow": "MY TAKE",
+              "headline": "Launching is not the same as being used.",
+              "body": "A model that ships is not a model that works for your task. In practice, silent refusals or changed behavior can break a workflow. Every agent needs fallbacks, monitoring and model-switching built in, not a single-vendor bet."
+            },
+            {
+              "type": "cta",
+              "eyebrow": "WANT TO SEE HOW I DID IT?",
+              "headline": "Comment AGENTS.",
+              "body": "I'll send you the step-by-step of this case by DM. I take AI off the drawing board and put it into production, with measured results.",
+              "button": "Comment AGENTS · vssolutions.io"
+            }
+          ],
+          "legenda": "Opus 5.6 launched with safeguards covering biology, cybersecurity, a narrow slice of AI research and cryptography. Anthropic says that in most cases they redirect requests to an earlier model, and admits they are conservative and might block valuable work. The launch hit 1,172 points on Hacker News, and several top threads that day report legitimate tasks being blocked. Meanwhile, OpenAI is loosening some restrictions for cybersecurity pros.\n\nWhat I see in companies: nobody owns the refusal. The agent gives a weaker answer, nobody notices, and the workflow quietly degrades. One model sits behind every step, so one vendor policy change becomes your outage.\n\nRunning a multi-agent platform in production at an enterprise account taught me this. It was a US$5.5 million account, with about 60% efficiency gain, and multi-agent in production requires an audited defect log. So every agent has fallbacks, monitoring and model-switching built in.\n\nLaunching is not the same as being used. Treat vendor policy as an operational risk, not a footnote.\n\nComment AGENTS and I'll DM you how I did it.\n\nSources: anthropic.com, simonwillison.net, techcrunch.com\n\n#AIagents #LLMOps #AIinProduction #Anthropic #EnterpriseAI"
+        },
+        "ru": {
+          "titulo": "Ваш поставщик ИИ может решить, что ваша работа слишком рискованна",
+          "subtitulo": "Защитные механизмы теперь перенаправляют запросы. Готов ли ваш стек к этому?",
+          "slides": [
+            {
+              "type": "hook",
+              "eyebrow": "ИИ НАБИРАЕТ ОБОРОТЫ · ЗАЩИТА OPUS 5.6",
+              "headline": "Ваш поставщик ИИ может решить, что ваша работа слишком рискованна",
+              "sub": "Защитные механизмы теперь перенаправляют запросы. Готов ли ваш стек к этому?"
+            },
+            {
+              "type": "text",
+              "eyebrow": "ЧТО ПРОИЗОШЛО",
+              "headline": "Opus 5.6 выходит с защитой, которая перенаправляет часть запросов",
+              "body": "По словам Anthropic, защита касается биологии, кибербезопасности, узкого сегмента исследований ИИ и криптографии. В большинстве случаев запросы перенаправляются на более раннюю модель. Anthropic признаёт, что меры осторожны и могут блокировать ценную работу."
+            },
+            {
+              "type": "stat",
+              "eyebrow": "ЦИФРА",
+              "stat": "1 172",
+              "label": "баллов на Hacker News в ветке о запуске Opus 5.6",
+              "sub": "Несколько топовых веток в тот день сообщали о блокировке законных задач."
+            },
+            {
+              "type": "bullets",
+              "eyebrow": "НАСТОЯЩАЯ ПРОБЛЕМА В КОМПАНИЯХ",
+              "headline": "Что я вижу в компаниях: никто не отвечает за отказ",
+              "items": [
+                "Агент возвращает более слабый ответ, и никто не замечает, что запрос был перенаправлен.",
+                "Одна модель встроена во все шаги, поэтому одно изменение политики ломает весь процесс.",
+                "Команды тестируют идеальный сценарий и никогда не логируют, что модель отказалась делать."
+              ]
+            },
+            {
+              "type": "bullets",
+              "eyebrow": "Я УЖЕ РЕШИЛ ЭТУ ЗАДАЧУ",
+              "headline": "Платформа с несколькими агентами в продакшене у корпоративного клиента",
+              "items": [
+                "Клиент на US$5,5 млн с мультиагентной системой в продакшене.",
+                "Около 60% прироста эффективности, измеренного, а не предполагаемого.",
+                "Мультиагентность в продакшене требует аудируемого журнала дефектов."
+              ],
+              "highlight_last": true
+            },
+            {
+              "type": "text",
+              "eyebrow": "МОЁ МНЕНИЕ",
+              "headline": "Запуск — это не то же самое, что реальное использование.",
+              "body": "Модель, которая вышла в релиз, не обязательно хорошо работает для вашей задачи. На практике тихие отказы или изменившееся поведение могут сломать процесс. Каждому агенту нужны встроенные запасные варианты, мониторинг и возможность переключения моделей, а не ставка на одного поставщика."
+            },
+            {
+              "type": "cta",
+              "eyebrow": "ХОТИТЕ УВИДЕТЬ, КАК Я ЭТО СДЕЛАЛ?",
+              "headline": "Напишите AGENTS в комментариях.",
+              "body": "Я пришлю пошаговый разбор этого кейса в личные сообщения. Я перевожу ИИ из стадии чертежей в продакшен, с измеренными результатами.",
+              "button": "Напишите AGENTS · vssolutions.io"
+            }
+          ],
+          "legenda": "Opus 5.6 вышел с защитными механизмами, которые касаются биологии, кибербезопасности, узкого сегмента исследований ИИ и криптографии. Anthropic говорит, что в большинстве случаев запросы перенаправляются на более раннюю модель, и признаёт, что меры осторожны и могут блокировать ценную работу. Запуск набрал 1 172 балла на Hacker News, а несколько топовых веток в тот день сообщали о блокировке законных задач. Тем временем OpenAI смягчает часть ограничений для специалистов по кибербезопасности.\n\nЧто я вижу в компаниях: никто не отвечает за отказ. Агент даёт более слабый ответ, никто этого не замечает, и процесс незаметно деградирует. Одна модель стоит за каждым шагом, поэтому одно изменение политики поставщика превращается в ваш простой.\n\nЗапуск мультиагентной платформы в продакшене у корпоративного клиента научил меня этому. Это был клиент на US$5,5 млн, с прибавкой эффективности около 60%, а мультиагентность в продакшене требует аудируемого журнала дефектов. Поэтому каждый агент имеет встроенные запасные варианты, мониторинг и возможность переключения моделей.\n\nЗапуск — это не то же самое, что реальное использование. Относитесь к политике поставщика как к операционному риску, а не как к сноске.\n\nНапишите AGENTS, и я отправлю вам в личные сообщения, как я это сделал.\n\nИсточники: anthropic.com, simonwillison.net, techcrunch.com\n\n#AIagents #LLMOps #AIinProduction #Anthropic #EnterpriseAI"
+        }
+      }
+    },
     {
       "slug": "2026-12-21-ey-ai-value-lost-without-redesign",
       "data": "2026-12-21",

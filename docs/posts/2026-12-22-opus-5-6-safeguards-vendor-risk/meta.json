@@ -1,0 +1,39 @@
+{
+  "slug": "2026-12-22-opus-5-6-safeguards-vendor-risk",
+  "slides": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png",
+    "7.png"
+  ],
+  "slides_jpg": [
+    "1.jpg",
+    "2.jpg",
+    "3.jpg",
+    "4.jpg",
+    "5.jpg",
+    "6.jpg",
+    "7.jpg"
+  ],
+  "story": "story.png",
+  "story_jpg": "story.jpg",
+  "caption": "Opus 5.6 launched with safeguards covering biology, cybersecurity, a narrow slice of AI research and cryptography. Anthropic says that in most cases they redirect requests to an earlier model, and admits they are conservative and might block valuable work. The launch hit 1,172 points on Hacker News, and several top threads that day report legitimate tasks being blocked. Meanwhile, OpenAI is loosening some restrictions for cybersecurity pros.\n\nWhat I see in companies: nobody owns the refusal. The agent gives a weaker answer, nobody notices, and the workflow quietly degrades. One model sits behind every step, so one vendor policy change becomes your outage.\n\nRunning a multi-agent platform in production at an enterprise account taught me this. It was a US$5.5 million account, with about 60% efficiency gain, and multi-agent in production requires an audited defect log. So every agent has fallbacks, monitoring and model-switching built in.\n\nLaunching is not the same as being used. Treat vendor policy as an operational risk, not a footnote.\n\nComment AGENTS and I'll DM you how I did it.\n\nSources: anthropic.com, simonwillison.net, techcrunch.com\n\n#AIagents #LLMOps #AIinProduction #Anthropic #EnterpriseAI",
+  "first_comment": "Sources: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6 · https://simonwillison.net/2026/Dec/21/claude-5-6/ · https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/\n\nvssolutions.io",
+  "en": {
+    "slides_jpg": [
+      "1.jpg",
+      "2.jpg",
+      "3.jpg",
+      "4.jpg",
+      "5.jpg",
+      "6.jpg",
+      "7.jpg"
+    ],
+    "pdf": "carousel-en.pdf",
+    "title": "Your AI vendor can decide your work is too risky",
+    "caption": "Opus 5.6 launched with safeguards covering biology, cybersecurity, a narrow slice of AI research and cryptography. Anthropic says that in most cases they redirect requests to an earlier model, and admits they are conservative and might block valuable work. The launch hit 1,172 points on Hacker News, and several top threads that day report legitimate tasks being blocked. Meanwhile, OpenAI is loosening some restrictions for cybersecurity pros.\n\nWhat I see in companies: nobody owns the refusal. The agent gives a weaker answer, nobody notices, and the workflow quietly degrades. One model sits behind every step, so one vendor policy change becomes your outage.\n\nRunning a multi-agent platform in production at an enterprise account taught me this. It was a US$5.5 million account, with about 60% efficiency gain, and multi-agent in production requires an audited defect log. So every agent has fallbacks, monitoring and model-switching built in.\n\nLaunching is not the same as being used. Treat vendor policy as an operational risk, not a footnote.\n\nComment AGENTS and I'll DM you how I did it.\n\nSources: anthropic.com, simonwillison.net, techcrunch.com\n\n#AIagents #LLMOps #AIinProduction #Anthropic #EnterpriseAI"
+  }
+}
