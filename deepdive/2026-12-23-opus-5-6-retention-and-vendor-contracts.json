@@ -1,0 +1,120 @@
+{
+  "slug": "2026-12-23-opus-5-6-retention-and-vendor-contracts",
+  "topic": "OPUS 5.6 COST",
+  "keyword": "AGENTS",
+  "hook": {
+    "claim": "\"30 days.\"",
+    "line": "Now the numbers around it.",
+    "say": "The morning post said Opus 5.6 stores self-serve API data for 30 days by default. So I went back in and checked the numbers around it."
+  },
+  "findings": [
+    {
+      "label": "VERBOSITY",
+      "big": "3.3×",
+      "headline": "Output tokens per task vs the median for its class",
+      "detail": "Output tokens are the $20 per million side of the bill.",
+      "bars": [
+        {
+          "label": "Opus 5.6 output tokens per task (k)",
+          "value": 199,
+          "display": "199k",
+          "kind": "accent"
+        },
+        {
+          "label": "Class median output tokens per task (k)",
+          "value": 59.5,
+          "display": "59.5k",
+          "kind": "solid"
+        }
+      ],
+      "source": 1,
+      "evidence": "about 199,000 output tokens per task, against a median of 59,500 for models in its class.",
+      "say": "First, Artificial Analysis calls it very verbose: about 199,000 output tokens per task, against a 59,500 median for its class.",
+      "status": "confirmed"
+    },
+    {
+      "label": "COST",
+      "big": "$11.37",
+      "headline": "Cost per Index task at top effort, vs two rivals",
+      "detail": "Opus 5.6 $4/$20 per million tokens; Astra $8/$40; Neon $3/$15.",
+      "bars": [
+        {
+          "label": "Opus 5.6 cost per Index task ($)",
+          "value": 11.37,
+          "display": "$11.37",
+          "kind": "accent"
+        },
+        {
+          "label": "GPT-6.3 Astra cost per Index task ($)",
+          "value": 8.06,
+          "display": "$8.06",
+          "kind": "solid"
+        },
+        {
+          "label": "Gemini 4 Neon cost per Index task ($)",
+          "value": 7.52,
+          "display": "$7.52",
+          "kind": "solid"
+        }
+      ],
+      "source": 2,
+      "evidence": "Cost per Index task | $11.37 | $8.06 | $7.52",
+      "say": "Second, per Index task it costs $11.37. GPT-6.3 Astra costs $8.06 and Gemini 4 Neon $7.52, even though Opus's token price is lower than Astra's.",
+      "status": "confirmed"
+    },
+    {
+      "label": "EFFORT",
+      "big": "5.4×",
+      "headline": "Max effort costs 5.4× High per task, for 4 more points",
+      "detail": "Intelligence Index v5.1: High scores 61, Max scores 65.",
+      "bars": [
+        {
+          "label": "High effort cost per task ($)",
+          "value": 2.12,
+          "display": "$2.12",
+          "kind": "solid"
+        },
+        {
+          "label": "Xhigh effort cost per task ($)",
+          "value": 3.35,
+          "display": "$3.35",
+          "kind": "solid"
+        },
+        {
+          "label": "Max effort cost per task ($)",
+          "value": 11.37,
+          "display": "$11.37",
+          "kind": "accent"
+        }
+      ],
+      "source": 2,
+      "evidence": "Claude Opus 5.6, Max | 65 | $11.37 |",
+      "say": "Third, effort matters. High effort costs $2.12 per task, while Max costs $11.37 for four more index points.",
+      "status": "confirmed"
+    }
+  ],
+  "take": {
+    "headline": "Retention is one cost. Measure the rest.",
+    "say": "My take: the retention default is one cost. Measure your real bill and your data flow per task, not the price list."
+  },
+  "sources": [
+    {
+      "n": 1,
+      "title": "AtomicAgent, Claude Opus 5.6: Benchmarks, Price and How to Spend Less",
+      "url": "https://atomicagent.io/blog/claude-opus-5-6/"
+    },
+    {
+      "n": 2,
+      "title": "Digital Applied, Claude Opus 5.6 and Sonnet 5.6: Prices, Gains and Limits",
+      "url": "https://www.digitalapplied.com/blog/claude-opus-5-6-sonnet-5-6-pricing-benchmarks"
+    },
+    {
+      "n": 3,
+      "title": "Fello AI, Claude Opus 5.6: Benchmarks, Price and What Gets Blocked",
+      "url": "https://felloai.com/claude-opus-5-6/"
+    }
+  ],
+  "caption": "This morning: Opus 5.6 keeps self-serve API data for 30 days by default, and vendor terms are now part of your risk.\n\nThe deep dive: Opus 5.6 writes 3.3× more output tokens per task than its class median. It costs $11.37 per Index task against $8.06 for GPT-6.3 Astra and $7.52 for Gemini 4 Neon. Max effort costs 5.4× High per task.\n\nMy take: retention is one cost, not the only one. Measure the real bill and the data flow, not the price list.\n\nComment AGENTS and I will send you the details by DM.\n\nSources in the first comment.",
+  "first_comment": "Sources:\n[1] AtomicAgent, Claude Opus 5.6: Benchmarks, Price and How to Spend Less — https://atomicagent.io/blog/claude-opus-5-6/\n[2] Digital Applied, Claude Opus 5.6 and Sonnet 5.6: Prices, Gains and Limits — https://www.digitalapplied.com/blog/claude-opus-5-6-sonnet-5-6-pricing-benchmarks\n[3] Fello AI, Claude Opus 5.6: Benchmarks, Price and What Gets Blocked — https://felloai.com/claude-opus-5-6/\n\nvssolutions.io",
+  "gerado_em": "2026-12-23T13:00:32.565Z"
+}
