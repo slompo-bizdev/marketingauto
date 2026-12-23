@@ -1,0 +1,144 @@
+{
+  "slug": "2026-12-23-opus-5-6-retention-and-vendor-contracts",
+  "lang": "en",
+  "palette": [
+    "black",
+    "offwhite"
+  ],
+  "accent": "green",
+  "footer": "Victor Slompo · vssolutions.io",
+  "footer_last": "Victor Slompo · Florianópolis, Brazil · GMT-3",
+  "story_eyebrow": "QUESTION OF THE DAY",
+  "story_pergunta": "At your company, who reads the AI vendor's retention terms?",
+  "slides": [
+    {
+      "type": "hook",
+      "eyebrow": "AI ON THE RISE · OPUS 5.6 DATA RETENTION",
+      "headline": "Your AI vendor's retention default just became your risk",
+      "sub": "Opus 5.6 changes what self-serve customers inherit on data storage."
+    },
+    {
+      "type": "text",
+      "eyebrow": "WHAT HAPPENED",
+      "headline": "Opus 5.6 ships with retention by default for self-serve API",
+      "body": "Per Anthropic's changelog, self-serve Claude Platform customers get Opus 5.6 with data retention: data is stored for 30 days, then deleted except in limited cases. Zero Data Retention is available for enterprise customers. Consumer plans don't change."
+    },
+    {
+      "type": "stat",
+      "eyebrow": "THE NUMBER",
+      "stat": "30 days",
+      "label": "How long Anthropic or your cloud provider stores self-serve data",
+      "sub": "Then deleted, except in limited cases, per the changelog."
+    },
+    {
+      "type": "bullets",
+      "eyebrow": "THE REAL PROBLEM IN COMPANIES",
+      "headline": "What I see in companies: nobody owns the vendor terms",
+      "items": [
+        "Teams pick a model on quality. Legal reads the terms months later, if ever.",
+        "Customer data flows through the API before anyone checks the retention setting.",
+        "When terms change, there is no plan B. Swapping models means rebuilding the system."
+      ]
+    },
+    {
+      "type": "bullets",
+      "eyebrow": "I'VE ALREADY SOLVED THIS",
+      "headline": "At an enterprise account, vendor terms were part of the architecture",
+      "items": [
+        "Multi-agent platform running in production at a US$5.5 million account.",
+        "About 60% efficiency gain, with data handling designed in from the start.",
+        "Multi-agent in production requires an audited defect log. Retention follows the same rule."
+      ],
+      "highlight_last": true
+    },
+    {
+      "type": "text",
+      "eyebrow": "MY TAKE",
+      "headline": "Measure instead of assuming.",
+      "body": "A vendor promise tells you what they intend. It doesn't tell you what the system does. OpenRouter's Verified ZDR makes the same point: agreements matter, but audits show behavior. Know where your data goes, and have a model-swap plan ready."
+    },
+    {
+      "type": "cta",
+      "eyebrow": "WANT TO SEE HOW I DID IT?",
+      "headline": "Comment AGENTS.",
+      "body": "I'll send you the step-by-step of this case by DM. I take AI off the drawing board and put it into production, with measured results.",
+      "button": "Comment AGENTS · vssolutions.io"
+    }
+  ],
+  "caption": "Anthropic published its Opus 5.6 data retention changelog. For self-serve Claude Platform customers, Opus 5.6 comes with data retention: data is stored for 30 days by Anthropic or the cloud provider, then deleted except in limited cases. Zero Data Retention is available for enterprise customers. Consumer plans don't change. On the same day, OpenRouter announced Verified ZDR, which adds quarterly independent audits on top of ZDR agreements. In practice, this suggests companies want proof of retention, not just a promise.\n\nWhat I see in companies: the model gets chosen on quality, and the vendor terms get read later. When the defaults change, customer and internal data is already flowing through.\n\nAt an enterprise account, I ran a multi-agent platform in production, a US$5.5 million account with about 60% efficiency gain. Data handling and vendor terms were part of the architecture from day one, and multi-agent in production requires an audited defect log.\n\nMy rule: have a zero-data-retention path and a model-swap plan before the terms change under you.\n\nComment AGENTS and I'll DM you how I did it.\n\nSources: claude.com, openrouter.ai\n\n#AIGovernance #DataPrivacy #EnterpriseAI #LLM #AIAgents",
+  "first_comment": "Sources: https://claude.com/changelog/claude-opus-5-6-data-retention · https://openrouter.ai/blog/announcements/verified-zdr/\n\nvssolutions.io",
+  "meta": {
+    "tema": "Claude Opus 5.6 requires data retention by default: what it means for your AI vendor contracts",
+    "tipo": "ponte",
+    "case_id": "enterprise",
+    "palavra": "AGENTS",
+    "valor": "Measure instead of assuming.",
+    "angulo": "When a model vendor changes retention defaults, every company that sends customer or internal data through it inherits a new compliance risk, so you need a zero-data-retention path and a model-swap plan before the terms change under you.",
+    "fontes": [
+      "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "https://openrouter.ai/blog/announcements/verified-zdr/"
+    ],
+    "roteiro_reels": "[0-3s] Your AI vendor just changed what it keeps about your data.\n[3-20s] Opus 5.6 on the self-serve API stores data for 30 days. Zero Data Retention is for enterprise customers. Most teams never check which one they're on.\n[20-30s] I treat retention and vendor terms as architecture, and I keep a model-swap plan ready. Comment AGENTS and I'll send you how I did it.",
+    "gerado_em": "2026-12-23T09:30:55.530Z"
+  },
+  "traducoes": {
+    "en": {
+      "slides": [
+        {
+          "type": "hook",
+          "eyebrow": "AI ON THE RISE · OPUS 5.6 DATA RETENTION",
+          "headline": "Your AI vendor's retention default just became your risk",
+          "sub": "Opus 5.6 changes what self-serve customers inherit on data storage."
+        },
+        {
+          "type": "text",
+          "eyebrow": "WHAT HAPPENED",
+          "headline": "Opus 5.6 ships with retention by default for self-serve API",
+          "body": "Per Anthropic's changelog, self-serve Claude Platform customers get Opus 5.6 with data retention: data is stored for 30 days, then deleted except in limited cases. Zero Data Retention is available for enterprise customers. Consumer plans don't change."
+        },
+        {
+          "type": "stat",
+          "eyebrow": "THE NUMBER",
+          "stat": "30 days",
+          "label": "How long Anthropic or your cloud provider stores self-serve data",
+          "sub": "Then deleted, except in limited cases, per the changelog."
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "THE REAL PROBLEM IN COMPANIES",
+          "headline": "What I see in companies: nobody owns the vendor terms",
+          "items": [
+            "Teams pick a model on quality. Legal reads the terms months later, if ever.",
+            "Customer data flows through the API before anyone checks the retention setting.",
+            "When terms change, there is no plan B. Swapping models means rebuilding the system."
+          ]
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "I'VE ALREADY SOLVED THIS",
+          "headline": "At an enterprise account, vendor terms were part of the architecture",
+          "items": [
+            "Multi-agent platform running in production at a US$5.5 million account.",
+            "About 60% efficiency gain, with data handling designed in from the start.",
+            "Multi-agent in production requires an audited defect log. Retention follows the same rule."
+          ],
+          "highlight_last": true
+        },
+        {
+          "type": "text",
+          "eyebrow": "MY TAKE",
+          "headline": "Measure instead of assuming.",
+          "body": "A vendor promise tells you what they intend. It doesn't tell you what the system does. OpenRouter's Verified ZDR makes the same point: agreements matter, but audits show behavior. Know where your data goes, and have a model-swap plan ready."
+        },
+        {
+          "type": "cta",
+          "eyebrow": "WANT TO SEE HOW I DID IT?",
+          "headline": "Comment AGENTS.",
+          "body": "I'll send you the step-by-step of this case by DM. I take AI off the drawing board and put it into production, with measured results.",
+          "button": "Comment AGENTS · vssolutions.io"
+        }
+      ],
+      "caption": "Anthropic published its Opus 5.6 data retention changelog. For self-serve Claude Platform customers, Opus 5.6 comes with data retention: data is stored for 30 days by Anthropic or the cloud provider, then deleted except in limited cases. Zero Data Retention is available for enterprise customers. Consumer plans don't change. On the same day, OpenRouter announced Verified ZDR, which adds quarterly independent audits on top of ZDR agreements. In practice, this suggests companies want proof of retention, not just a promise.\n\nWhat I see in companies: the model gets chosen on quality, and the vendor terms get read later. When the defaults change, customer and internal data is already flowing through.\n\nAt an enterprise account, I ran a multi-agent platform in production, a US$5.5 million account with about 60% efficiency gain. Data handling and vendor terms were part of the architecture from day one, and multi-agent in production requires an audited defect log.\n\nMy rule: have a zero-data-retention path and a model-swap plan before the terms change under you.\n\nComment AGENTS and I'll DM you how I did it.\n\nSources: claude.com, openrouter.ai\n\n#AIGovernance #DataPrivacy #EnterpriseAI #LLM #AIAgents"
+    }
+  }
+}
