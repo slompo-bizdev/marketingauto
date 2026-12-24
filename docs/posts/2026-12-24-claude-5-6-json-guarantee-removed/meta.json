@@ -1,0 +1,39 @@
+{
+  "slug": "2026-12-24-claude-5-6-json-guarantee-removed",
+  "slides": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png",
+    "7.png"
+  ],
+  "slides_jpg": [
+    "1.jpg",
+    "2.jpg",
+    "3.jpg",
+    "4.jpg",
+    "5.jpg",
+    "6.jpg",
+    "7.jpg"
+  ],
+  "story": "story.png",
+  "story_jpg": "story.jpg",
+  "caption": "Anthropic updated its docs: on models after Claude 5.5, structured JSON output is no longer guaranteed. When Claude 5.6 misses a schema, the API can still report success and hide a failure flag in the reply. Anthropic also says you are charged for failed schema responses, and hidden text counts toward your token limit.\n\nWhat this suggests: many teams treat the vendor guarantee as their reliability layer. When it goes away, the failure is quiet. An empty reply, half-written JSON or a missing tool call, and the follow-up actions behind it disappear too.\n\nI build AI agents that call tools, so this matters to me. In the WhatsApp sales agent I built for a building materials store in southern Brazil, the flow has 9 nodes: one agent and three tools. The AI never sees the catalog. A simple search hands it 8 results. That design only works if every structured output is checked in my own code, with retries when it fails, and failed calls are tracked.\n\nNever let a vendor guarantee be your reliability layer.\n\nComment SDR and I'll DM you how I did it.\n\nSources: notebookcheck.net, news.ycombinator.com\n\n#AIengineering #LLM #AIagents #StructuredOutputs #AIinProduction",
+  "first_comment": "Sources: https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html · https://news.ycombinator.com/item?id=51027707\n\nvssolutions.io",
+  "en": {
+    "slides_jpg": [
+      "1.jpg",
+      "2.jpg",
+      "3.jpg",
+      "4.jpg",
+      "5.jpg",
+      "6.jpg",
+      "7.jpg"
+    ],
+    "pdf": "carousel-en.pdf",
+    "title": "Your AI vendor just stopped guaranteeing valid JSON",
+    "caption": "Anthropic updated its docs: on models after Claude 5.5, structured JSON output is no longer guaranteed. When Claude 5.6 misses a schema, the API can still report success and hide a failure flag in the reply. Anthropic also says you are charged for failed schema responses, and hidden text counts toward your token limit.\n\nWhat this suggests: many teams treat the vendor guarantee as their reliability layer. When it goes away, the failure is quiet. An empty reply, half-written JSON or a missing tool call, and the follow-up actions behind it disappear too.\n\nI build AI agents that call tools, so this matters to me. In the WhatsApp sales agent I built for a building materials store in southern Brazil, the flow has 9 nodes: one agent and three tools. The AI never sees the catalog. A simple search hands it 8 results. That design only works if every structured output is checked in my own code, with retries when it fails, and failed calls are tracked.\n\nNever let a vendor guarantee be your reliability layer.\n\nComment SDR and I'll DM you how I did it.\n\nSources: notebookcheck.net, news.ycombinator.com\n\n#AIengineering #LLM #AIagents #StructuredOutputs #AIinProduction"
+  }
+}

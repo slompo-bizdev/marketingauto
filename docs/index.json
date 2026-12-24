@@ -1,6 +1,219 @@
 {
-  "atualizado_em": "2026-12-23T09:32:08.175246Z",
+  "atualizado_em": "2026-12-24T09:32:49.152035Z",
   "posts": [
+    {
+      "slug": "2026-12-24-claude-5-6-json-guarantee-removed",
+      "data": "2026-12-24",
+      "titulo": "Your AI vendor just stopped guaranteeing valid JSON",
+      "subtitulo": "And you get billed when the output fails the schema.",
+      "tema": "Claude 5.6 drops guaranteed JSON outputs and bills you when parsing fails",
+      "tipo": "ponte",
+      "case_id": "sdr",
+      "palavra": "SDR",
+      "valor": "Measure instead of assuming.",
+      "fontes": [
+        "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+        "https://news.ycombinator.com/item?id=51027707"
+      ],
+      "slides": [
+        {
+          "type": "hook",
+          "eyebrow": "AI ON THE RISE · CLAUDE 5.6 JSON",
+          "headline": "Your AI vendor just stopped guaranteeing valid JSON",
+          "sub": "And you get billed when the output fails the schema."
+        },
+        {
+          "type": "text",
+          "eyebrow": "WHAT HAPPENED",
+          "headline": "Claude 5.6 no longer guarantees structured outputs",
+          "body": "Per the docs, on models after Claude 5.5, output may never match your schema. The API can still report success with a failure flag inside the reply. Anthropic says customers are charged for failed schema responses."
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "WHAT CHANGES",
+          "headline": "What moving past Claude 5.5 means in practice",
+          "items": [
+            "Failed schema replies are billed, even in batch jobs labeled \"succeeded\"",
+            "SDKs do not auto-retry or clearly surface the failure, so you inspect outputs",
+            "Hidden text counts toward your limit, so the docs suggest doubling max_tokens"
+          ]
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "THE REAL PROBLEM IN COMPANIES",
+          "headline": "What I see in companies: the vendor's promise is the safety net",
+          "items": [
+            "A broken output shows up as an empty reply or a missing tool call, not an error",
+            "Nobody tracks what failed calls cost, so the bill hides the problem",
+            "One bad payload kills the follow-up actions queued behind it"
+          ]
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "I'VE ALREADY SOLVED THIS",
+          "headline": "For a building materials store in southern Brazil, tool calls had to work",
+          "items": [
+            "The whole flow has 9 nodes: one agent and three tools, including search",
+            "The AI never sees the catalog: search hands 8 results to the model",
+            "65 out of 65 real customer questions found the right product"
+          ],
+          "highlight_last": true
+        },
+        {
+          "type": "text",
+          "eyebrow": "MY TAKE",
+          "headline": "Measure instead of assuming.",
+          "body": "A vendor guarantee is a promise, not a measurement. I validate every structured output in my own code, retry on failure, and track what failed calls cost. If you do not measure it, you will find out from the invoice."
+        },
+        {
+          "type": "cta",
+          "eyebrow": "WANT TO SEE HOW I DID IT?",
+          "headline": "Comment SDR.",
+          "body": "I'll send you the step-by-step of this case by DM. I take AI off the drawing board and put it into production, with measured results.",
+          "button": "Comment SDR · vssolutions.io"
+        }
+      ],
+      "legenda": "Anthropic updated its docs: on models after Claude 5.5, structured JSON output is no longer guaranteed. When Claude 5.6 misses a schema, the API can still report success and hide a failure flag in the reply. Anthropic also says you are charged for failed schema responses, and hidden text counts toward your token limit.\n\nWhat this suggests: many teams treat the vendor guarantee as their reliability layer. When it goes away, the failure is quiet. An empty reply, half-written JSON or a missing tool call, and the follow-up actions behind it disappear too.\n\nI build AI agents that call tools, so this matters to me. In the WhatsApp sales agent I built for a building materials store in southern Brazil, the flow has 9 nodes: one agent and three tools. The AI never sees the catalog. A simple search hands it 8 results. That design only works if every structured output is checked in my own code, with retries when it fails, and failed calls are tracked.\n\nNever let a vendor guarantee be your reliability layer.\n\nComment SDR and I'll DM you how I did it.\n\nSources: notebookcheck.net, news.ycombinator.com\n\n#AIengineering #LLM #AIagents #StructuredOutputs #AIinProduction",
+      "imagens": [
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-24-claude-5-6-json-guarantee-removed/1.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-24-claude-5-6-json-guarantee-removed/2.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-24-claude-5-6-json-guarantee-removed/3.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-24-claude-5-6-json-guarantee-removed/4.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-24-claude-5-6-json-guarantee-removed/5.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-24-claude-5-6-json-guarantee-removed/6.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-24-claude-5-6-json-guarantee-removed/7.jpg"
+      ],
+      "capa": "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-24-claude-5-6-json-guarantee-removed/1.jpg",
+      "gerado_em": "2026-12-24T09:31:01.849Z",
+      "traducoes": {
+        "en": {
+          "titulo": "Your AI vendor just stopped guaranteeing valid JSON",
+          "subtitulo": "And you get billed when the output fails the schema.",
+          "slides": [
+            {
+              "type": "hook",
+              "eyebrow": "AI ON THE RISE · CLAUDE 5.6 JSON",
+              "headline": "Your AI vendor just stopped guaranteeing valid JSON",
+              "sub": "And you get billed when the output fails the schema."
+            },
+            {
+              "type": "text",
+              "eyebrow": "WHAT HAPPENED",
+              "headline": "Claude 5.6 no longer guarantees structured outputs",
+              "body": "Per the docs, on models after Claude 5.5, output may never match your schema. The API can still report success with a failure flag inside the reply. Anthropic says customers are charged for failed schema responses."
+            },
+            {
+              "type": "bullets",
+              "eyebrow": "WHAT CHANGES",
+              "headline": "What moving past Claude 5.5 means in practice",
+              "items": [
+                "Failed schema replies are billed, even in batch jobs labeled \"succeeded\"",
+                "SDKs do not auto-retry or clearly surface the failure, so you inspect outputs",
+                "Hidden text counts toward your limit, so the docs suggest doubling max_tokens"
+              ]
+            },
+            {
+              "type": "bullets",
+              "eyebrow": "THE REAL PROBLEM IN COMPANIES",
+              "headline": "What I see in companies: the vendor's promise is the safety net",
+              "items": [
+                "A broken output shows up as an empty reply or a missing tool call, not an error",
+                "Nobody tracks what failed calls cost, so the bill hides the problem",
+                "One bad payload kills the follow-up actions queued behind it"
+              ]
+            },
+            {
+              "type": "bullets",
+              "eyebrow": "I'VE ALREADY SOLVED THIS",
+              "headline": "For a building materials store in southern Brazil, tool calls had to work",
+              "items": [
+                "The whole flow has 9 nodes: one agent and three tools, including search",
+                "The AI never sees the catalog: search hands 8 results to the model",
+                "65 out of 65 real customer questions found the right product"
+              ],
+              "highlight_last": true
+            },
+            {
+              "type": "text",
+              "eyebrow": "MY TAKE",
+              "headline": "Measure instead of assuming.",
+              "body": "A vendor guarantee is a promise, not a measurement. I validate every structured output in my own code, retry on failure, and track what failed calls cost. If you do not measure it, you will find out from the invoice."
+            },
+            {
+              "type": "cta",
+              "eyebrow": "WANT TO SEE HOW I DID IT?",
+              "headline": "Comment SDR.",
+              "body": "I'll send you the step-by-step of this case by DM. I take AI off the drawing board and put it into production, with measured results.",
+              "button": "Comment SDR · vssolutions.io"
+            }
+          ],
+          "legenda": "Anthropic updated its docs: on models after Claude 5.5, structured JSON output is no longer guaranteed. When Claude 5.6 misses a schema, the API can still report success and hide a failure flag in the reply. Anthropic also says you are charged for failed schema responses, and hidden text counts toward your token limit.\n\nWhat this suggests: many teams treat the vendor guarantee as their reliability layer. When it goes away, the failure is quiet. An empty reply, half-written JSON or a missing tool call, and the follow-up actions behind it disappear too.\n\nI build AI agents that call tools, so this matters to me. In the WhatsApp sales agent I built for a building materials store in southern Brazil, the flow has 9 nodes: one agent and three tools. The AI never sees the catalog. A simple search hands it 8 results. That design only works if every structured output is checked in my own code, with retries when it fails, and failed calls are tracked.\n\nNever let a vendor guarantee be your reliability layer.\n\nComment SDR and I'll DM you how I did it.\n\nSources: notebookcheck.net, news.ycombinator.com\n\n#AIengineering #LLM #AIagents #StructuredOutputs #AIinProduction"
+        },
+        "ru": {
+          "titulo": "Ваш поставщик ИИ только что перестал гарантировать корректный JSON",
+          "subtitulo": "А оплата списывается, даже когда ответ не проходит схему.",
+          "slides": [
+            {
+              "type": "hook",
+              "eyebrow": "ИИ НА ПОДЪЁМЕ · CLAUDE 5.6 JSON",
+              "headline": "Ваш поставщик ИИ только что перестал гарантировать корректный JSON",
+              "sub": "А оплата списывается, даже когда ответ не проходит схему."
+            },
+            {
+              "type": "text",
+              "eyebrow": "ЧТО ПРОИЗОШЛО",
+              "headline": "Claude 5.6 больше не гарантирует структурированные ответы",
+              "body": "По документации, в моделях новее Claude 5.5 ответ может не соответствовать вашей схеме. API при этом может вернуть статус успеха с флагом ошибки внутри ответа. Anthropic сообщает, что за неудачные ответы по схеме клиентов тарифицируют."
+            },
+            {
+              "type": "bullets",
+              "eyebrow": "ЧТО МЕНЯЕТСЯ",
+              "headline": "Что на практике значит переход за пределы Claude 5.5",
+              "items": [
+                "Неудачные ответы по схеме оплачиваются, даже в пакетных задачах, помеченных как «успешные»",
+                "SDK не делают автоматического повтора и не показывают сбой явно, поэтому ответы нужно проверять самим",
+                "Скрытый текст учитывается в лимите, поэтому документация советует удвоить max_tokens"
+              ]
+            },
+            {
+              "type": "bullets",
+              "eyebrow": "РЕАЛЬНАЯ ПРОБЛЕМА В КОМПАНИЯХ",
+              "headline": "Что я вижу в компаниях: обещание вендора служит страховкой",
+              "items": [
+                "Сломанный ответ выглядит как пустой ответ или пропущенный вызов инструмента, а не как ошибка",
+                "Никто не считает, сколько стоят неудачные вызовы, поэтому счёт скрывает проблему",
+                "Один некорректный payload блокирует последующие действия, стоящие в очереди за ним"
+              ]
+            },
+            {
+              "type": "bullets",
+              "eyebrow": "ЭТУ ЗАДАЧУ Я УЖЕ РЕШАЛ",
+              "headline": "Для магазина строительных материалов на юге Бразилии инструменты должны были работать",
+              "items": [
+                "Весь процесс состоит из 9 узлов: один агент и три инструмента, включая поиск",
+                "ИИ никогда не видит каталог: поиск передаёт модели 8 результатов",
+                "65 из 65 реальных вопросов клиентов нашли нужный товар"
+              ],
+              "highlight_last": true
+            },
+            {
+              "type": "text",
+              "eyebrow": "МОЁ МНЕНИЕ",
+              "headline": "Измеряйте, а не предполагайте.",
+              "body": "Гарантия вендора — это обещание, а не измерение. Я проверяю каждый структурированный ответ в своём коде, повторяю запрос при сбое и считаю, сколько стоят неудачные вызовы. Если не измерять, узнаете об этом из счёта."
+            },
+            {
+              "type": "cta",
+              "eyebrow": "ХОТИТЕ УВИДЕТЬ, КАК Я ЭТО СДЕЛАЛ?",
+              "headline": "Напишите SDR.",
+              "body": "Пришлю пошаговый разбор этого кейса в личные сообщения. Я перевожу ИИ из чертежей в продакшн и показываю измеренные результаты.",
+              "button": "Напишите SDR · vssolutions.io"
+            }
+          ],
+          "legenda": "Anthropic обновила документацию: в моделях новее Claude 5.5 структурированный JSON-ответ больше не гарантируется. Если Claude 5.6 не попадает в схему, API может всё равно вернуть статус успеха и спрятать флаг ошибки внутри ответа. Anthropic также сообщает, что за неудачные ответы по схеме списывают оплату, а скрытый текст учитывается в лимите токенов.\n\nЧто это значит: многие команды считают гарантию вендора своим уровнем надёжности. Когда её не становится, сбой проходит незаметно. Пустой ответ, обрезанный JSON или пропущенный вызов инструмента, и действия, которые шли за ними, тоже пропадают.\n\nЯ строю ИИ-агентов, которые вызывают инструменты, поэтому для меня это важно. В WhatsApp-агенте по продажам, который я сделал для магазина строительных материалов на юге Бразилии, процесс состоит из 9 узлов: один агент и три инструмента. ИИ никогда не видит каталог. Простой поиск передаёт ему 8 результатов. Такой дизайн работает только тогда, когда каждый структурированный ответ проверяется в моём коде, при сбое выполняется повтор, а неудачные вызовы фиксируются.\n\nНикогда не делайте гарантию вендора своим уровнем надёжности.\n\nНапишите SDR, и я пришлю в личные сообщения, как я это сделал.\n\nИсточники: notebookcheck.net, news.ycombinator.com\n\n#AIengineering #LLM #AIagents #StructuredOutputs #AIinProduction"
+        }
+      }
+    },
     {
       "slug": "2026-12-23-opus-5-6-retention-and-vendor-contracts",
       "data": "2026-12-23",
