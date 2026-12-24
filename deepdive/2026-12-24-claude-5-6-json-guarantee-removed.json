@@ -1,0 +1,108 @@
+{
+  "slug": "2026-12-24-claude-5-6-json-guarantee-removed",
+  "topic": "JSON FAILURES",
+  "keyword": "SDR",
+  "hook": {
+    "claim": "\"No guaranteed JSON.\"",
+    "line": "Now the numbers around it.",
+    "say": "This morning I said Claude 5.6 dropped guaranteed JSON and bills you for failed schema replies. I went back in to check the numbers."
+  },
+  "findings": [
+    {
+      "label": "BILLED",
+      "big": "142",
+      "headline": "Tokens billed on one failed Opus 5.6 schema test",
+      "detail": "Same test on Sonnet 5.6 billed 269 tokens. Opus 5.5 and Sonnet 5.5 refused it up front with a 400 error.",
+      "bars": [
+        {
+          "label": "Opus 5.6 billed tokens",
+          "value": 142,
+          "display": "142",
+          "kind": "accent"
+        },
+        {
+          "label": "Sonnet 5.6 billed tokens",
+          "value": 269,
+          "display": "269",
+          "kind": "solid"
+        }
+      ],
+      "source": 1,
+      "evidence": "Opus 5.6 and Sonnet 5.6 both stopped with schema_enforcement_failed and billed me for the tokens, 142 on Opus and 269 on Sonnet.",
+      "say": "First, one developer test of a failing schema billed 142 tokens on Opus 5.6 and 269 on Sonnet 5.6. Small, but real.",
+      "status": "confirmed"
+    },
+    {
+      "label": "PRICE",
+      "big": "$20",
+      "headline": "Opus 5.6 output price per million tokens",
+      "detail": "OpenAI's GPT-6.3 Astra charges double at short context, so the failed-call bill depends on the model.",
+      "bars": [
+        {
+          "label": "Opus 5.6 output $ per 1M tokens",
+          "value": 20,
+          "display": "$20",
+          "kind": "accent"
+        },
+        {
+          "label": "GPT-6.3 Astra output $ per 1M tokens",
+          "value": 40,
+          "display": "$40",
+          "kind": "solid"
+        }
+      ],
+      "source": 2,
+      "evidence": "Astra short-context standard rates are $8/$40.",
+      "say": "Second, Opus 5.6 lists at twenty dollars per million output tokens. GPT-6.3 Astra charges forty at short context.",
+      "status": "confirmed"
+    },
+    {
+      "label": "VERBOSITY",
+      "big": "200k",
+      "headline": "Output tokens Opus 5.6 used per benchmark task",
+      "detail": "Artificial Analysis puts the median model at 62.8k. More tokens generated means more tokens billed.",
+      "bars": [
+        {
+          "label": "Opus 5.6 output tokens per task (k)",
+          "value": 200,
+          "display": "200k",
+          "kind": "accent"
+        },
+        {
+          "label": "Median model output tokens per task (k)",
+          "value": 62.8,
+          "display": "62.8k",
+          "kind": "solid"
+        }
+      ],
+      "source": 3,
+      "evidence": "it generated 200k output tokens per task, which is very verbose in comparison to the median of 62.8k",
+      "say": "Third, Artificial Analysis saw Opus 5.6 write 200k output tokens per task, against a median of 62.8k. Verbose models bill more.",
+      "status": "confirmed"
+    }
+  ],
+  "take": {
+    "headline": "Measure cost per good result.",
+    "say": "My take: Measure instead of assuming. Track billed tokens per successful output, not per call, and test that before you switch any model in production."
+  },
+  "sources": [
+    {
+      "n": 1,
+      "title": "Sulat AI & Tech News: Claude 5.6 structured outputs, what changed and how to fix it",
+      "url": "https://news.sulat.com/2026/12/23/claude-structured-outputs/"
+    },
+    {
+      "n": 2,
+      "title": "ParthSkills: Claude Opus 5.6 vs GPT-6.3 Astra, Benchmarks & Pricing",
+      "url": "https://parthskills.com/blog/claude-opus-5-6-vs-gpt-6-3-astra"
+    },
+    {
+      "n": 3,
+      "title": "Artificial Analysis: Claude Opus 5.6 Intelligence, Performance & Price",
+      "url": "https://artificialanalysis.ai/models/claude-opus-5-6"
+    }
+  ],
+  "caption": "This morning: Claude 5.6 no longer guarantees valid JSON, and failed schema replies are billed.\n\nI checked again. One developer test billed 142 tokens on Opus 5.6 and 269 on Sonnet 5.6 for failures. Opus 5.6 output costs $20 per million tokens, against $40 for GPT-6.3 Astra. Artificial Analysis saw 200k output tokens per task, versus a 62.8k median.\n\nMy take: measure instead of assuming. Track the cost per good result, not per call.\n\nComment SDR and I will send you the details by DM.\n\nSources in the first comment.",
+  "first_comment": "Sources:\n[1] Sulat AI & Tech News: Claude 5.6 structured outputs, what changed and how to fix it — https://news.sulat.com/2026/12/23/claude-structured-outputs/\n[2] ParthSkills: Claude Opus 5.6 vs GPT-6.3 Astra, Benchmarks & Pricing — https://parthskills.com/blog/claude-opus-5-6-vs-gpt-6-3-astra\n[3] Artificial Analysis: Claude Opus 5.6 Intelligence, Performance & Price — https://artificialanalysis.ai/models/claude-opus-5-6\n\nvssolutions.io",
+  "gerado_em": "2026-12-24T13:00:32.407Z"
+}
