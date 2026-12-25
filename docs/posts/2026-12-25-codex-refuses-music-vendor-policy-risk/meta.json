@@ -1,0 +1,39 @@
+{
+  "slug": "2026-12-25-codex-refuses-music-vendor-policy-risk",
+  "slides": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png",
+    "7.png"
+  ],
+  "slides_jpg": [
+    "1.jpg",
+    "2.jpg",
+    "3.jpg",
+    "4.jpg",
+    "5.jpg",
+    "6.jpg",
+    "7.jpg"
+  ],
+  "story": "story.png",
+  "story_jpg": "story.jpg",
+  "caption": "Codex now refuses to compose original music. A GitHub issue says that after a new Sound plugin arrived, the agent stopped writing MIDI, notation or code-based music. Users report it worked days earlier, and that turning the plugin off in config did not bring it back. The issue reached 487 points on Hacker News, and a second thread on the same ban reached 347.\n\nMusic is a niche case. The risk behind it is not. In practice, a vendor can change what its agent will do overnight, and the change often shows up as a polite refusal, not an error. Most companies do not monitor for that. They have no fallback model and no tests that rerun after a vendor update.\n\nThat is the dependency I manage on the AskMoses.AI development team. It is 100% agentic. Every dev works with Claude Code, and another Claude reviews the pull request. The human decides on business grounds, not technical ones. Deploys go on Vercel with 1-click rollback and daily backups.\n\nMy rule: measure instead of assuming. If an agent is in your stack, treat its behavior as something you test, not something you trust.\n\nComment CLAUDE and I'll DM you how I did it.\n\nSources: github.com\n\n#AI #AIAgents #VendorRisk #CodingAgents #AIinProduction",
+  "first_comment": "Sources: https://github.com/openai/codex/issues/70477\n\nvssolutions.io",
+  "en": {
+    "slides_jpg": [
+      "1.jpg",
+      "2.jpg",
+      "3.jpg",
+      "4.jpg",
+      "5.jpg",
+      "6.jpg",
+      "7.jpg"
+    ],
+    "pdf": "carousel-en.pdf",
+    "title": "Your coding agent can stop doing a job overnight",
+    "caption": "Codex now refuses to compose original music. A GitHub issue says that after a new Sound plugin arrived, the agent stopped writing MIDI, notation or code-based music. Users report it worked days earlier, and that turning the plugin off in config did not bring it back. The issue reached 487 points on Hacker News, and a second thread on the same ban reached 347.\n\nMusic is a niche case. The risk behind it is not. In practice, a vendor can change what its agent will do overnight, and the change often shows up as a polite refusal, not an error. Most companies do not monitor for that. They have no fallback model and no tests that rerun after a vendor update.\n\nThat is the dependency I manage on the AskMoses.AI development team. It is 100% agentic. Every dev works with Claude Code, and another Claude reviews the pull request. The human decides on business grounds, not technical ones. Deploys go on Vercel with 1-click rollback and daily backups.\n\nMy rule: measure instead of assuming. If an agent is in your stack, treat its behavior as something you test, not something you trust.\n\nComment CLAUDE and I'll DM you how I did it.\n\nSources: github.com\n\n#AI #AIAgents #VendorRisk #CodingAgents #AIinProduction"
+  }
+}

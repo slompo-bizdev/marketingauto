@@ -1,6 +1,151 @@
 {
-  "atualizado_em": "2026-12-24T09:32:49.152035Z",
+  "atualizado_em": "2026-12-25T09:32:14.345896Z",
   "posts": [
+    {
+      "slug": "2026-12-25-codex-refuses-music-vendor-policy-risk",
+      "data": "2026-12-25",
+      "titulo": "Your coding agent can stop doing a job overnight",
+      "subtitulo": "Codex now refuses to compose music. Users saw no warning.",
+      "tema": "Codex now refuses to compose music: vendor policy risk in your AI stack",
+      "tipo": "ponte",
+      "case_id": "agentic",
+      "palavra": "CLAUDE",
+      "valor": "Measure instead of assuming.",
+      "fontes": [
+        "https://github.com/openai/codex/issues/70477"
+      ],
+      "slides": [
+        {
+          "type": "hook",
+          "eyebrow": "AI ON THE RISE · CODEX POLICY RISK",
+          "headline": "Your coding agent can stop doing a job overnight",
+          "sub": "Codex now refuses to compose music. Users saw no warning."
+        },
+        {
+          "type": "text",
+          "eyebrow": "WHAT HAPPENED",
+          "headline": "Codex stopped writing original MIDI and notation",
+          "body": "A GitHub issue reports that after a new Sound plugin arrived, Codex refuses to compose music as MIDI, notation or code. Users say it worked days earlier. One says disabling the plugin in config did not restore it."
+        },
+        {
+          "type": "stat",
+          "eyebrow": "THE NUMBER",
+          "stat": "487",
+          "label": "Hacker News points for the GitHub issue on the Codex refusal",
+          "sub": "A second thread on the same ban reached 347 points."
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "THE REAL PROBLEM IN COMPANIES",
+          "headline": "What I see in companies: the vendor owns the rules",
+          "items": [
+            "The workflow runs on one agent, and nobody has a fallback model ready",
+            "Refusals look like normal answers, so nobody monitors for them",
+            "Nothing tests the agent's behavior again after a vendor update"
+          ]
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "I'VE ALREADY SOLVED THIS",
+          "headline": "The AskMoses.AI development team is 100% agentic",
+          "items": [
+            "Every dev works with Claude Code on the project",
+            "Another Claude reviews the pull request",
+            "The human decides on business grounds, not technical ones",
+            "Deploys on Vercel with 1-click rollback and daily backups"
+          ],
+          "highlight_last": true
+        },
+        {
+          "type": "text",
+          "eyebrow": "MY TAKE",
+          "headline": "Measure instead of assuming.",
+          "body": "Last week's behavior is not a guarantee. If your product depends on a coding agent, test what it will and won't do on a schedule. Track refusals. Keep a second model ready. Catch the policy change before your customers do."
+        },
+        {
+          "type": "cta",
+          "eyebrow": "WANT TO SEE HOW I DID IT?",
+          "headline": "Comment CLAUDE.",
+          "body": "I'll send you the step-by-step of this case by DM. I take AI off the drawing board and put it into production, with measured results.",
+          "button": "Comment CLAUDE · vssolutions.io"
+        }
+      ],
+      "legenda": "Codex now refuses to compose original music. A GitHub issue says that after a new Sound plugin arrived, the agent stopped writing MIDI, notation or code-based music. Users report it worked days earlier, and that turning the plugin off in config did not bring it back. The issue reached 487 points on Hacker News, and a second thread on the same ban reached 347.\n\nMusic is a niche case. The risk behind it is not. In practice, a vendor can change what its agent will do overnight, and the change often shows up as a polite refusal, not an error. Most companies do not monitor for that. They have no fallback model and no tests that rerun after a vendor update.\n\nThat is the dependency I manage on the AskMoses.AI development team. It is 100% agentic. Every dev works with Claude Code, and another Claude reviews the pull request. The human decides on business grounds, not technical ones. Deploys go on Vercel with 1-click rollback and daily backups.\n\nMy rule: measure instead of assuming. If an agent is in your stack, treat its behavior as something you test, not something you trust.\n\nComment CLAUDE and I'll DM you how I did it.\n\nSources: github.com\n\n#AI #AIAgents #VendorRisk #CodingAgents #AIinProduction",
+      "imagens": [
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-25-codex-refuses-music-vendor-policy-risk/1.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-25-codex-refuses-music-vendor-policy-risk/2.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-25-codex-refuses-music-vendor-policy-risk/3.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-25-codex-refuses-music-vendor-policy-risk/4.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-25-codex-refuses-music-vendor-policy-risk/5.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-25-codex-refuses-music-vendor-policy-risk/6.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-25-codex-refuses-music-vendor-policy-risk/7.jpg"
+      ],
+      "capa": "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-25-codex-refuses-music-vendor-policy-risk/1.jpg",
+      "gerado_em": "2026-12-25T09:30:55.952Z",
+      "traducoes": {
+        "en": {
+          "titulo": "Your coding agent can stop doing a job overnight",
+          "subtitulo": "Codex now refuses to compose music. Users saw no warning.",
+          "slides": [
+            {
+              "type": "hook",
+              "eyebrow": "AI ON THE RISE · CODEX POLICY RISK",
+              "headline": "Your coding agent can stop doing a job overnight",
+              "sub": "Codex now refuses to compose music. Users saw no warning."
+            },
+            {
+              "type": "text",
+              "eyebrow": "WHAT HAPPENED",
+              "headline": "Codex stopped writing original MIDI and notation",
+              "body": "A GitHub issue reports that after a new Sound plugin arrived, Codex refuses to compose music as MIDI, notation or code. Users say it worked days earlier. One says disabling the plugin in config did not restore it."
+            },
+            {
+              "type": "stat",
+              "eyebrow": "THE NUMBER",
+              "stat": "487",
+              "label": "Hacker News points for the GitHub issue on the Codex refusal",
+              "sub": "A second thread on the same ban reached 347 points."
+            },
+            {
+              "type": "bullets",
+              "eyebrow": "THE REAL PROBLEM IN COMPANIES",
+              "headline": "What I see in companies: the vendor owns the rules",
+              "items": [
+                "The workflow runs on one agent, and nobody has a fallback model ready",
+                "Refusals look like normal answers, so nobody monitors for them",
+                "Nothing tests the agent's behavior again after a vendor update"
+              ]
+            },
+            {
+              "type": "bullets",
+              "eyebrow": "I'VE ALREADY SOLVED THIS",
+              "headline": "The AskMoses.AI development team is 100% agentic",
+              "items": [
+                "Every dev works with Claude Code on the project",
+                "Another Claude reviews the pull request",
+                "The human decides on business grounds, not technical ones",
+                "Deploys on Vercel with 1-click rollback and daily backups"
+              ],
+              "highlight_last": true
+            },
+            {
+              "type": "text",
+              "eyebrow": "MY TAKE",
+              "headline": "Measure instead of assuming.",
+              "body": "Last week's behavior is not a guarantee. If your product depends on a coding agent, test what it will and won't do on a schedule. Track refusals. Keep a second model ready. Catch the policy change before your customers do."
+            },
+            {
+              "type": "cta",
+              "eyebrow": "WANT TO SEE HOW I DID IT?",
+              "headline": "Comment CLAUDE.",
+              "body": "I'll send you the step-by-step of this case by DM. I take AI off the drawing board and put it into production, with measured results.",
+              "button": "Comment CLAUDE · vssolutions.io"
+            }
+          ],
+          "legenda": "Codex now refuses to compose original music. A GitHub issue says that after a new Sound plugin arrived, the agent stopped writing MIDI, notation or code-based music. Users report it worked days earlier, and that turning the plugin off in config did not bring it back. The issue reached 487 points on Hacker News, and a second thread on the same ban reached 347.\n\nMusic is a niche case. The risk behind it is not. In practice, a vendor can change what its agent will do overnight, and the change often shows up as a polite refusal, not an error. Most companies do not monitor for that. They have no fallback model and no tests that rerun after a vendor update.\n\nThat is the dependency I manage on the AskMoses.AI development team. It is 100% agentic. Every dev works with Claude Code, and another Claude reviews the pull request. The human decides on business grounds, not technical ones. Deploys go on Vercel with 1-click rollback and daily backups.\n\nMy rule: measure instead of assuming. If an agent is in your stack, treat its behavior as something you test, not something you trust.\n\nComment CLAUDE and I'll DM you how I did it.\n\nSources: github.com\n\n#AI #AIAgents #VendorRisk #CodingAgents #AIinProduction"
+        }
+      }
+    },
     {
       "slug": "2026-12-24-claude-5-6-json-guarantee-removed",
       "data": "2026-12-24",
