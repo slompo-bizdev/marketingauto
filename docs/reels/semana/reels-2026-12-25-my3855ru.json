@@ -1,0 +1,10 @@
+{
+  "slug": "reels-2026-12-25-my3855ru",
+  "video": "reels-2026-12-25-my3855ru.mp4",
+  "duracao": 21.01,
+  "velocidade": 1.125,
+  "legenda": "Companies are building AI pipelines that depend on one vendor's rules. The fix is control: keep model portability, a fallback model, a zero-data-retention path, and validate every structured output in your own code.\n\nThis week's news:\n→ Opus 5.5 refuses 'biology-adjacent' code, a vendor-policy risk\n→ Claude Opus 5.6 requires data retention by default\n→ Claude 5.6 drops guaranteed JSON outputs and bills for failed parsing\n→ EY: AI value is lost where work hasn't been redesigned\n\nFull analysis on the blog: vssolutions.io\n\n#AIStrategy #AIGovernance #VendorRisk #EnterpriseAI #DataPrivacy",
+  "cenas": 3,
+  "legenda_palavra_a_palavra": true,
+  "abertura": true
+}
