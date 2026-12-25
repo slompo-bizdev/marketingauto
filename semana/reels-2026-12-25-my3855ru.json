@@ -1,0 +1,16 @@
+{
+  "slug": "reels-2026-12-25-my3855ru",
+  "video": "semana/reels-2026-12-25-my3855ru-raw.mp4",
+  "titulo": "The week in AI",
+  "gancho": "One AI vendor controls your pipeline",
+  "roteiro": "Vendor changes can break your AI pipeline overnight.\nBuild model portability, monitor refusals, validate every output in your own code, and keep a fallback model ready.\nGo deeper on my blog, vssolutions.io.",
+  "posts": [
+    "2026-12-19-gpt-live-1-2-video-and-the-catalog",
+    "2026-12-20-vendor-policy-risk-in-your-ai-stack",
+    "2026-12-21-ey-ai-value-lost-without-redesign",
+    "2026-12-23-opus-5-6-retention-and-vendor-contracts",
+    "2026-12-24-claude-5-6-json-guarantee-removed"
+  ],
+  "legenda": "Companies are building AI pipelines that depend on one vendor's rules. The fix is control: keep model portability, a fallback model, a zero-data-retention path, and validate every structured output in your own code.\n\nThis week's news:\n→ Opus 5.5 refuses 'biology-adjacent' code, a vendor-policy risk\n→ Claude Opus 5.6 requires data retention by default\n→ Claude 5.6 drops guaranteed JSON outputs and bills for failed parsing\n→ EY: AI value is lost where work hasn't been redesigned\n\nFull analysis on the blog: vssolutions.io\n\n#AIStrategy #AIGovernance #VendorRisk #EnterpriseAI #DataPrivacy",
+  "abertura": "aberturas/circuito-macro-03.mp4"
+}
