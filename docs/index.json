@@ -1,6 +1,151 @@
 {
-  "atualizado_em": "2026-12-25T09:32:14.345896Z",
+  "atualizado_em": "2026-12-26T09:32:25.625616Z",
   "posts": [
+    {
+      "slug": "2026-12-26-utm-source-chatgpt-com-proves-little",
+      "data": "2026-12-26",
+      "titulo": "A ChatGPT tag on a visit does not prove ChatGPT cited you",
+      "subtitulo": "A new paper tested what utm_source=chatgpt.com really shows.",
+      "tema": "What does utm_source=chatgpt.com prove? Measuring AI search traffic honestly",
+      "tipo": "ponte",
+      "case_id": "geo",
+      "palavra": "GEO",
+      "valor": "Measure instead of assuming.",
+      "fontes": [
+        "https://huggingface.co/papers/2612.28568"
+      ],
+      "slides": [
+        {
+          "type": "hook",
+          "eyebrow": "AI ON THE RISE · AI SEARCH TRAFFIC",
+          "headline": "A ChatGPT tag on a visit does not prove ChatGPT cited you",
+          "sub": "A new paper tested what utm_source=chatgpt.com really shows."
+        },
+        {
+          "type": "text",
+          "eyebrow": "WHAT HAPPENED",
+          "headline": "A paper tested the tag marketers use as proof of citation",
+          "body": "The author tested it on one small site, with each plan written down before the first test. Pasted addresses came back from ChatGPT with the tag, even for pages that return a 404. Anyone can also add the tag by hand. So a tagged visit alone does not show a citation."
+        },
+        {
+          "type": "stat",
+          "eyebrow": "THE NUMBER",
+          "stat": "5 of 5",
+          "label": "Pasted 404 addresses came back from ChatGPT with the tag",
+          "sub": "Same result for pages with no matching request in the available CDN logs."
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "THE REAL PROBLEM IN COMPANIES",
+          "headline": "What I see in companies: AI search budgets run on weak signals",
+          "items": [
+            "A referral tag in analytics gets reported as proof that AI search works.",
+            "Crawling, real questions and citation clicks all get mixed in one number.",
+            "Nobody owns the measurement, so the budget gets defended with guesses."
+          ],
+          "highlight_last": false
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "I'VE ALREADY SOLVED THIS",
+          "headline": "For one of Brazil's largest cosmetics companies, I measured it myself",
+          "items": [
+            "Annual report rebuilt to be read and cited by ChatGPT, Claude and Perplexity.",
+            "In 15 days: 1,427 AI crawler reads from 8 engines, 553 real questions.",
+            "60 people reached the site by clicking an AI citation, counted in our own logs."
+          ],
+          "highlight_last": true
+        },
+        {
+          "type": "text",
+          "eyebrow": "MY TAKE",
+          "headline": "Measure instead of assuming.",
+          "body": "A tag is a hint, not evidence. If you invest in AI search visibility, you need your own logs that separate crawling, real questions and citation clicks. Without that, you are reporting a story. With it, you are reporting what actually happened."
+        },
+        {
+          "type": "cta",
+          "eyebrow": "WANT TO SEE HOW I DID IT?",
+          "headline": "Comment GEO.",
+          "body": "I'll send you the step-by-step of this case by DM. I take AI off the drawing board and put it into production, with measured results.",
+          "button": "Comment GEO · vssolutions.io"
+        }
+      ],
+      "legenda": "A new paper asks a simple question: what does utm_source=chatgpt.com on a visit actually prove?\n\nMany marketers read it as a sign that ChatGPT cited their page. The author tested that on one small site, with each plan written down before the first test. Every click on a link in a ChatGPT answer that opened the page carried the tag (20 of 20). But when an address was pasted into the chat and asked for back, the returned link was also tagged, even for addresses that return a 404 (5 of 5). In the same setup, clicks from Claude's web app carried neither a tag nor a referrer. These are counts from one site, so they are descriptive.\n\nIn practice, this suggests the tag is a weak signal. It is not proof of citation.\n\nWhat I see in companies is that AI search budgets get defended with exactly these signals. Crawling, real questions and citation clicks end up in the same number.\n\nThat is why, for one of Brazil's largest cosmetics companies, I built the measurement in-house. In 15 days: 1,427 reads by AI crawlers from 8 engines, 553 searches triggered by a real person asking a question, and 60 people who reached the site by clicking an AI citation.\n\nMeasure instead of assuming.\n\nComment GEO and I'll DM you how I did it.\n\nSources: huggingface.co\n\n#AISearch #GEO #ChatGPT #Analytics #AIinProduction",
+      "imagens": [
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-26-utm-source-chatgpt-com-proves-little/1.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-26-utm-source-chatgpt-com-proves-little/2.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-26-utm-source-chatgpt-com-proves-little/3.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-26-utm-source-chatgpt-com-proves-little/4.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-26-utm-source-chatgpt-com-proves-little/5.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-26-utm-source-chatgpt-com-proves-little/6.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-26-utm-source-chatgpt-com-proves-little/7.jpg"
+      ],
+      "capa": "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-26-utm-source-chatgpt-com-proves-little/1.jpg",
+      "gerado_em": "2026-12-26T09:31:04.922Z",
+      "traducoes": {
+        "en": {
+          "titulo": "A ChatGPT tag on a visit does not prove ChatGPT cited you",
+          "subtitulo": "A new paper tested what utm_source=chatgpt.com really shows.",
+          "slides": [
+            {
+              "type": "hook",
+              "eyebrow": "AI ON THE RISE · AI SEARCH TRAFFIC",
+              "headline": "A ChatGPT tag on a visit does not prove ChatGPT cited you",
+              "sub": "A new paper tested what utm_source=chatgpt.com really shows."
+            },
+            {
+              "type": "text",
+              "eyebrow": "WHAT HAPPENED",
+              "headline": "A paper tested the tag marketers use as proof of citation",
+              "body": "The author tested it on one small site, with each plan written down before the first test. Pasted addresses came back from ChatGPT with the tag, even for pages that return a 404. Anyone can also add the tag by hand. So a tagged visit alone does not show a citation."
+            },
+            {
+              "type": "stat",
+              "eyebrow": "THE NUMBER",
+              "stat": "5 of 5",
+              "label": "Pasted 404 addresses came back from ChatGPT with the tag",
+              "sub": "Same result for pages with no matching request in the available CDN logs."
+            },
+            {
+              "type": "bullets",
+              "eyebrow": "THE REAL PROBLEM IN COMPANIES",
+              "headline": "What I see in companies: AI search budgets run on weak signals",
+              "items": [
+                "A referral tag in analytics gets reported as proof that AI search works.",
+                "Crawling, real questions and citation clicks all get mixed in one number.",
+                "Nobody owns the measurement, so the budget gets defended with guesses."
+              ],
+              "highlight_last": false
+            },
+            {
+              "type": "bullets",
+              "eyebrow": "I'VE ALREADY SOLVED THIS",
+              "headline": "For one of Brazil's largest cosmetics companies, I measured it myself",
+              "items": [
+                "Annual report rebuilt to be read and cited by ChatGPT, Claude and Perplexity.",
+                "In 15 days: 1,427 AI crawler reads from 8 engines, 553 real questions.",
+                "60 people reached the site by clicking an AI citation, counted in our own logs."
+              ],
+              "highlight_last": true
+            },
+            {
+              "type": "text",
+              "eyebrow": "MY TAKE",
+              "headline": "Measure instead of assuming.",
+              "body": "A tag is a hint, not evidence. If you invest in AI search visibility, you need your own logs that separate crawling, real questions and citation clicks. Without that, you are reporting a story. With it, you are reporting what actually happened."
+            },
+            {
+              "type": "cta",
+              "eyebrow": "WANT TO SEE HOW I DID IT?",
+              "headline": "Comment GEO.",
+              "body": "I'll send you the step-by-step of this case by DM. I take AI off the drawing board and put it into production, with measured results.",
+              "button": "Comment GEO · vssolutions.io"
+            }
+          ],
+          "legenda": "A new paper asks a simple question: what does utm_source=chatgpt.com on a visit actually prove?\n\nMany marketers read it as a sign that ChatGPT cited their page. The author tested that on one small site, with each plan written down before the first test. Every click on a link in a ChatGPT answer that opened the page carried the tag (20 of 20). But when an address was pasted into the chat and asked for back, the returned link was also tagged, even for addresses that return a 404 (5 of 5). In the same setup, clicks from Claude's web app carried neither a tag nor a referrer. These are counts from one site, so they are descriptive.\n\nIn practice, this suggests the tag is a weak signal. It is not proof of citation.\n\nWhat I see in companies is that AI search budgets get defended with exactly these signals. Crawling, real questions and citation clicks end up in the same number.\n\nThat is why, for one of Brazil's largest cosmetics companies, I built the measurement in-house. In 15 days: 1,427 reads by AI crawlers from 8 engines, 553 searches triggered by a real person asking a question, and 60 people who reached the site by clicking an AI citation.\n\nMeasure instead of assuming.\n\nComment GEO and I'll DM you how I did it.\n\nSources: huggingface.co\n\n#AISearch #GEO #ChatGPT #Analytics #AIinProduction"
+        }
+      }
+    },
     {
       "slug": "2026-12-25-codex-refuses-music-vendor-policy-risk",
       "data": "2026-12-25",

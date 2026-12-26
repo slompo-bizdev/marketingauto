@@ -1,0 +1,39 @@
+{
+  "slug": "2026-12-26-utm-source-chatgpt-com-proves-little",
+  "slides": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png",
+    "7.png"
+  ],
+  "slides_jpg": [
+    "1.jpg",
+    "2.jpg",
+    "3.jpg",
+    "4.jpg",
+    "5.jpg",
+    "6.jpg",
+    "7.jpg"
+  ],
+  "story": "story.png",
+  "story_jpg": "story.jpg",
+  "caption": "A new paper asks a simple question: what does utm_source=chatgpt.com on a visit actually prove?\n\nMany marketers read it as a sign that ChatGPT cited their page. The author tested that on one small site, with each plan written down before the first test. Every click on a link in a ChatGPT answer that opened the page carried the tag (20 of 20). But when an address was pasted into the chat and asked for back, the returned link was also tagged, even for addresses that return a 404 (5 of 5). In the same setup, clicks from Claude's web app carried neither a tag nor a referrer. These are counts from one site, so they are descriptive.\n\nIn practice, this suggests the tag is a weak signal. It is not proof of citation.\n\nWhat I see in companies is that AI search budgets get defended with exactly these signals. Crawling, real questions and citation clicks end up in the same number.\n\nThat is why, for one of Brazil's largest cosmetics companies, I built the measurement in-house. In 15 days: 1,427 reads by AI crawlers from 8 engines, 553 searches triggered by a real person asking a question, and 60 people who reached the site by clicking an AI citation.\n\nMeasure instead of assuming.\n\nComment GEO and I'll DM you how I did it.\n\nSources: huggingface.co\n\n#AISearch #GEO #ChatGPT #Analytics #AIinProduction",
+  "first_comment": "Sources: https://huggingface.co/papers/2612.28568\n\nvssolutions.io",
+  "en": {
+    "slides_jpg": [
+      "1.jpg",
+      "2.jpg",
+      "3.jpg",
+      "4.jpg",
+      "5.jpg",
+      "6.jpg",
+      "7.jpg"
+    ],
+    "pdf": "carousel-en.pdf",
+    "title": "A ChatGPT tag on a visit does not prove ChatGPT cited you",
+    "caption": "A new paper asks a simple question: what does utm_source=chatgpt.com on a visit actually prove?\n\nMany marketers read it as a sign that ChatGPT cited their page. The author tested that on one small site, with each plan written down before the first test. Every click on a link in a ChatGPT answer that opened the page carried the tag (20 of 20). But when an address was pasted into the chat and asked for back, the returned link was also tagged, even for addresses that return a 404 (5 of 5). In the same setup, clicks from Claude's web app carried neither a tag nor a referrer. These are counts from one site, so they are descriptive.\n\nIn practice, this suggests the tag is a weak signal. It is not proof of citation.\n\nWhat I see in companies is that AI search budgets get defended with exactly these signals. Crawling, real questions and citation clicks end up in the same number.\n\nThat is why, for one of Brazil's largest cosmetics companies, I built the measurement in-house. In 15 days: 1,427 reads by AI crawlers from 8 engines, 553 searches triggered by a real person asking a question, and 60 people who reached the site by clicking an AI citation.\n\nMeasure instead of assuming.\n\nComment GEO and I'll DM you how I did it.\n\nSources: huggingface.co\n\n#AISearch #GEO #ChatGPT #Analytics #AIinProduction"
+  }
+}
