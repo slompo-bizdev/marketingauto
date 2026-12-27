@@ -1,0 +1,39 @@
+{
+  "slug": "2026-12-27-adoption-is-the-real-bottleneck",
+  "slides": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png",
+    "7.png"
+  ],
+  "slides_jpg": [
+    "1.jpg",
+    "2.jpg",
+    "3.jpg",
+    "4.jpg",
+    "5.jpg",
+    "6.jpg",
+    "7.jpg"
+  ],
+  "story": "story.png",
+  "story_jpg": "story.jpg",
+  "caption": "A Hacker News thread called 'Everyone is building something and no one is using anything' reached 1,666 points and 1,189 comments. The author's point: there is a supply and demand problem in software. Lots of things get built, very few get installed.\n\nIn practice, I see the same thing inside companies. The AI project gets built, the demo goes well, and then usage stalls. Nobody owns adoption, onboarding asks for too much, and the team tracks the launch instead of real use.\n\nI learned this firsthand with AskMoses.AI, the SaaS I built end to end and run as a contractor. 17 organizations in the US signed up and 6 actually use it. 11 of 17 never activated, because onboarding required a CRM and a rubric before delivering any value.\n\nShipping is cheap now. Usage is the scarce thing. So measure adoption from day one: who uses it weekly, and what changes.\n\nComment ADOPTION and I'll DM you how I did it.\n\nSources: news.ycombinator.com\n\n#AI #ProductManagement #AIAdoption #SaaS #B2B #Automation",
+  "first_comment": "Sources: https://news.ycombinator.com/item?id=51061881\n\nvssolutions.io",
+  "en": {
+    "slides_jpg": [
+      "1.jpg",
+      "2.jpg",
+      "3.jpg",
+      "4.jpg",
+      "5.jpg",
+      "6.jpg",
+      "7.jpg"
+    ],
+    "pdf": "carousel-en.pdf",
+    "title": "Everyone is building AI. Almost no one is using it.",
+    "caption": "A Hacker News thread called 'Everyone is building something and no one is using anything' reached 1,666 points and 1,189 comments. The author's point: there is a supply and demand problem in software. Lots of things get built, very few get installed.\n\nIn practice, I see the same thing inside companies. The AI project gets built, the demo goes well, and then usage stalls. Nobody owns adoption, onboarding asks for too much, and the team tracks the launch instead of real use.\n\nI learned this firsthand with AskMoses.AI, the SaaS I built end to end and run as a contractor. 17 organizations in the US signed up and 6 actually use it. 11 of 17 never activated, because onboarding required a CRM and a rubric before delivering any value.\n\nShipping is cheap now. Usage is the scarce thing. So measure adoption from day one: who uses it weekly, and what changes.\n\nComment ADOPTION and I'll DM you how I did it.\n\nSources: news.ycombinator.com\n\n#AI #ProductManagement #AIAdoption #SaaS #B2B #Automation"
+  }
+}
