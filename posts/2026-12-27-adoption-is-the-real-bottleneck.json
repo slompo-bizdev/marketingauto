@@ -1,0 +1,143 @@
+{
+  "slug": "2026-12-27-adoption-is-the-real-bottleneck",
+  "lang": "en",
+  "palette": [
+    "offwhite",
+    "black"
+  ],
+  "accent": "green",
+  "footer": "Victor Slompo · vssolutions.io",
+  "footer_last": "Victor Slompo · Florianópolis, Brazil · GMT-3",
+  "story_eyebrow": "QUESTION OF THE DAY",
+  "story_pergunta": "At your company, who checks whether the AI is actually used?",
+  "slides": [
+    {
+      "type": "hook",
+      "eyebrow": "AI ON THE RISE · ADOPTION",
+      "headline": "Everyone is building AI. Almost no one is using it.",
+      "sub": "Shipping got cheap. Getting people to use it did not."
+    },
+    {
+      "type": "text",
+      "eyebrow": "WHAT HAPPENED",
+      "headline": "A Hacker News thread hit the top spot with one complaint",
+      "body": "The thread 'Everyone is building something and no one is using anything' reached 1,666 points and 1,189 comments. The author describes a supply and demand problem: lots of projects released daily, very few people installing any of them."
+    },
+    {
+      "type": "stat",
+      "eyebrow": "THE NUMBER",
+      "stat": "1,666",
+      "label": "points on the Hacker News thread, the top item of the day",
+      "sub": "With 1,189 comments. The topic clearly hit a nerve."
+    },
+    {
+      "type": "bullets",
+      "eyebrow": "THE REAL PROBLEM IN COMPANIES",
+      "headline": "What I see in companies: the build gets funded, usage doesn't",
+      "items": [
+        "The pilot ships, but nobody owns getting people to use it",
+        "Onboarding asks for too much before the user sees any value",
+        "Success is tracked as launched, not as used every week"
+      ]
+    },
+    {
+      "type": "bullets",
+      "eyebrow": "I'VE ALREADY SOLVED THIS",
+      "headline": "AskMoses.AI, the SaaS I built end to end and run as a contractor",
+      "items": [
+        "17 organizations in the US signed up. 6 actually use it.",
+        "11 of 17 never activated: onboarding required a CRM and a rubric first.",
+        "Script Intelligence mines winning CRM calls into a weekly script (min. 3 calls)."
+      ],
+      "highlight_last": true
+    },
+    {
+      "type": "text",
+      "eyebrow": "MY TAKE",
+      "headline": "Launching is not the same as being used.",
+      "body": "Shipping is cheap now. Usage is the scarce thing. So I measure adoption from day one: who uses it weekly, and what changes for them. Launch metrics feel good, but they don't tell you if the product is working."
+    },
+    {
+      "type": "cta",
+      "eyebrow": "WANT TO SEE HOW I DID IT?",
+      "headline": "Comment ADOPTION.",
+      "body": "I'll send you the step-by-step of this case by DM. I take AI off the drawing board and put it into production, with measured results.",
+      "button": "Comment ADOPTION · vssolutions.io"
+    }
+  ],
+  "caption": "A Hacker News thread called 'Everyone is building something and no one is using anything' reached 1,666 points and 1,189 comments. The author's point: there is a supply and demand problem in software. Lots of things get built, very few get installed.\n\nIn practice, I see the same thing inside companies. The AI project gets built, the demo goes well, and then usage stalls. Nobody owns adoption, onboarding asks for too much, and the team tracks the launch instead of real use.\n\nI learned this firsthand with AskMoses.AI, the SaaS I built end to end and run as a contractor. 17 organizations in the US signed up and 6 actually use it. 11 of 17 never activated, because onboarding required a CRM and a rubric before delivering any value.\n\nShipping is cheap now. Usage is the scarce thing. So measure adoption from day one: who uses it weekly, and what changes.\n\nComment ADOPTION and I'll DM you how I did it.\n\nSources: news.ycombinator.com\n\n#AI #ProductManagement #AIAdoption #SaaS #B2B #Automation",
+  "first_comment": "Sources: https://news.ycombinator.com/item?id=51061881\n\nvssolutions.io",
+  "meta": {
+    "tema": "Everyone is building AI, no one is using it: why adoption is the real bottleneck",
+    "tipo": "ponte",
+    "case_id": "adocao",
+    "palavra": "ADOPTION",
+    "valor": "Launching is not the same as being used.",
+    "angulo": "Shipping is cheap now; the scarce thing is usage, so measure adoption (who uses it weekly, and what changes) from day one, not just launch metrics.",
+    "fontes": [
+      "https://news.ycombinator.com/item?id=51061881"
+    ],
+    "roteiro_reels": "[0-3s] A Hacker News thread hit 1,666 points saying everyone is building and no one is using. [3-20s] I built an AI sales-coaching SaaS. 17 organizations signed up, 6 actually use it. 11 never activated because onboarding asked for a CRM and a rubric first. Launching is not the same as being used. [20-30s] So measure adoption from day one: who uses it weekly, and what changes. Comment ADOPTION and I'll send you how I did it.",
+    "gerado_em": "2026-12-27T09:30:52.356Z"
+  },
+  "traducoes": {
+    "en": {
+      "slides": [
+        {
+          "type": "hook",
+          "eyebrow": "AI ON THE RISE · ADOPTION",
+          "headline": "Everyone is building AI. Almost no one is using it.",
+          "sub": "Shipping got cheap. Getting people to use it did not."
+        },
+        {
+          "type": "text",
+          "eyebrow": "WHAT HAPPENED",
+          "headline": "A Hacker News thread hit the top spot with one complaint",
+          "body": "The thread 'Everyone is building something and no one is using anything' reached 1,666 points and 1,189 comments. The author describes a supply and demand problem: lots of projects released daily, very few people installing any of them."
+        },
+        {
+          "type": "stat",
+          "eyebrow": "THE NUMBER",
+          "stat": "1,666",
+          "label": "points on the Hacker News thread, the top item of the day",
+          "sub": "With 1,189 comments. The topic clearly hit a nerve."
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "THE REAL PROBLEM IN COMPANIES",
+          "headline": "What I see in companies: the build gets funded, usage doesn't",
+          "items": [
+            "The pilot ships, but nobody owns getting people to use it",
+            "Onboarding asks for too much before the user sees any value",
+            "Success is tracked as launched, not as used every week"
+          ]
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "I'VE ALREADY SOLVED THIS",
+          "headline": "AskMoses.AI, the SaaS I built end to end and run as a contractor",
+          "items": [
+            "17 organizations in the US signed up. 6 actually use it.",
+            "11 of 17 never activated: onboarding required a CRM and a rubric first.",
+            "Script Intelligence mines winning CRM calls into a weekly script (min. 3 calls)."
+          ],
+          "highlight_last": true
+        },
+        {
+          "type": "text",
+          "eyebrow": "MY TAKE",
+          "headline": "Launching is not the same as being used.",
+          "body": "Shipping is cheap now. Usage is the scarce thing. So I measure adoption from day one: who uses it weekly, and what changes for them. Launch metrics feel good, but they don't tell you if the product is working."
+        },
+        {
+          "type": "cta",
+          "eyebrow": "WANT TO SEE HOW I DID IT?",
+          "headline": "Comment ADOPTION.",
+          "body": "I'll send you the step-by-step of this case by DM. I take AI off the drawing board and put it into production, with measured results.",
+          "button": "Comment ADOPTION · vssolutions.io"
+        }
+      ],
+      "caption": "A Hacker News thread called 'Everyone is building something and no one is using anything' reached 1,666 points and 1,189 comments. The author's point: there is a supply and demand problem in software. Lots of things get built, very few get installed.\n\nIn practice, I see the same thing inside companies. The AI project gets built, the demo goes well, and then usage stalls. Nobody owns adoption, onboarding asks for too much, and the team tracks the launch instead of real use.\n\nI learned this firsthand with AskMoses.AI, the SaaS I built end to end and run as a contractor. 17 organizations in the US signed up and 6 actually use it. 11 of 17 never activated, because onboarding required a CRM and a rubric before delivering any value.\n\nShipping is cheap now. Usage is the scarce thing. So measure adoption from day one: who uses it weekly, and what changes.\n\nComment ADOPTION and I'll DM you how I did it.\n\nSources: news.ycombinator.com\n\n#AI #ProductManagement #AIAdoption #SaaS #B2B #Automation"
+    }
+  }
+}
