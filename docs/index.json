@@ -1,6 +1,149 @@
 {
-  "atualizado_em": "2026-12-27T09:32:33.083215Z",
+  "atualizado_em": "2026-12-28T09:32:13.740721Z",
   "posts": [
+    {
+      "slug": "2026-12-28-steergen-agents-that-follow-policy",
+      "data": "2026-12-28",
+      "titulo": "Flagging a bad AI action after the fact is already too late",
+      "subtitulo": "A new paper asks agents to look ahead before they commit.",
+      "tema": "Agents that follow policy: SteerGen steers LLM agents across tool calls",
+      "tipo": "ponte",
+      "case_id": "sdr",
+      "palavra": "SDR",
+      "valor": "Measure instead of assuming.",
+      "fontes": [
+        "https://huggingface.co/papers/2612.39241"
+      ],
+      "slides": [
+        {
+          "type": "hook",
+          "eyebrow": "AI ON THE RISE · AGENT POLICY",
+          "headline": "Flagging a bad AI action after the fact is already too late",
+          "sub": "A new paper asks agents to look ahead before they commit."
+        },
+        {
+          "type": "text",
+          "eyebrow": "WHAT HAPPENED",
+          "headline": "SteerGen checks the future of each tool call, not just the last one",
+          "body": "The SteerGen paper says agents can commit to an action, like an erroneous order, before realizing they can't recover. Its monitor looks ahead, rejects risky calls, and suggests compliant alternatives or the steps needed first."
+        },
+        {
+          "type": "stat",
+          "eyebrow": "THE NUMBER",
+          "stat": "18.4 pp",
+          "label": "Max accuracy gain over the strongest baseline",
+          "sub": "Task-completion accuracy, on τ^2-bench and MANTRA, per the paper."
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "THE REAL PROBLEM IN COMPANIES",
+          "headline": "What I see in companies: policy lives in a PDF, not in the flow",
+          "items": [
+            "The rules are written for people. The agent only sees them as a loose prompt.",
+            "A bad action gets logged, but nobody shows the model the safe way forward.",
+            "Nobody measures how often the agent stays inside the rules."
+          ]
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "I'VE ALREADY SOLVED THIS",
+          "headline": "A building materials store in southern Brazil runs this on WhatsApp",
+          "items": [
+            "Rules are built in: no made-up specs, never reveals stock, never gives discounts.",
+            "The AI never sees the catalog: search hands it 8 results from 13,312 products.",
+            "65 out of 65 real customer questions found the right product."
+          ],
+          "highlight_last": true
+        },
+        {
+          "type": "text",
+          "eyebrow": "MY TAKE",
+          "headline": "Measure instead of assuming.",
+          "body": "An agent that talks to customers needs rules it can't skip, and a count of how often it stays inside them. In my case the flow is small: 9 nodes, one agent and three tools. Fewer moving parts make the rules easier to enforce and to test."
+        },
+        {
+          "type": "cta",
+          "eyebrow": "WANT TO SEE HOW I DID IT?",
+          "headline": "Comment SDR.",
+          "body": "I'll send you the step-by-step of this case by DM. I take AI off the drawing board and put it into production, with measured results.",
+          "button": "Comment SDR · vssolutions.io"
+        }
+      ],
+      "legenda": "A paper called SteerGen is trending on Hugging Face Papers. Its point: guardrails that only flag a bad action miss the future consequences. An agent can place an erroneous order before it realizes it can't recover. SteerGen checks whether a proposed tool call still allows a policy-compliant ending, and when it rejects one, it shows the model a way forward. The authors report up to 18.4 percentage points more task-completion accuracy than the strongest baseline.\n\nIn practice, this is the problem I see in companies. The policy exists, but only as text for humans. The agent improvises across several tool calls, and nobody measures how often it breaks the rules.\n\nThat is why I built the WhatsApp sales rep for a building materials store in southern Brazil with the rules inside the flow. The AI never sees the catalog: a simple search over 13,312 products hands it 8 results. The whole flow has 9 nodes: one agent and three tools. Rules: no made-up specs, never reveals stock, never gives discounts. Result: 65 out of 65 real customer questions found the right product.\n\nLaunching is not the same as being measured. Measure instead of assuming.\n\nComment SDR and I'll DM you how I did it.\n\nSources: huggingface.co\n\n#AIAgents #LLM #AIinProduction #WhatsAppAutomation #AIGovernance",
+      "imagens": [
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-28-steergen-agents-that-follow-policy/1.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-28-steergen-agents-that-follow-policy/2.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-28-steergen-agents-that-follow-policy/3.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-28-steergen-agents-that-follow-policy/4.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-28-steergen-agents-that-follow-policy/5.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-28-steergen-agents-that-follow-policy/6.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-28-steergen-agents-that-follow-policy/7.jpg"
+      ],
+      "capa": "https://slompo-bizdev.github.io/marketingauto/posts/2026-12-28-steergen-agents-that-follow-policy/1.jpg",
+      "gerado_em": "2026-12-28T09:30:55.414Z",
+      "traducoes": {
+        "en": {
+          "titulo": "Flagging a bad AI action after the fact is already too late",
+          "subtitulo": "A new paper asks agents to look ahead before they commit.",
+          "slides": [
+            {
+              "type": "hook",
+              "eyebrow": "AI ON THE RISE · AGENT POLICY",
+              "headline": "Flagging a bad AI action after the fact is already too late",
+              "sub": "A new paper asks agents to look ahead before they commit."
+            },
+            {
+              "type": "text",
+              "eyebrow": "WHAT HAPPENED",
+              "headline": "SteerGen checks the future of each tool call, not just the last one",
+              "body": "The SteerGen paper says agents can commit to an action, like an erroneous order, before realizing they can't recover. Its monitor looks ahead, rejects risky calls, and suggests compliant alternatives or the steps needed first."
+            },
+            {
+              "type": "stat",
+              "eyebrow": "THE NUMBER",
+              "stat": "18.4 pp",
+              "label": "Max accuracy gain over the strongest baseline",
+              "sub": "Task-completion accuracy, on τ^2-bench and MANTRA, per the paper."
+            },
+            {
+              "type": "bullets",
+              "eyebrow": "THE REAL PROBLEM IN COMPANIES",
+              "headline": "What I see in companies: policy lives in a PDF, not in the flow",
+              "items": [
+                "The rules are written for people. The agent only sees them as a loose prompt.",
+                "A bad action gets logged, but nobody shows the model the safe way forward.",
+                "Nobody measures how often the agent stays inside the rules."
+              ]
+            },
+            {
+              "type": "bullets",
+              "eyebrow": "I'VE ALREADY SOLVED THIS",
+              "headline": "A building materials store in southern Brazil runs this on WhatsApp",
+              "items": [
+                "Rules are built in: no made-up specs, never reveals stock, never gives discounts.",
+                "The AI never sees the catalog: search hands it 8 results from 13,312 products.",
+                "65 out of 65 real customer questions found the right product."
+              ],
+              "highlight_last": true
+            },
+            {
+              "type": "text",
+              "eyebrow": "MY TAKE",
+              "headline": "Measure instead of assuming.",
+              "body": "An agent that talks to customers needs rules it can't skip, and a count of how often it stays inside them. In my case the flow is small: 9 nodes, one agent and three tools. Fewer moving parts make the rules easier to enforce and to test."
+            },
+            {
+              "type": "cta",
+              "eyebrow": "WANT TO SEE HOW I DID IT?",
+              "headline": "Comment SDR.",
+              "body": "I'll send you the step-by-step of this case by DM. I take AI off the drawing board and put it into production, with measured results.",
+              "button": "Comment SDR · vssolutions.io"
+            }
+          ],
+          "legenda": "A paper called SteerGen is trending on Hugging Face Papers. Its point: guardrails that only flag a bad action miss the future consequences. An agent can place an erroneous order before it realizes it can't recover. SteerGen checks whether a proposed tool call still allows a policy-compliant ending, and when it rejects one, it shows the model a way forward. The authors report up to 18.4 percentage points more task-completion accuracy than the strongest baseline.\n\nIn practice, this is the problem I see in companies. The policy exists, but only as text for humans. The agent improvises across several tool calls, and nobody measures how often it breaks the rules.\n\nThat is why I built the WhatsApp sales rep for a building materials store in southern Brazil with the rules inside the flow. The AI never sees the catalog: a simple search over 13,312 products hands it 8 results. The whole flow has 9 nodes: one agent and three tools. Rules: no made-up specs, never reveals stock, never gives discounts. Result: 65 out of 65 real customer questions found the right product.\n\nLaunching is not the same as being measured. Measure instead of assuming.\n\nComment SDR and I'll DM you how I did it.\n\nSources: huggingface.co\n\n#AIAgents #LLM #AIinProduction #WhatsAppAutomation #AIGovernance"
+        }
+      }
+    },
     {
       "slug": "2026-12-27-adoption-is-the-real-bottleneck",
       "data": "2026-12-27",

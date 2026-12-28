@@ -1,0 +1,39 @@
+{
+  "slug": "2026-12-28-steergen-agents-that-follow-policy",
+  "slides": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png",
+    "7.png"
+  ],
+  "slides_jpg": [
+    "1.jpg",
+    "2.jpg",
+    "3.jpg",
+    "4.jpg",
+    "5.jpg",
+    "6.jpg",
+    "7.jpg"
+  ],
+  "story": "story.png",
+  "story_jpg": "story.jpg",
+  "caption": "A paper called SteerGen is trending on Hugging Face Papers. Its point: guardrails that only flag a bad action miss the future consequences. An agent can place an erroneous order before it realizes it can't recover. SteerGen checks whether a proposed tool call still allows a policy-compliant ending, and when it rejects one, it shows the model a way forward. The authors report up to 18.4 percentage points more task-completion accuracy than the strongest baseline.\n\nIn practice, this is the problem I see in companies. The policy exists, but only as text for humans. The agent improvises across several tool calls, and nobody measures how often it breaks the rules.\n\nThat is why I built the WhatsApp sales rep for a building materials store in southern Brazil with the rules inside the flow. The AI never sees the catalog: a simple search over 13,312 products hands it 8 results. The whole flow has 9 nodes: one agent and three tools. Rules: no made-up specs, never reveals stock, never gives discounts. Result: 65 out of 65 real customer questions found the right product.\n\nLaunching is not the same as being measured. Measure instead of assuming.\n\nComment SDR and I'll DM you how I did it.\n\nSources: huggingface.co\n\n#AIAgents #LLM #AIinProduction #WhatsAppAutomation #AIGovernance",
+  "first_comment": "Sources: https://huggingface.co/papers/2612.39241\n\nvssolutions.io",
+  "en": {
+    "slides_jpg": [
+      "1.jpg",
+      "2.jpg",
+      "3.jpg",
+      "4.jpg",
+      "5.jpg",
+      "6.jpg",
+      "7.jpg"
+    ],
+    "pdf": "carousel-en.pdf",
+    "title": "Flagging a bad AI action after the fact is already too late",
+    "caption": "A paper called SteerGen is trending on Hugging Face Papers. Its point: guardrails that only flag a bad action miss the future consequences. An agent can place an erroneous order before it realizes it can't recover. SteerGen checks whether a proposed tool call still allows a policy-compliant ending, and when it rejects one, it shows the model a way forward. The authors report up to 18.4 percentage points more task-completion accuracy than the strongest baseline.\n\nIn practice, this is the problem I see in companies. The policy exists, but only as text for humans. The agent improvises across several tool calls, and nobody measures how often it breaks the rules.\n\nThat is why I built the WhatsApp sales rep for a building materials store in southern Brazil with the rules inside the flow. The AI never sees the catalog: a simple search over 13,312 products hands it 8 results. The whole flow has 9 nodes: one agent and three tools. Rules: no made-up specs, never reveals stock, never gives discounts. Result: 65 out of 65 real customer questions found the right product.\n\nLaunching is not the same as being measured. Measure instead of assuming.\n\nComment SDR and I'll DM you how I did it.\n\nSources: huggingface.co\n\n#AIAgents #LLM #AIinProduction #WhatsAppAutomation #AIGovernance"
+  }
+}
