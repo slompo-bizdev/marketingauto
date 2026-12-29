@@ -1,0 +1,39 @@
+{
+  "slug": "2026-12-29-claude-desktop-hidden-device-check",
+  "slides": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png",
+    "7.png"
+  ],
+  "slides_jpg": [
+    "1.jpg",
+    "2.jpg",
+    "3.jpg",
+    "4.jpg",
+    "5.jpg",
+    "6.jpg",
+    "7.jpg"
+  ],
+  "story": "story.png",
+  "story_jpg": "story.jpg",
+  "caption": "A hidden device check was found inside Claude Desktop. Anthropic's support article says it was a fraud prevention test on fewer than 10% of Free, Pro, Max and Ultra accounts, ran from December 15 to 27, and did not read chats or documents. It has been turned off and the code removed. Anthropic also says the code caused confusion about what data was collected, and that it will be more transparent in future tests. Team and Enterprise accounts were not included. But the support article notes that a personal plan on a work device could have been.\n\nThat is the real problem for companies. In my experience, AI apps reach employee machines before anyone defines what they may touch, and nobody keeps a record of it. When something like this surfaces, there is no log to check.\n\nI've dealt with this in production. At an enterprise account (US$5.5 million), we run a multi-agent platform where each tool has defined permissions and everything is logged. It delivered about 60% efficiency gain, and an audited defect log is required to run multi-agent in production.\n\nMy take: measure instead of assuming. Approved-software policy, network monitoring and contractual transparency come before the tool, not after.\n\nComment AGENTS and I'll DM you how I did it.\n\nSources: github.com, support.claude.com\n\n#AIGovernance #EnterpriseAI #AIAgents #Cybersecurity #AIinProduction",
+  "first_comment": "Sources: https://github.com/LayoutXML/Umber-Finch-check · https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude\n\nvssolutions.io",
+  "en": {
+    "slides_jpg": [
+      "1.jpg",
+      "2.jpg",
+      "3.jpg",
+      "4.jpg",
+      "5.jpg",
+      "6.jpg",
+      "7.jpg"
+    ],
+    "pdf": "carousel-en.pdf",
+    "title": "Your AI vendor's app may know more about your PC than you do",
+    "caption": "A hidden device check was found inside Claude Desktop. Anthropic's support article says it was a fraud prevention test on fewer than 10% of Free, Pro, Max and Ultra accounts, ran from December 15 to 27, and did not read chats or documents. It has been turned off and the code removed. Anthropic also says the code caused confusion about what data was collected, and that it will be more transparent in future tests. Team and Enterprise accounts were not included. But the support article notes that a personal plan on a work device could have been.\n\nThat is the real problem for companies. In my experience, AI apps reach employee machines before anyone defines what they may touch, and nobody keeps a record of it. When something like this surfaces, there is no log to check.\n\nI've dealt with this in production. At an enterprise account (US$5.5 million), we run a multi-agent platform where each tool has defined permissions and everything is logged. It delivered about 60% efficiency gain, and an audited defect log is required to run multi-agent in production.\n\nMy take: measure instead of assuming. Approved-software policy, network monitoring and contractual transparency come before the tool, not after.\n\nComment AGENTS and I'll DM you how I did it.\n\nSources: github.com, support.claude.com\n\n#AIGovernance #EnterpriseAI #AIAgents #Cybersecurity #AIinProduction"
+  }
+}
