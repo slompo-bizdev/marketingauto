@@ -1,0 +1,69 @@
+{
+  "slug": "2026-12-29-claude-desktop-hidden-device-check",
+  "topic": "UMBER FINCH",
+  "keyword": "AGENTS",
+  "hook": {
+    "claim": "\"Fewer than 10%.\"",
+    "line": "Now the numbers around it.",
+    "say": "This morning I covered the hidden device check in Claude Desktop. Anthropic says it reached under 10% of accounts and read no chats. I went back in to check."
+  },
+  "findings": [
+    {
+      "label": "QUERIES",
+      "big": "153",
+      "headline": "System queries the hidden module could run",
+      "detail": "Found by LiteLoaderCC, an unofficial Claude Desktop plugin project, in offline testing of the encrypted file.",
+      "bars": [],
+      "source": 1,
+      "evidence": "It made 153 queries and produced a report with 136 fields.",
+      "say": "First, independent developers who opened the encrypted file counted 153 separate queries the module could run on a computer.",
+      "status": "confirmed"
+    },
+    {
+      "label": "REPORT",
+      "big": "136",
+      "headline": "Data fields in the report it could build",
+      "detail": "Offline test. It shows what the module could ask, not what real users sent to Anthropic.",
+      "bars": [],
+      "source": 2,
+      "evidence": "a developer uncovers 153 system queries and a 136-field report in offline testing.",
+      "say": "Second, that offline test produced a report with 136 data fields, including device identifiers. Whether real users sent all of it is still unverified.",
+      "status": "confirmed"
+    },
+    {
+      "label": "INPUT",
+      "big": "5 sec",
+      "headline": "Window it counted keyboard and mouse events",
+      "detail": "It did not record which keys were pressed. Exact file: umber-finch.bin, 255,597 bytes in build 20.3155.1.",
+      "bars": [],
+      "source": 1,
+      "evidence": "One counted keyboard and mouse events in the Claude window over five seconds, without recording which keys were pressed.",
+      "say": "Third, one check counted keyboard and mouse activity in the Claude window for five seconds. It did not record which keys you pressed.",
+      "status": "confirmed"
+    }
+  ],
+  "take": {
+    "headline": "A claim is not a log.",
+    "say": "My take: the module is gone, but only outside researchers could tell us what it did. Run your own logs before trusting any vendor."
+  },
+  "sources": [
+    {
+      "n": 1,
+      "title": "The Next Web, Anthropic removes hidden Claude Desktop device check",
+      "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic"
+    },
+    {
+      "n": 2,
+      "title": "Wccftech, Claude Desktop caught probing PCs with hidden device check",
+      "url": "https://wccftech.com/anthropics-claude-desktop-caught-probing-pcs-with-hidden-device-check-module-153-system-queries-uncovered-before-company-pulls-the-plug/"
+    },
+    {
+      "n": 3,
+      "title": "ShiftDelete.Net, Claude Desktop update removes umber-finch device check",
+      "url": "https://shiftdelete.net/en/claude-desktop-umber-finch-device-check-removed"
+    }
+  ],
+  "caption": "This morning I covered the hidden device check found in Claude Desktop. Anthropic says it was a fraud test on under 10% of personal accounts, did not read chats, and is now removed.\n\nI went back in for new numbers. Independent developers counted 153 queries the module could run. The offline report had 136 fields. One check counted keyboard and mouse events for 5 seconds.\n\nMy take: the module is gone, but outsiders had to tell us what it did. Measure what runs on your machines instead of assuming.\n\nComment AGENTS and I will send you the details by DM.\n\nSources in the first comment.",
+  "first_comment": "Sources:\n[1] The Next Web, Anthropic removes hidden Claude Desktop device check — https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic\n[2] Wccftech, Claude Desktop caught probing PCs with hidden device check — https://wccftech.com/anthropics-claude-desktop-caught-probing-pcs-with-hidden-device-check-module-153-system-queries-uncovered-before-company-pulls-the-plug/\n[3] ShiftDelete.Net, Claude Desktop update removes umber-finch device check — https://shiftdelete.net/en/claude-desktop-umber-finch-device-check-removed\n\nvssolutions.io",
+  "gerado_em": "2026-12-29T13:00:20.559Z"
+}
