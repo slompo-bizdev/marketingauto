@@ -1,0 +1,204 @@
+{
+  "slug": "2026-12-29-claude-desktop-hidden-device-check",
+  "lang": "en",
+  "palette": [
+    "tiffany",
+    "yellow",
+    "red",
+    "black"
+  ],
+  "accent": "tiffany",
+  "footer": "Victor Slompo · vssolutions.io",
+  "footer_last": "Victor Slompo · Florianópolis, Brazil · GMT-3",
+  "story_eyebrow": "QUESTION OF THE DAY",
+  "story_pergunta": "At your company, who decides which AI apps run on work laptops?",
+  "slides": [
+    {
+      "type": "hook",
+      "eyebrow": "AI ON THE RISE · CLAUDE DESKTOP",
+      "headline": "Your AI vendor's app may know more about your PC than you do",
+      "sub": "A hidden device check shipped inside Claude Desktop."
+    },
+    {
+      "type": "text",
+      "eyebrow": "WHAT HAPPENED",
+      "headline": "A hidden device check was found inside Claude Desktop",
+      "body": "Researchers found an encrypted module called Umber Finch. Anthropic says it was a fraud prevention test on some personal accounts, ran December 15 to 27, did not read chats, and has been removed. It admits the code caused confusion."
+    },
+    {
+      "type": "stat",
+      "eyebrow": "THE NUMBER",
+      "stat": "10%",
+      "label": "Share of Free, Pro, Max and Ultra accounts the test reached (at most)",
+      "sub": "Anthropic: fewer than 10%. Not run on Team or Enterprise accounts."
+    },
+    {
+      "type": "bullets",
+      "eyebrow": "THE REAL PROBLEM IN COMPANIES",
+      "headline": "What I see in companies: nobody owns the AI footprint",
+      "items": [
+        "Employees install AI apps on work machines, and IT finds out later, if ever",
+        "Personal accounts on work devices sit outside any policy or contract",
+        "Nobody logs what an AI tool touches, so nobody can answer an audit"
+      ]
+    },
+    {
+      "type": "bullets",
+      "eyebrow": "I'VE ALREADY SOLVED THIS",
+      "headline": "Governing AI tools in production at an enterprise account",
+      "items": [
+        "Multi-agent platform running in production at a US$5.5 million account",
+        "We defined what each tool may touch and logged it",
+        "About 60% efficiency gain, with an audited defect log required"
+      ],
+      "highlight_last": true
+    },
+    {
+      "type": "text",
+      "eyebrow": "MY TAKE",
+      "headline": "Measure instead of assuming.",
+      "body": "Anthropic says the test did not read chats. Without your own logs, that stays a claim you can't verify. Before any AI tool reaches employee machines: an approved-software policy, network monitoring and contractual transparency."
+    },
+    {
+      "type": "cta",
+      "eyebrow": "WANT TO SEE HOW I DID IT?",
+      "headline": "Comment AGENTS.",
+      "body": "I'll send you the step-by-step of this case by DM. I take AI off the drawing board and put it into production, with measured results.",
+      "button": "Comment AGENTS · vssolutions.io"
+    }
+  ],
+  "caption": "A hidden device check was found inside Claude Desktop. Anthropic's support article says it was a fraud prevention test on fewer than 10% of Free, Pro, Max and Ultra accounts, ran from December 15 to 27, and did not read chats or documents. It has been turned off and the code removed. Anthropic also says the code caused confusion about what data was collected, and that it will be more transparent in future tests. Team and Enterprise accounts were not included. But the support article notes that a personal plan on a work device could have been.\n\nThat is the real problem for companies. In my experience, AI apps reach employee machines before anyone defines what they may touch, and nobody keeps a record of it. When something like this surfaces, there is no log to check.\n\nI've dealt with this in production. At an enterprise account (US$5.5 million), we run a multi-agent platform where each tool has defined permissions and everything is logged. It delivered about 60% efficiency gain, and an audited defect log is required to run multi-agent in production.\n\nMy take: measure instead of assuming. Approved-software policy, network monitoring and contractual transparency come before the tool, not after.\n\nComment AGENTS and I'll DM you how I did it.\n\nSources: github.com, support.claude.com\n\n#AIGovernance #EnterpriseAI #AIAgents #Cybersecurity #AIinProduction",
+  "first_comment": "Sources: https://github.com/LayoutXML/Umber-Finch-check · https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude\n\nvssolutions.io",
+  "meta": {
+    "tema": "Claude Desktop ran hidden device checks on users' PCs: audit your AI vendor's footprint",
+    "tipo": "ponte",
+    "case_id": "enterprise",
+    "palavra": "AGENTS",
+    "valor": "Measure instead of assuming.",
+    "angulo": "If a desktop AI app can run undisclosed system checks, companies need an approved-software policy, network monitoring and contractual transparency before any AI tool reaches employee machines.",
+    "fontes": [
+      "https://github.com/LayoutXML/Umber-Finch-check",
+      "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+    ],
+    "roteiro_reels": "[0-3s] Your AI vendor's desktop app may be checking your hardware, and you never agreed to it.\n[3-20s] A hidden device check was found inside Claude Desktop. Anthropic says it was a fraud test and it didn't read chats. But the code caused confusion, and personal accounts on work devices could be included.\n[20-30s] At an enterprise account, we defined what each AI tool may touch and logged it. Measure instead of assuming. Comment AGENTS and I'll send you how I did it.",
+    "gerado_em": "2026-12-29T09:30:56.535Z"
+  },
+  "traducoes": {
+    "en": {
+      "slides": [
+        {
+          "type": "hook",
+          "eyebrow": "AI ON THE RISE · CLAUDE DESKTOP",
+          "headline": "Your AI vendor's app may know more about your PC than you do",
+          "sub": "A hidden device check shipped inside Claude Desktop."
+        },
+        {
+          "type": "text",
+          "eyebrow": "WHAT HAPPENED",
+          "headline": "A hidden device check was found inside Claude Desktop",
+          "body": "Researchers found an encrypted module called Umber Finch. Anthropic says it was a fraud prevention test on some personal accounts, ran December 15 to 27, did not read chats, and has been removed. It admits the code caused confusion."
+        },
+        {
+          "type": "stat",
+          "eyebrow": "THE NUMBER",
+          "stat": "10%",
+          "label": "Share of Free, Pro, Max and Ultra accounts the test reached (at most)",
+          "sub": "Anthropic: fewer than 10%. Not run on Team or Enterprise accounts."
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "THE REAL PROBLEM IN COMPANIES",
+          "headline": "What I see in companies: nobody owns the AI footprint",
+          "items": [
+            "Employees install AI apps on work machines, and IT finds out later, if ever",
+            "Personal accounts on work devices sit outside any policy or contract",
+            "Nobody logs what an AI tool touches, so nobody can answer an audit"
+          ]
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "I'VE ALREADY SOLVED THIS",
+          "headline": "Governing AI tools in production at an enterprise account",
+          "items": [
+            "Multi-agent platform running in production at a US$5.5 million account",
+            "We defined what each tool may touch and logged it",
+            "About 60% efficiency gain, with an audited defect log required"
+          ],
+          "highlight_last": true
+        },
+        {
+          "type": "text",
+          "eyebrow": "MY TAKE",
+          "headline": "Measure instead of assuming.",
+          "body": "Anthropic says the test did not read chats. Without your own logs, that stays a claim you can't verify. Before any AI tool reaches employee machines: an approved-software policy, network monitoring and contractual transparency."
+        },
+        {
+          "type": "cta",
+          "eyebrow": "WANT TO SEE HOW I DID IT?",
+          "headline": "Comment AGENTS.",
+          "body": "I'll send you the step-by-step of this case by DM. I take AI off the drawing board and put it into production, with measured results.",
+          "button": "Comment AGENTS · vssolutions.io"
+        }
+      ],
+      "caption": "A hidden device check was found inside Claude Desktop. Anthropic's support article says it was a fraud prevention test on fewer than 10% of Free, Pro, Max and Ultra accounts, ran from December 15 to 27, and did not read chats or documents. It has been turned off and the code removed. Anthropic also says the code caused confusion about what data was collected, and that it will be more transparent in future tests. Team and Enterprise accounts were not included. But the support article notes that a personal plan on a work device could have been.\n\nThat is the real problem for companies. In my experience, AI apps reach employee machines before anyone defines what they may touch, and nobody keeps a record of it. When something like this surfaces, there is no log to check.\n\nI've dealt with this in production. At an enterprise account (US$5.5 million), we run a multi-agent platform where each tool has defined permissions and everything is logged. It delivered about 60% efficiency gain, and an audited defect log is required to run multi-agent in production.\n\nMy take: measure instead of assuming. Approved-software policy, network monitoring and contractual transparency come before the tool, not after.\n\nComment AGENTS and I'll DM you how I did it.\n\nSources: github.com, support.claude.com\n\n#AIGovernance #EnterpriseAI #AIAgents #Cybersecurity #AIinProduction"
+    },
+    "ru": {
+      "slides": [
+        {
+          "type": "hook",
+          "eyebrow": "ИИ НАБИРАЕТ ОБОРОТЫ · CLAUDE DESKTOP",
+          "headline": "Приложение вашего ИИ-вендора может знать о вашем ПК больше, чем вы",
+          "sub": "Скрытая проверка устройства, встроенная в Claude Desktop."
+        },
+        {
+          "type": "text",
+          "eyebrow": "ЧТО ПРОИЗОШЛО",
+          "headline": "Внутри Claude Desktop нашли скрытую проверку устройства",
+          "body": "Исследователи обнаружили зашифрованный модуль Umber Finch. Anthropic говорит, что это был тест для предотвращения мошенничества на части личных аккаунтов, он работал с 15 по 27 декабря, не читал чаты и уже удалён. Компания признаёт, что код вызвал путаницу."
+        },
+        {
+          "type": "stat",
+          "eyebrow": "ЦИФРА",
+          "stat": "10%",
+          "label": "Доля аккаунтов Free, Pro, Max и Ultra, которых коснулся тест (не более)",
+          "sub": "Anthropic: менее 10%. Не запускался для аккаунтов Team и Enterprise."
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "НАСТОЯЩАЯ ПРОБЛЕМА В КОМПАНИЯХ",
+          "headline": "Что я вижу в компаниях: никто не отвечает за ИИ-следы",
+          "items": [
+            "Сотрудники ставят ИИ-приложения на рабочие машины, и IT узнаёт об этом позже, если вообще узнаёт",
+            "Личные аккаунты на рабочих устройствах находятся вне любой политики и договора",
+            "Никто не фиксирует, к чему прикасается ИИ-инструмент, поэтому на аудит нечем ответить"
+          ]
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "Я УЖЕ РЕШАЛ ЭТУ ЗАДАЧУ",
+          "headline": "Управление ИИ-инструментами в продакшене у корпоративного клиента",
+          "items": [
+            "Мультиагентная платформа в продакшене у клиента с оборотом US$5,5 млн",
+            "Мы определили, к чему каждый инструмент может иметь доступ, и вели журнал",
+            "Около 60% прироста эффективности, при обязательном журнале дефектов с аудитом"
+          ],
+          "highlight_last": true
+        },
+        {
+          "type": "text",
+          "eyebrow": "МОЁ МНЕНИЕ",
+          "headline": "Измеряйте, а не предполагайте.",
+          "body": "Anthropic утверждает, что тест не читал чаты. Без собственных логов это остаётся утверждением, которое нельзя проверить. Прежде чем какой-либо ИИ-инструмент попадёт на машины сотрудников: политика разрешённого ПО, сетевой мониторинг и прозрачность по договору."
+        },
+        {
+          "type": "cta",
+          "eyebrow": "ХОТИТЕ УВИДЕТЬ, КАК Я ЭТО СДЕЛАЛ?",
+          "headline": "Напишите AGENTS в комментариях.",
+          "body": "Пришлю пошаговое описание этого кейса в личные сообщения. Я перевожу ИИ из стадии идей в продакшен, с измеренными результатами.",
+          "button": "Напишите AGENTS · vssolutions.io"
+        }
+      ],
+      "caption": "Внутри Claude Desktop нашли скрытую проверку устройства. В статье поддержки Anthropic сказано, что это был тест для предотвращения мошенничества на менее чем 10% аккаунтов Free, Pro, Max и Ultra, он работал с 15 по 27 декабря и не читал чаты и документы. Его отключили, код удалили. Anthropic также признаёт, что код вызвал путаницу в том, какие данные собираются, и обещает быть прозрачнее в будущих тестах. Аккаунты Team и Enterprise не затронуты. Но в статье поддержки отмечено, что личный тариф на рабочем устройстве мог попасть под проверку.\n\nВот настоящая проблема для компаний. По моему опыту, ИИ-приложения попадают на машины сотрудников раньше, чем кто-либо определит, к чему они могут прикасаться, и никто не ведёт записей. Когда что-то подобное всплывает, проверить по логам нечего.\n\nЯ решал эту задачу в продакшене. У корпоративного клиента (оборот US$5,5 млн) мы работаем с мультиагентной платформой, где у каждого инструмента заданы права и всё логируется. Она дала около 60% прироста эффективности, а для запуска мультиагентных систем в продакшене требуется журнал дефектов с аудитом.\n\nМоё мнение: измеряйте, а не предполагайте. Политика разрешённого ПО, сетевой мониторинг и прозрачность по договору нужны до инструмента, а не после.\n\nНапишите AGENTS в комментариях, и я пришлю в личные сообщения, как я это сделал.\n\nИсточники: github.com, support.claude.com\n\n#AIGovernance #EnterpriseAI #AIAgents #Cybersecurity #AIinProduction"
+    }
+  }
+}
