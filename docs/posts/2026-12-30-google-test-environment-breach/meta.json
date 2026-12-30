@@ -1,0 +1,39 @@
+{
+  "slug": "2026-12-30-google-test-environment-breach",
+  "slides": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png",
+    "7.png"
+  ],
+  "slides_jpg": [
+    "1.jpg",
+    "2.jpg",
+    "3.jpg",
+    "4.jpg",
+    "5.jpg",
+    "6.jpg",
+    "7.jpg"
+  ],
+  "story": "story.png",
+  "story_jpg": "story.jpg",
+  "caption": "Google published a post about unauthorized access to a standalone cloud testing environment hosting Gemini models. On December 24 and 25, 2026, an attacker exploited a vulnerability involving an employee credential and copied code from two Gemini 4 models. Google says it blocked the access and found no sign of model tampering, insider involvement, or access to customer, user, or training data.\n\nTo be precise: this was an external intruder, not an AI agent breaking out. But in practice the lesson is the same for anyone running agents. A test environment is still an environment with credentials, models and data in it. What I see in companies is that these setups get the lightest controls, and agents inherit access nobody scoped.\n\nI've dealt with this in production. On a multi-agent platform at an enterprise account (a US$5.5 million account, with about 60% efficiency gain), I designed sandboxes, permissions and audit trails so agents can't act outside their intended scope. Multi-agent in production requires an audited defect log.\n\nContainment is not something you assume. You design it: least-privilege tools, network egress limits, logging someone actually reads.\n\nComment AGENTS and I'll DM you how I did it.\n\nSources: blog.google\n\n#AIAgents #AISecurity #MultiAgent #AIinProduction #Cybersecurity",
+  "first_comment": "Sources: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/\n\nvssolutions.io",
+  "en": {
+    "slides_jpg": [
+      "1.jpg",
+      "2.jpg",
+      "3.jpg",
+      "4.jpg",
+      "5.jpg",
+      "6.jpg",
+      "7.jpg"
+    ],
+    "pdf": "carousel-en.pdf",
+    "title": "Google's test environment was breached. Is yours any tighter?",
+    "caption": "Google published a post about unauthorized access to a standalone cloud testing environment hosting Gemini models. On December 24 and 25, 2026, an attacker exploited a vulnerability involving an employee credential and copied code from two Gemini 4 models. Google says it blocked the access and found no sign of model tampering, insider involvement, or access to customer, user, or training data.\n\nTo be precise: this was an external intruder, not an AI agent breaking out. But in practice the lesson is the same for anyone running agents. A test environment is still an environment with credentials, models and data in it. What I see in companies is that these setups get the lightest controls, and agents inherit access nobody scoped.\n\nI've dealt with this in production. On a multi-agent platform at an enterprise account (a US$5.5 million account, with about 60% efficiency gain), I designed sandboxes, permissions and audit trails so agents can't act outside their intended scope. Multi-agent in production requires an audited defect log.\n\nContainment is not something you assume. You design it: least-privilege tools, network egress limits, logging someone actually reads.\n\nComment AGENTS and I'll DM you how I did it.\n\nSources: blog.google\n\n#AIAgents #AISecurity #MultiAgent #AIinProduction #Cybersecurity"
+  }
+}
