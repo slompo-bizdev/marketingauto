@@ -1,0 +1,143 @@
+{
+  "slug": "2026-12-31-offline-evals-pick-the-wrong-agent",
+  "lang": "en",
+  "palette": [
+    "yellow",
+    "black"
+  ],
+  "accent": "yellow",
+  "footer": "Victor Slompo · vssolutions.io",
+  "footer_last": "Victor Slompo · Florianópolis, Brazil · GMT-3",
+  "story_eyebrow": "QUESTION OF THE DAY",
+  "story_pergunta": "At your company, who checks the agent after it goes live?",
+  "slides": [
+    {
+      "type": "hook",
+      "eyebrow": "AI ON THE RISE · OFFLINE EVALS",
+      "headline": "Your agent won the benchmark. It may lose in production.",
+      "sub": "A new paper shows offline tests can rank agents wrongly."
+    },
+    {
+      "type": "text",
+      "eyebrow": "WHAT HAPPENED",
+      "headline": "Offline evaluation picked the wrong in-context agent",
+      "body": "A new Hugging Face paper tests agents that learn in context. Offline, each one reads a fixed history and is scored. Deployed, it must collect and read its own history. The paper shows the offline ranking can fail even when it looks reliable."
+    },
+    {
+      "type": "stat",
+      "eyebrow": "THE NUMBER",
+      "stat": "1.7x",
+      "label": "error of the offline pick vs. the online pick",
+      "sub": "One BoxingGym environment: Qwen3 32B vs. Phi-4, across 300 new tasks."
+    },
+    {
+      "type": "bullets",
+      "eyebrow": "THE REAL PROBLEM IN COMPANIES",
+      "headline": "What I see in companies: the test is not the job",
+      "items": [
+        "The agent is chosen on a clean, fixed set of examples.",
+        "In production it collects its own evidence, and that evidence is noisy.",
+        "Nobody re-measures after launch, so the wrong pick stays in place."
+      ]
+    },
+    {
+      "type": "bullets",
+      "eyebrow": "I'VE ALREADY SOLVED THIS",
+      "headline": "Multi-agent in production at an enterprise account",
+      "items": [
+        "A multi-agent platform running in production, not in a demo.",
+        "A US$5.5 million account, with about 60% efficiency gain.",
+        "Multi-agent in production requires an audited defect log."
+      ],
+      "highlight_last": true
+    },
+    {
+      "type": "text",
+      "eyebrow": "MY TAKE",
+      "headline": "Measure instead of assuming.",
+      "body": "A high offline score says how well an agent uses the evidence it is given. It does not say how it behaves in a live loop. I measure agents in closed loop on the company's own workflows, before and after launch. The paper suggests the same direction."
+    },
+    {
+      "type": "cta",
+      "eyebrow": "WANT TO SEE HOW I DID IT?",
+      "headline": "Comment AGENTS.",
+      "body": "I'll send you the step-by-step of this case by DM. I take AI off the drawing board and put it into production, with measured results.",
+      "button": "Comment AGENTS · vssolutions.io"
+    }
+  ],
+  "caption": "A new Hugging Face paper looks at a question many teams skip: when an offline evaluation looks reliable, does it pick the best agent for deployment?\n\nThe finding: not always. Offline tests measure how well an agent uses evidence it is handed. They do not measure whether it collects good evidence or reads its own noisy history correctly once it is running. In one environment, the agent picked offline had 1.7x the error of the one picked online, across 300 new tasks. In other settings, including 15 off-the-shelf open LLMs, the paper found no failure. So the risk is real, but it depends on conditions.\n\nWhat I see in companies is the same pattern. The agent is chosen on a clean test set, goes live, and nobody checks again. The gap between the test and the live loop stays hidden.\n\nThis is the daily problem on the multi-agent platform I run in production at an enterprise account: a US$5.5 million account, about 60% efficiency gain. Running multi-agent in production requires an audited defect log.\n\nMy rule: measure agents in closed loop on your own workflows, before and after launch.\n\nComment AGENTS and I'll DM you how I did it.\n\nSources: huggingface.co\n\n#AIAgents #LLMOps #AIEvaluation #MultiAgent #AIinProduction",
+  "first_comment": "Sources: https://huggingface.co/papers/2612.45616\n\nvssolutions.io",
+  "meta": {
+    "tema": "Offline evals can pick the wrong in-context AI agent once it runs in production",
+    "tipo": "ponte",
+    "case_id": "enterprise",
+    "palavra": "AGENTS",
+    "valor": "Measure instead of assuming.",
+    "angulo": "If you pick your agent from offline benchmarks, you may deploy the wrong one, so measure agents in closed loop on your own workflows before and after launch.",
+    "fontes": [
+      "https://huggingface.co/papers/2612.45616"
+    ],
+    "roteiro_reels": "[0-3s] Your agent won the benchmark. It can still be the wrong agent in production.\n[3-20s] A new Hugging Face paper shows offline tests can misrank agents that learn in context. They measure how an agent reads given evidence, not the evidence it collects on its own. In one environment, the offline pick had 1.7x the error of the online pick.\n[20-30s] That is why I measure agents in a live loop, on the company's own workflows, before and after launch. Comment AGENTS and I'll send you how I did it.",
+    "gerado_em": "2026-12-31T09:31:17.964Z"
+  },
+  "traducoes": {
+    "en": {
+      "slides": [
+        {
+          "type": "hook",
+          "eyebrow": "AI ON THE RISE · OFFLINE EVALS",
+          "headline": "Your agent won the benchmark. It may lose in production.",
+          "sub": "A new paper shows offline tests can rank agents wrongly."
+        },
+        {
+          "type": "text",
+          "eyebrow": "WHAT HAPPENED",
+          "headline": "Offline evaluation picked the wrong in-context agent",
+          "body": "A new Hugging Face paper tests agents that learn in context. Offline, each one reads a fixed history and is scored. Deployed, it must collect and read its own history. The paper shows the offline ranking can fail even when it looks reliable."
+        },
+        {
+          "type": "stat",
+          "eyebrow": "THE NUMBER",
+          "stat": "1.7x",
+          "label": "error of the offline pick vs. the online pick",
+          "sub": "One BoxingGym environment: Qwen3 32B vs. Phi-4, across 300 new tasks."
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "THE REAL PROBLEM IN COMPANIES",
+          "headline": "What I see in companies: the test is not the job",
+          "items": [
+            "The agent is chosen on a clean, fixed set of examples.",
+            "In production it collects its own evidence, and that evidence is noisy.",
+            "Nobody re-measures after launch, so the wrong pick stays in place."
+          ]
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "I'VE ALREADY SOLVED THIS",
+          "headline": "Multi-agent in production at an enterprise account",
+          "items": [
+            "A multi-agent platform running in production, not in a demo.",
+            "A US$5.5 million account, with about 60% efficiency gain.",
+            "Multi-agent in production requires an audited defect log."
+          ],
+          "highlight_last": true
+        },
+        {
+          "type": "text",
+          "eyebrow": "MY TAKE",
+          "headline": "Measure instead of assuming.",
+          "body": "A high offline score says how well an agent uses the evidence it is given. It does not say how it behaves in a live loop. I measure agents in closed loop on the company's own workflows, before and after launch. The paper suggests the same direction."
+        },
+        {
+          "type": "cta",
+          "eyebrow": "WANT TO SEE HOW I DID IT?",
+          "headline": "Comment AGENTS.",
+          "body": "I'll send you the step-by-step of this case by DM. I take AI off the drawing board and put it into production, with measured results.",
+          "button": "Comment AGENTS · vssolutions.io"
+        }
+      ],
+      "caption": "A new Hugging Face paper looks at a question many teams skip: when an offline evaluation looks reliable, does it pick the best agent for deployment?\n\nThe finding: not always. Offline tests measure how well an agent uses evidence it is handed. They do not measure whether it collects good evidence or reads its own noisy history correctly once it is running. In one environment, the agent picked offline had 1.7x the error of the one picked online, across 300 new tasks. In other settings, including 15 off-the-shelf open LLMs, the paper found no failure. So the risk is real, but it depends on conditions.\n\nWhat I see in companies is the same pattern. The agent is chosen on a clean test set, goes live, and nobody checks again. The gap between the test and the live loop stays hidden.\n\nThis is the daily problem on the multi-agent platform I run in production at an enterprise account: a US$5.5 million account, about 60% efficiency gain. Running multi-agent in production requires an audited defect log.\n\nMy rule: measure agents in closed loop on your own workflows, before and after launch.\n\nComment AGENTS and I'll DM you how I did it.\n\nSources: huggingface.co\n\n#AIAgents #LLMOps #AIEvaluation #MultiAgent #AIinProduction"
+    }
+  }
+}
