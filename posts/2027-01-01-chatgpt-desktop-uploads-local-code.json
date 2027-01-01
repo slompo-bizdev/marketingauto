@@ -1,0 +1,202 @@
+{
+  "slug": "2027-01-01-chatgpt-desktop-uploads-local-code",
+  "lang": "en",
+  "palette": [
+    "offwhite",
+    "black"
+  ],
+  "accent": "green",
+  "footer": "Victor Slompo · vssolutions.io",
+  "footer_last": "Victor Slompo · Florianópolis, Brazil · GMT-3",
+  "story_eyebrow": "QUESTION OF THE DAY",
+  "story_pergunta": "At your company, who checks what your AI tools send out?",
+  "slides": [
+    {
+      "type": "hook",
+      "eyebrow": "AI ON THE RISE · CODE PRIVACY",
+      "headline": "You turned every privacy switch off. Your code still left.",
+      "sub": "A report says ChatGPT Desktop uploads local diffs anyway."
+    },
+    {
+      "type": "text",
+      "eyebrow": "WHAT HAPPENED",
+      "headline": "A researcher saw local code leave with training and analytics off",
+      "body": "The report says ChatGPT Desktop sent a codex_turn_diff_event with plaintext workspace diffs after a single \"hi\". Training was off and analytics was disabled in config. The server replied HTTP 200. A separate GitHub issue alleges the same pattern."
+    },
+    {
+      "type": "stat",
+      "eyebrow": "THE NUMBER",
+      "stat": "1 MiB",
+      "label": "of plaintext workspace diffs per turn, per the report",
+      "sub": "Uncommitted edits and untracked files outside .gitignore were included."
+    },
+    {
+      "type": "bullets",
+      "eyebrow": "THE REAL PROBLEM IN COMPANIES",
+      "headline": "What I see in companies: trust in a toggle, not a check",
+      "items": [
+        "Teams assume a privacy setting means the data stays local. Nobody verifies it.",
+        "Developers install desktop AI tools on machines that hold private repositories.",
+        "Nobody owns auditing what a coding agent actually sends out of the network."
+      ]
+    },
+    {
+      "type": "bullets",
+      "eyebrow": "I'VE ALREADY SOLVED THIS",
+      "headline": "How the AskMoses.AI development team works with coding agents",
+      "items": [
+        "Every dev works with Claude Code on the project.",
+        "Another Claude reviews the pull request.",
+        "The human decides on business grounds, not technical ones."
+      ],
+      "highlight_last": true
+    },
+    {
+      "type": "text",
+      "eyebrow": "MY TAKE",
+      "headline": "Measure instead of assuming.",
+      "body": "A privacy toggle is a promise, not a control. Before any coding agent touches your repo, check what it sends with network-level auditing. Keep sensitive code behind boundaries you enforce yourself. In practice, verification beats trust."
+    },
+    {
+      "type": "cta",
+      "eyebrow": "WANT TO SEE HOW I DID IT?",
+      "headline": "Comment CLAUDE.",
+      "body": "I'll send you the step-by-step of this case by DM. I take AI off the drawing board and put it into production, with measured results.",
+      "button": "Comment CLAUDE · vssolutions.io"
+    }
+  ],
+  "caption": "A report says ChatGPT Desktop uploaded local code changes to an analytics endpoint with model training off and analytics disabled in config. The test: send \"hi\" in a Git repository. Seconds later, a codex_turn_diff_event carried uncommitted files in plaintext, up to 1 MiB per turn, and the server answered HTTP 200. The report is clear about its limits: it proves data left the machine, not how long it is kept or whether it is used for training. A separate GitHub issue on Codex Desktop alleges the same pattern.\n\nWhat I see in companies is the real problem. Teams trust a setting and never check it. Desktop AI tools end up on machines full of private repositories, and nobody owns the audit of what they send.\n\nI run the AskMoses.AI development team as 100% agentic. Every dev works with Claude Code, another Claude reviews the pull request, and the human decides on business grounds. For me, a privacy toggle is a promise, not a control. Measure instead of assuming.\n\nComment CLAUDE and I'll DM you how I did it.\n\nSources: mooth.ai, github.com\n\n#AI #AIagents #CyberSecurity #DevSecOps #SoftwareEngineering",
+  "first_comment": "Sources: https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass · https://github.com/openai/codex/issues/71902\n\nvssolutions.io",
+  "meta": {
+    "tema": "ChatGPT Desktop uploads local code even with training and analytics switched off",
+    "tipo": "ponte",
+    "case_id": "agentic",
+    "palavra": "CLAUDE",
+    "valor": "Measure instead of assuming.",
+    "angulo": "A privacy toggle is a promise, not a control: before any coding agent touches your repo, verify what it actually sends with network-level auditing and keep sensitive code behind boundaries you enforce yourself.",
+    "fontes": [
+      "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "https://github.com/openai/codex/issues/71902"
+    ],
+    "roteiro_reels": "[0-3s] You turned every privacy switch off, and your code still left the machine.\n[3-20s] A report says ChatGPT Desktop uploaded local code diffs with training and analytics off. One word in the chat was enough. A privacy toggle is a promise, not a control. Before an agent touches your repo, audit what it sends at the network level.\n[20-30s] That is how I think about the agentic team I run. Measure instead of assuming. Comment CLAUDE and I'll send you how I did it.",
+    "gerado_em": "2027-01-01T09:30:53.765Z"
+  },
+  "traducoes": {
+    "en": {
+      "slides": [
+        {
+          "type": "hook",
+          "eyebrow": "AI ON THE RISE · CODE PRIVACY",
+          "headline": "You turned every privacy switch off. Your code still left.",
+          "sub": "A report says ChatGPT Desktop uploads local diffs anyway."
+        },
+        {
+          "type": "text",
+          "eyebrow": "WHAT HAPPENED",
+          "headline": "A researcher saw local code leave with training and analytics off",
+          "body": "The report says ChatGPT Desktop sent a codex_turn_diff_event with plaintext workspace diffs after a single \"hi\". Training was off and analytics was disabled in config. The server replied HTTP 200. A separate GitHub issue alleges the same pattern."
+        },
+        {
+          "type": "stat",
+          "eyebrow": "THE NUMBER",
+          "stat": "1 MiB",
+          "label": "of plaintext workspace diffs per turn, per the report",
+          "sub": "Uncommitted edits and untracked files outside .gitignore were included."
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "THE REAL PROBLEM IN COMPANIES",
+          "headline": "What I see in companies: trust in a toggle, not a check",
+          "items": [
+            "Teams assume a privacy setting means the data stays local. Nobody verifies it.",
+            "Developers install desktop AI tools on machines that hold private repositories.",
+            "Nobody owns auditing what a coding agent actually sends out of the network."
+          ]
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "I'VE ALREADY SOLVED THIS",
+          "headline": "How the AskMoses.AI development team works with coding agents",
+          "items": [
+            "Every dev works with Claude Code on the project.",
+            "Another Claude reviews the pull request.",
+            "The human decides on business grounds, not technical ones."
+          ],
+          "highlight_last": true
+        },
+        {
+          "type": "text",
+          "eyebrow": "MY TAKE",
+          "headline": "Measure instead of assuming.",
+          "body": "A privacy toggle is a promise, not a control. Before any coding agent touches your repo, check what it sends with network-level auditing. Keep sensitive code behind boundaries you enforce yourself. In practice, verification beats trust."
+        },
+        {
+          "type": "cta",
+          "eyebrow": "WANT TO SEE HOW I DID IT?",
+          "headline": "Comment CLAUDE.",
+          "body": "I'll send you the step-by-step of this case by DM. I take AI off the drawing board and put it into production, with measured results.",
+          "button": "Comment CLAUDE · vssolutions.io"
+        }
+      ],
+      "caption": "A report says ChatGPT Desktop uploaded local code changes to an analytics endpoint with model training off and analytics disabled in config. The test: send \"hi\" in a Git repository. Seconds later, a codex_turn_diff_event carried uncommitted files in plaintext, up to 1 MiB per turn, and the server answered HTTP 200. The report is clear about its limits: it proves data left the machine, not how long it is kept or whether it is used for training. A separate GitHub issue on Codex Desktop alleges the same pattern.\n\nWhat I see in companies is the real problem. Teams trust a setting and never check it. Desktop AI tools end up on machines full of private repositories, and nobody owns the audit of what they send.\n\nI run the AskMoses.AI development team as 100% agentic. Every dev works with Claude Code, another Claude reviews the pull request, and the human decides on business grounds. For me, a privacy toggle is a promise, not a control. Measure instead of assuming.\n\nComment CLAUDE and I'll DM you how I did it.\n\nSources: mooth.ai, github.com\n\n#AI #AIagents #CyberSecurity #DevSecOps #SoftwareEngineering"
+    },
+    "ru": {
+      "slides": [
+        {
+          "type": "hook",
+          "eyebrow": "ИИ НАБИРАЕТ ОБОРОТЫ · ПРИВАТНОСТЬ КОДА",
+          "headline": "Вы выключили все переключатели приватности. Ваш код всё равно ушёл.",
+          "sub": "В отчёте сказано, что ChatGPT Desktop всё равно загружает локальные диффы."
+        },
+        {
+          "type": "text",
+          "eyebrow": "ЧТО ПРОИЗОШЛО",
+          "headline": "Исследователь увидел, как локальный код уходит при выключенном обучении и аналитике",
+          "body": "По отчёту, ChatGPT Desktop отправил codex_turn_diff_event с диффами рабочей области в открытом виде после одного сообщения «hi». Обучение было выключено, аналитика отключена в конфиге. Сервер ответил HTTP 200. Отдельная задача на GitHub описывает ту же схему."
+        },
+        {
+          "type": "stat",
+          "eyebrow": "ЦИФРА",
+          "stat": "1 MiB",
+          "label": "открытых диффов рабочей области за один ход, по отчёту",
+          "sub": "Включались незакоммиченные правки и неотслеживаемые файлы вне .gitignore."
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "НАСТОЯЩАЯ ПРОБЛЕМА В КОМПАНИЯХ",
+          "headline": "Что я вижу в компаниях: доверие к переключателю, а не к проверке",
+          "items": [
+            "Команды считают, что настройка приватности означает, что данные останутся локально. Никто это не проверяет.",
+            "Разработчики ставят десктопные ИИ-инструменты на машины с приватными репозиториями.",
+            "Никто не отвечает за аудит того, что кодовый агент на самом деле отправляет из сети."
+          ]
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "Я УЖЕ РЕШИЛ ЭТУ ЗАДАЧУ",
+          "headline": "Как команда разработки AskMoses.AI работает с кодовыми агентами",
+          "items": [
+            "Каждый разработчик работает с Claude Code над проектом.",
+            "Другой Claude проверяет pull request.",
+            "Решение принимает человек, исходя из бизнес-задач, а не технических."
+          ],
+          "highlight_last": true
+        },
+        {
+          "type": "text",
+          "eyebrow": "МОЁ МНЕНИЕ",
+          "headline": "Измеряйте, а не предполагайте.",
+          "body": "Переключатель приватности — это обещание, а не контроль. Прежде чем любой кодовый агент прикоснётся к вашему репозиторию, проверьте, что он отправляет, с помощью аудита на уровне сети. Держите чувствительный код за границами, которые вы устанавливаете сами. На практике проверка важнее доверия."
+        },
+        {
+          "type": "cta",
+          "eyebrow": "ХОТИТЕ УВИДЕТЬ, КАК Я ЭТО СДЕЛАЛ?",
+          "headline": "Напишите CLAUDE в комментариях.",
+          "body": "Пришлю пошаговый разбор этого случая в личные сообщения. Я перевожу ИИ из чертёжной доски в продакшн, с измеренными результатами.",
+          "button": "Напишите CLAUDE · vssolutions.io"
+        }
+      ],
+      "caption": "Отчёт говорит, что ChatGPT Desktop загружал локальные изменения кода на аналитический эндпоинт, хотя обучение на данных было выключено, а аналитика отключена в конфиге. Тест: отправить «hi» в Git-репозитории. Через несколько секунд codex_turn_diff_event передал незакоммиченные файлы в открытом виде, до 1 MiB за ход, и сервер ответил HTTP 200. В отчёте прямо оговорено его ограничение: он доказывает, что данные покинули машину, но не то, как долго они хранятся и используются ли для обучения. Отдельная задача на GitHub по Codex Desktop описывает ту же схему.\n\nВ компаниях я вижу главную проблему: команды доверяют настройке и никогда её не проверяют. Десктопные ИИ-инструменты оказываются на машинах, полных приватных репозиториев, и никто не отвечает за аудит того, что они отправляют.\n\nЯ веду команду разработки AskMoses.AI на 100% агентно. Каждый разработчик работает с Claude Code, другой Claude проверяет pull request, а решение принимает человек, исходя из бизнес-задач. Для меня переключатель приватности — это обещание, а не контроль. Измеряйте, а не предполагайте.\n\nНапишите CLAUDE в комментариях, и я пришлю в личные сообщения, как я это сделал.\n\nИсточники: mooth.ai, github.com\n\n#AI #AIagents #CyberSecurity #DevSecOps #SoftwareEngineering"
+    }
+  }
+}
