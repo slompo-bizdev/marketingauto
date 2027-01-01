@@ -1,0 +1,10 @@
+{
+  "slug": "reels-2027-01-01-myd885wt",
+  "video": "reels-2027-01-01-myd885wt.mp4",
+  "duracao": 19.53,
+  "velocidade": 1.125,
+  "legenda": "Companies keep deploying AI they have not truly measured or audited. The fix is to test agents in closed loop on your own workflows, check policy on every tool call, and audit vendor software before it reaches employee machines.\n\nThis week:\n→ Offline evals can pick the wrong AI agent once it runs in production\n→ SteerGen steers LLM agents to follow policy across tool calls\n→ Claude Desktop ran hidden device checks on users' PCs\n→ utm_source=chatgpt.com is a weak signal, not proof of citation\n\nFull analysis on the blog: vssolutions.io\n\n#AIAgents #AIGovernance #AIStrategy #LLM #Enterprise #VSSolutions",
+  "cenas": 4,
+  "legenda_palavra_a_palavra": true,
+  "abertura": true
+}
