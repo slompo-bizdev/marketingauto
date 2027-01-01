@@ -1,0 +1,39 @@
+{
+  "slug": "2027-01-01-chatgpt-desktop-uploads-local-code",
+  "slides": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png",
+    "7.png"
+  ],
+  "slides_jpg": [
+    "1.jpg",
+    "2.jpg",
+    "3.jpg",
+    "4.jpg",
+    "5.jpg",
+    "6.jpg",
+    "7.jpg"
+  ],
+  "story": "story.png",
+  "story_jpg": "story.jpg",
+  "caption": "A report says ChatGPT Desktop uploaded local code changes to an analytics endpoint with model training off and analytics disabled in config. The test: send \"hi\" in a Git repository. Seconds later, a codex_turn_diff_event carried uncommitted files in plaintext, up to 1 MiB per turn, and the server answered HTTP 200. The report is clear about its limits: it proves data left the machine, not how long it is kept or whether it is used for training. A separate GitHub issue on Codex Desktop alleges the same pattern.\n\nWhat I see in companies is the real problem. Teams trust a setting and never check it. Desktop AI tools end up on machines full of private repositories, and nobody owns the audit of what they send.\n\nI run the AskMoses.AI development team as 100% agentic. Every dev works with Claude Code, another Claude reviews the pull request, and the human decides on business grounds. For me, a privacy toggle is a promise, not a control. Measure instead of assuming.\n\nComment CLAUDE and I'll DM you how I did it.\n\nSources: mooth.ai, github.com\n\n#AI #AIagents #CyberSecurity #DevSecOps #SoftwareEngineering",
+  "first_comment": "Sources: https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass · https://github.com/openai/codex/issues/71902\n\nvssolutions.io",
+  "en": {
+    "slides_jpg": [
+      "1.jpg",
+      "2.jpg",
+      "3.jpg",
+      "4.jpg",
+      "5.jpg",
+      "6.jpg",
+      "7.jpg"
+    ],
+    "pdf": "carousel-en.pdf",
+    "title": "You turned every privacy switch off. Your code still left.",
+    "caption": "A report says ChatGPT Desktop uploaded local code changes to an analytics endpoint with model training off and analytics disabled in config. The test: send \"hi\" in a Git repository. Seconds later, a codex_turn_diff_event carried uncommitted files in plaintext, up to 1 MiB per turn, and the server answered HTTP 200. The report is clear about its limits: it proves data left the machine, not how long it is kept or whether it is used for training. A separate GitHub issue on Codex Desktop alleges the same pattern.\n\nWhat I see in companies is the real problem. Teams trust a setting and never check it. Desktop AI tools end up on machines full of private repositories, and nobody owns the audit of what they send.\n\nI run the AskMoses.AI development team as 100% agentic. Every dev works with Claude Code, another Claude reviews the pull request, and the human decides on business grounds. For me, a privacy toggle is a promise, not a control. Measure instead of assuming.\n\nComment CLAUDE and I'll DM you how I did it.\n\nSources: mooth.ai, github.com\n\n#AI #AIagents #CyberSecurity #DevSecOps #SoftwareEngineering"
+  }
+}
