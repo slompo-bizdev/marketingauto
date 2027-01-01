@@ -1,0 +1,15 @@
+{
+  "slug": "reels-2027-01-01-myd885wt",
+  "video": "semana/reels-2027-01-01-myd885wt-raw.mp4",
+  "titulo": "The week in AI",
+  "gancho": "Deploying AI agents you never truly measured",
+  "roteiro": "Companies are trusting AI tools they have not audited or measured.\nSet an approved-software policy, monitor the network, and test agents on your own workflows.\nGo deeper on my blog, vssolutions.io.",
+  "posts": [
+    "2026-12-26-utm-source-chatgpt-com-proves-little",
+    "2026-12-28-steergen-agents-that-follow-policy",
+    "2026-12-29-claude-desktop-hidden-device-check",
+    "2026-12-31-offline-evals-pick-the-wrong-agent"
+  ],
+  "legenda": "Companies keep deploying AI they have not truly measured or audited. The fix is to test agents in closed loop on your own workflows, check policy on every tool call, and audit vendor software before it reaches employee machines.\n\nThis week:\n→ Offline evals can pick the wrong AI agent once it runs in production\n→ SteerGen steers LLM agents to follow policy across tool calls\n→ Claude Desktop ran hidden device checks on users' PCs\n→ utm_source=chatgpt.com is a weak signal, not proof of citation\n\nFull analysis on the blog: vssolutions.io\n\n#AIAgents #AIGovernance #AIStrategy #LLM #Enterprise #VSSolutions",
+  "abertura": "aberturas/servidores-fpv-02.mp4"
+}
