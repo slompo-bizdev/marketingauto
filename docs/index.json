@@ -1,6 +1,213 @@
 {
-  "atualizado_em": "2027-01-01T09:32:21.536959Z",
+  "atualizado_em": "2027-01-02T09:32:18.615832Z",
   "posts": [
+    {
+      "slug": "2027-01-02-demand-is-the-bottleneck-not-code",
+      "data": "2027-01-02",
+      "titulo": "AI writes code faster. Is anyone asking for it?",
+      "subtitulo": "What if the bottleneck was never how fast we build?",
+      "tema": "Software demand, not supply, may be the real bottleneck as AI builds faster",
+      "tipo": "ponte",
+      "case_id": "cpq",
+      "palavra": "CPQ",
+      "valor": "Launching is not the same as being used.",
+      "fontes": [
+        "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+        "https://news.ycombinator.com/item?id=51146328"
+      ],
+      "slides": [
+        {
+          "type": "hook",
+          "eyebrow": "AI ON THE RISE · SOFTWARE DEMAND",
+          "headline": "AI writes code faster. Is anyone asking for it?",
+          "sub": "What if the bottleneck was never how fast we build?"
+        },
+        {
+          "type": "text",
+          "eyebrow": "WHAT HAPPENED",
+          "headline": "An essay argues demand is the real bottleneck",
+          "body": "Jason Gorman points to app store data: additions keep accelerating, but users aren't downloading or using more apps. His reading: the bottleneck to creating value was on the demand side all along."
+        },
+        {
+          "type": "stat",
+          "eyebrow": "THE NUMBER",
+          "stat": "595",
+          "label": "points on Hacker News for the essay, with 513 comments",
+          "sub": "It sits next to a 551-point, 1,086-comment thread on AI replacing developers."
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "THE REAL PROBLEM IN COMPANIES",
+          "headline": "What I see in companies: the build is rarely the hard part",
+          "items": [
+            "Teams pick a tool first, then go looking for a problem it can solve",
+            "The process that actually hurts sits in a spreadsheet nobody owns",
+            "Something ships, but nobody defines how to measure if it is used"
+          ]
+        },
+        {
+          "type": "bullets",
+          "eyebrow": "I'VE ALREADY SOLVED THIS",
+          "headline": "Freedom Marine, a yacht dealer in Canada, had a specific problem",
+          "items": [
+            "The need: replace the sales team's quoting spreadsheet with a CPQ system",
+            "8 boat models in the configurator, with compatibility rules between options",
+            "Quotes from CAD 334,000 to CAD 1.87 million, exchange rates updated every hour",
+            "The quote goes straight into HubSpot; the sales team maintains it on its own"
+          ],
+          "highlight_last": true
+        },
+        {
+          "type": "text",
+          "eyebrow": "MY TAKE",
+          "headline": "Launching is not the same as being used.",
+          "body": "Cheap code doesn't create value by itself. The essay suggests demand is the limit. In practice, I start with a problem someone already has, like a quote stuck in a spreadsheet, then ship it and check whether the team uses it."
+        },
+        {
+          "type": "cta",
+          "eyebrow": "WANT TO SEE HOW I DID IT?",
+          "headline": "Comment CPQ.",
+          "body": "I'll send you the step-by-step of this case by DM. I take AI off the drawing board and put it into production, with measured results.",
+          "button": "Comment CPQ · vssolutions.io"
+        }
+      ],
+      "legenda": "A blog essay hit 595 points and 513 comments on Hacker News today. Its argument: we assumed software suffered from a supply bottleneck. Make it faster and cheaper, and unmet demand would absorb the extra capacity. But app store data shows additions accelerating while users aren't downloading or using more apps. The author's reading is that the bottleneck was on the demand side all along.\n\nIn practice, this is what I see in companies. Teams start from the tool, not the problem. The process that really hurts sits in a spreadsheet nobody owns. And when something ships, nobody defines how to measure whether it is used.\n\nI built a CPQ for Freedom Marine, a yacht dealer in Canada. The need was specific: replace the sales team's quoting spreadsheet. The configurator covers 8 boat models, with compatibility rules between options. Quotes run from CAD 334,000 to CAD 1.87 million, exchange rates update every hour, and the quote goes straight into HubSpot. Today the sales team maintains it on its own.\n\nThe constraint was never how fast code could be written. It was picking the right problem first.\n\nComment CPQ and I'll DM you how I did it.\n\nSources: codemanship.wordpress.com, news.ycombinator.com\n\n#AI #CPQ #SoftwareEngineering #HubSpot #ProductStrategy",
+      "imagens": [
+        "https://slompo-bizdev.github.io/marketingauto/posts/2027-01-02-demand-is-the-bottleneck-not-code/1.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2027-01-02-demand-is-the-bottleneck-not-code/2.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2027-01-02-demand-is-the-bottleneck-not-code/3.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2027-01-02-demand-is-the-bottleneck-not-code/4.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2027-01-02-demand-is-the-bottleneck-not-code/5.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2027-01-02-demand-is-the-bottleneck-not-code/6.jpg",
+        "https://slompo-bizdev.github.io/marketingauto/posts/2027-01-02-demand-is-the-bottleneck-not-code/7.jpg"
+      ],
+      "capa": "https://slompo-bizdev.github.io/marketingauto/posts/2027-01-02-demand-is-the-bottleneck-not-code/1.jpg",
+      "gerado_em": "2027-01-02T09:30:56.474Z",
+      "traducoes": {
+        "en": {
+          "titulo": "AI writes code faster. Is anyone asking for it?",
+          "subtitulo": "What if the bottleneck was never how fast we build?",
+          "slides": [
+            {
+              "type": "hook",
+              "eyebrow": "AI ON THE RISE · SOFTWARE DEMAND",
+              "headline": "AI writes code faster. Is anyone asking for it?",
+              "sub": "What if the bottleneck was never how fast we build?"
+            },
+            {
+              "type": "text",
+              "eyebrow": "WHAT HAPPENED",
+              "headline": "An essay argues demand is the real bottleneck",
+              "body": "Jason Gorman points to app store data: additions keep accelerating, but users aren't downloading or using more apps. His reading: the bottleneck to creating value was on the demand side all along."
+            },
+            {
+              "type": "stat",
+              "eyebrow": "THE NUMBER",
+              "stat": "595",
+              "label": "points on Hacker News for the essay, with 513 comments",
+              "sub": "It sits next to a 551-point, 1,086-comment thread on AI replacing developers."
+            },
+            {
+              "type": "bullets",
+              "eyebrow": "THE REAL PROBLEM IN COMPANIES",
+              "headline": "What I see in companies: the build is rarely the hard part",
+              "items": [
+                "Teams pick a tool first, then go looking for a problem it can solve",
+                "The process that actually hurts sits in a spreadsheet nobody owns",
+                "Something ships, but nobody defines how to measure if it is used"
+              ]
+            },
+            {
+              "type": "bullets",
+              "eyebrow": "I'VE ALREADY SOLVED THIS",
+              "headline": "Freedom Marine, a yacht dealer in Canada, had a specific problem",
+              "items": [
+                "The need: replace the sales team's quoting spreadsheet with a CPQ system",
+                "8 boat models in the configurator, with compatibility rules between options",
+                "Quotes from CAD 334,000 to CAD 1.87 million, exchange rates updated every hour",
+                "The quote goes straight into HubSpot; the sales team maintains it on its own"
+              ],
+              "highlight_last": true
+            },
+            {
+              "type": "text",
+              "eyebrow": "MY TAKE",
+              "headline": "Launching is not the same as being used.",
+              "body": "Cheap code doesn't create value by itself. The essay suggests demand is the limit. In practice, I start with a problem someone already has, like a quote stuck in a spreadsheet, then ship it and check whether the team uses it."
+            },
+            {
+              "type": "cta",
+              "eyebrow": "WANT TO SEE HOW I DID IT?",
+              "headline": "Comment CPQ.",
+              "body": "I'll send you the step-by-step of this case by DM. I take AI off the drawing board and put it into production, with measured results.",
+              "button": "Comment CPQ · vssolutions.io"
+            }
+          ],
+          "legenda": "A blog essay hit 595 points and 513 comments on Hacker News today. Its argument: we assumed software suffered from a supply bottleneck. Make it faster and cheaper, and unmet demand would absorb the extra capacity. But app store data shows additions accelerating while users aren't downloading or using more apps. The author's reading is that the bottleneck was on the demand side all along.\n\nIn practice, this is what I see in companies. Teams start from the tool, not the problem. The process that really hurts sits in a spreadsheet nobody owns. And when something ships, nobody defines how to measure whether it is used.\n\nI built a CPQ for Freedom Marine, a yacht dealer in Canada. The need was specific: replace the sales team's quoting spreadsheet. The configurator covers 8 boat models, with compatibility rules between options. Quotes run from CAD 334,000 to CAD 1.87 million, exchange rates update every hour, and the quote goes straight into HubSpot. Today the sales team maintains it on its own.\n\nThe constraint was never how fast code could be written. It was picking the right problem first.\n\nComment CPQ and I'll DM you how I did it.\n\nSources: codemanship.wordpress.com, news.ycombinator.com\n\n#AI #CPQ #SoftwareEngineering #HubSpot #ProductStrategy"
+        },
+        "ru": {
+          "titulo": "ИИ пишет код быстрее. Кто-нибудь его вообще просит?",
+          "subtitulo": "А что, если узким местом никогда не была скорость разработки?",
+          "slides": [
+            {
+              "type": "hook",
+              "eyebrow": "ИИ НАБИРАЕТ ОБОРОТЫ · СПРОС НА ПО",
+              "headline": "ИИ пишет код быстрее. Кто-нибудь его вообще просит?",
+              "sub": "А что, если узким местом никогда не была скорость разработки?"
+            },
+            {
+              "type": "text",
+              "eyebrow": "ЧТО ПРОИЗОШЛО",
+              "headline": "Эссе утверждает: настоящее узкое место — спрос",
+              "body": "Джейсон Горман ссылается на данные магазинов приложений: количество новых приложений растёт всё быстрее, но пользователи не скачивают и не используют больше приложений. Его вывод: узкое место для создания ценности всегда было на стороне спроса."
+            },
+            {
+              "type": "stat",
+              "eyebrow": "ЦИФРА",
+              "stat": "595",
+              "label": "баллов на Hacker News у эссе, 513 комментариев",
+              "sub": "Рядом ветка на 551 балл и 1 086 комментариев о том, заменит ли ИИ разработчиков."
+            },
+            {
+              "type": "bullets",
+              "eyebrow": "НАСТОЯЩАЯ ПРОБЛЕМА В КОМПАНИЯХ",
+              "headline": "Что я вижу в компаниях: сборка редко оказывается самой трудной частью",
+              "items": [
+                "Команды сначала выбирают инструмент, а потом ищут задачу, которую он может решить",
+                "Процесс, который действительно мешает, сидит в таблице, которой никто не владеет",
+                "Что-то запускают, но никто не определяет, как измерить, используется ли это"
+              ]
+            },
+            {
+              "type": "bullets",
+              "eyebrow": "Я УЖЕ РЕШАЛ ЭТО",
+              "headline": "Freedom Marine, дилер яхт в Канаде, с конкретной проблемой",
+              "items": [
+                "Потребность: заменить таблицу расчёта коммерческих предложений у отдела продаж системой CPQ",
+                "8 моделей лодок в конфигураторе с правилами совместимости между опциями",
+                "Предложения от CAD 334 000 до CAD 1,87 млн, курсы валют обновляются каждый час",
+                "Предложение сразу уходит в HubSpot; отдел продаж поддерживает систему самостоятельно"
+              ],
+              "highlight_last": true
+            },
+            {
+              "type": "text",
+              "eyebrow": "МОЁ МНЕНИЕ",
+              "headline": "Запуск — это не то же самое, что использование.",
+              "body": "Дешёвый код сам по себе не создаёт ценности. Эссе предполагает, что ограничителем является спрос. На практике я начинаю с проблемы, которая у людей уже есть, например, предложение, застрявшее в таблице, затем запускаю решение и проверяю, пользуется ли им команда."
+            },
+            {
+              "type": "cta",
+              "eyebrow": "ХОЧЕШЬ УВИДЕТЬ, КАК Я ЭТО СДЕЛАЛ?",
+              "headline": "Напиши CPQ в комментариях.",
+              "body": "Пришлю пошаговый разбор этого кейса в личные сообщения. Я перевожу ИИ из стадии идей в продакшен, с измеримыми результатами.",
+              "button": "Напиши CPQ · vssolutions.io"
+            }
+          ],
+          "legenda": "Сегодня блог-эссе набрало 595 баллов и 513 комментариев на Hacker News. Его аргумент: мы считали, что у ПО проблема с предложением. Сделай разработку быстрее и дешевле, и нереализованный спрос поглотит лишние мощности. Но данные магазинов приложений показывают, что новых приложений становится всё больше, а пользователи не скачивают и не используют больше приложений. По мнению автора, узкое место всегда было на стороне спроса.\n\nНа практике я вижу в компаниях вот что. Команды начинают с инструмента, а не с проблемы. Процесс, который действительно мешает, сидит в таблице, которой никто не владеет. А когда что-то запускают, никто не определяет, как измерить, используется ли это.\n\nЯ сделал CPQ для Freedom Marine, дилера яхт в Канаде. Потребность была конкретной: заменить таблицу расчёта коммерческих предложений у отдела продаж. Конфигуратор охватывает 8 моделей лодок с правилами совместимости между опциями. Предложения составляют от CAD 334 000 до CAD 1,87 млн, курсы валют обновляются каждый час, а предложение сразу уходит в HubSpot. Сегодня отдел продаж поддерживает систему самостоятельно.\n\nОграничением никогда не была скорость написания кода. Главное — сначала выбрать правильную проблему.\n\nНапиши CPQ в комментариях, и я пришлю в личные сообщения, как я это сделал.\n\nИсточники: codemanship.wordpress.com, news.ycombinator.com\n\n#ИИ #CPQ #разработкаПО #HubSpot #продуктоваястратегия"
+        }
+      }
+    },
     {
       "slug": "2027-01-01-chatgpt-desktop-uploads-local-code",
       "data": "2027-01-01",

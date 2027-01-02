@@ -1,0 +1,39 @@
+{
+  "slug": "2027-01-02-demand-is-the-bottleneck-not-code",
+  "slides": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png",
+    "7.png"
+  ],
+  "slides_jpg": [
+    "1.jpg",
+    "2.jpg",
+    "3.jpg",
+    "4.jpg",
+    "5.jpg",
+    "6.jpg",
+    "7.jpg"
+  ],
+  "story": "story.png",
+  "story_jpg": "story.jpg",
+  "caption": "A blog essay hit 595 points and 513 comments on Hacker News today. Its argument: we assumed software suffered from a supply bottleneck. Make it faster and cheaper, and unmet demand would absorb the extra capacity. But app store data shows additions accelerating while users aren't downloading or using more apps. The author's reading is that the bottleneck was on the demand side all along.\n\nIn practice, this is what I see in companies. Teams start from the tool, not the problem. The process that really hurts sits in a spreadsheet nobody owns. And when something ships, nobody defines how to measure whether it is used.\n\nI built a CPQ for Freedom Marine, a yacht dealer in Canada. The need was specific: replace the sales team's quoting spreadsheet. The configurator covers 8 boat models, with compatibility rules between options. Quotes run from CAD 334,000 to CAD 1.87 million, exchange rates update every hour, and the quote goes straight into HubSpot. Today the sales team maintains it on its own.\n\nThe constraint was never how fast code could be written. It was picking the right problem first.\n\nComment CPQ and I'll DM you how I did it.\n\nSources: codemanship.wordpress.com, news.ycombinator.com\n\n#AI #CPQ #SoftwareEngineering #HubSpot #ProductStrategy",
+  "first_comment": "Sources: https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/ · https://news.ycombinator.com/item?id=51146328\n\nvssolutions.io",
+  "en": {
+    "slides_jpg": [
+      "1.jpg",
+      "2.jpg",
+      "3.jpg",
+      "4.jpg",
+      "5.jpg",
+      "6.jpg",
+      "7.jpg"
+    ],
+    "pdf": "carousel-en.pdf",
+    "title": "AI writes code faster. Is anyone asking for it?",
+    "caption": "A blog essay hit 595 points and 513 comments on Hacker News today. Its argument: we assumed software suffered from a supply bottleneck. Make it faster and cheaper, and unmet demand would absorb the extra capacity. But app store data shows additions accelerating while users aren't downloading or using more apps. The author's reading is that the bottleneck was on the demand side all along.\n\nIn practice, this is what I see in companies. Teams start from the tool, not the problem. The process that really hurts sits in a spreadsheet nobody owns. And when something ships, nobody defines how to measure whether it is used.\n\nI built a CPQ for Freedom Marine, a yacht dealer in Canada. The need was specific: replace the sales team's quoting spreadsheet. The configurator covers 8 boat models, with compatibility rules between options. Quotes run from CAD 334,000 to CAD 1.87 million, exchange rates update every hour, and the quote goes straight into HubSpot. Today the sales team maintains it on its own.\n\nThe constraint was never how fast code could be written. It was picking the right problem first.\n\nComment CPQ and I'll DM you how I did it.\n\nSources: codemanship.wordpress.com, news.ycombinator.com\n\n#AI #CPQ #SoftwareEngineering #HubSpot #ProductStrategy"
+  }
+}
